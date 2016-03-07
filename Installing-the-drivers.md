@@ -1,6 +1,6 @@
 # Linux
 
-Configure [rules file](https://raw.githubusercontent.com/bqlabs/apio/develop/apio/packages/80-icestick.rules)
+Setup the [rules file](https://raw.githubusercontent.com/bqlabs/apio/develop/apio/packages/80-icestick.rules)
 
 ```bash
 sudo cp 80-icestick.rules /etc/udev/rules.d/
