@@ -1,6 +1,6 @@
 # Linux
 
-Setup the [rules file](https://raw.githubusercontent.com/bqlabs/apio/develop/apio/packages/80-icestick.rules)
+Setup the [rules file](https://github.com/FPGAwars/apio/raw/master/apio/packages/80-icestick.rules)
 
 ```bash
 sudo cp 80-icestick.rules /etc/udev/rules.d/
@@ -12,7 +12,7 @@ sudo service udev restart
 
 # Windows
 
-https://github.com/bqlabs/libftdi-cross-builder/wiki#driver-installation
+https://github.com/FPGAwars/libftdi-cross-builder/wiki#driver-installation
 
 # Mac
 
