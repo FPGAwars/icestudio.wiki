@@ -10,3 +10,4 @@
 * Use N-bit wires
 * Parametrized blocks
 * Iterative block edition
+* Arrange blocks with sub-menus.
