@@ -11,3 +11,4 @@
 * Parametrized blocks
 * Iterative block edition
 * Arrange blocks with sub-menus.
+* When exporting a block, the ordination or the outputs should be taken from the y-coordinate. Now it is taken from the ordination of creation of the pin. It is more clear if the ordination is taken from the original block
