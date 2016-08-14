@@ -18,10 +18,10 @@ https://github.com/FPGAwars/libftdi-cross-builder/wiki#driver-installation
 
 Install [Homebrew](http://brew.sh/)
 
-Install libftdi0
+Install libftdi
 
 ```bash
-brew install libftdi0
+brew install libftdi
 ```
 
 Configure drivers
