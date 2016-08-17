@@ -12,3 +12,4 @@
 * Iterative block edition
 * When exporting a block, the ordination or the outputs should be taken from the y-coordinate. Now it is taken from the ordination of creation of the pin. It is more clear if the ordination is taken from the original block
 * Refactor all graphics: jointjs has behavior problems with SVG, HTML elements, Mouse events and zIndexes.
+* Add boards documentation.
