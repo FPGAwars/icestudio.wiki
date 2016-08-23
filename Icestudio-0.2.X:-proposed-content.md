@@ -14,4 +14,6 @@
 
 ## Proposed blocks tree
 
-*
+* **Sequential**
+ * [ ] Flip-Flip D
+ * [ ] Flip-Flop T
