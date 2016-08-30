@@ -38,5 +38,5 @@
     * [x] xor
     * [x] xnor
   * sec
-    * [ ] Flip-Flip D
-    * [ ] Flip-Flop T
+    * [ ] flip_flop_d
+    * [ ] flip_flop_t
