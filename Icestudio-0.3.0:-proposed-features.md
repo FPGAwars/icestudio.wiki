@@ -16,4 +16,4 @@
 * Import modules with write access. Currently, when a module is imported into a project, you can only see the code, but cannot change anything. After using icestudio with real project, I think (obijuan) that it would be better if the modules can be changed inside the project. I really do not know if this is easy or hard to implement.  The changes should only happen in the module edited. If there are many instances of a module, only the one instance is changed
 * Option for update the modules.  If you want to include a new updated version of a module, which have many instances in the current project, it would be great to have an option for doing that (all the modules updated)
 * Execute Icestudio as a client, on a remote server. Instead of "apio build" execute "192.168.0.1 / apio build". 
-
+* Tooltip with a block description (Proposed by Carlos Santiago Díaz)
