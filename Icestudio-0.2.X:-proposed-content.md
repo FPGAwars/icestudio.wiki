@@ -38,5 +38,7 @@
     * [x] xor
     * [x] xnor
   * sec
-    * [ ] flip_flop_d
-    * [ ] flip_flop_t
+    * [x] dff_ar
+    * [x] dff_sr
+    * [x] tff_ar
+    * [x] tff_sr
