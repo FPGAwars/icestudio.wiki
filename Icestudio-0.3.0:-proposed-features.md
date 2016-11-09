@@ -21,3 +21,4 @@
 * Blocks/Examples/Templates manager from GitHub.
 * Colored wires (Proposed by Democrito)
 * Edit FPGA I/O pin by number (Proposed by Democrito)
+* Manage the wires that are connected, placing a dot en the union. Sometimes is hard to visualiza if two wires that cross are or not connected (Proposed by Jose Javier Jimenez Viton)
