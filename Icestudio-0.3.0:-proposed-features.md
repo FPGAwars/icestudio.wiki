@@ -7,11 +7,11 @@
 * <strike>Generation of test-benches (proposed by Carlos Santiago Díaz)</strike> (export generic testbenches).
 
 ### Moved to 0.2.3
-* Standalone packaging.
-* Show examples for the selected board.
-* Add boards documentation.
+* <strike>Standalone packaging</strike>
+* <strike>Show examples for the selected board</strike>
+* <strike>Add boards documentation</strike>
 * Edit FPGA I/O pin by number (Proposed by Democrito)
-* Manage the wires that are connected, placing a dot en the union. Sometimes is hard to visualiza if two wires that cross are or not connected (Proposed by Jose Javier Jimenez Viton)
+* Manage the wires that are connected, placing a dot en the union. Sometimes is hard to visualize if two wires that cross are or not connected (Proposed by Jose Javier Jimenez Viton)
 
 ### Wishlist
 
