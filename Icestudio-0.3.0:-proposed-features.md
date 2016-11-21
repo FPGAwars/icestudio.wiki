@@ -10,7 +10,7 @@
 * <strike>Standalone packaging</strike>
 * <strike>Show examples for the selected board</strike>
 * <strike>Add boards documentation</strike>
-* Edit FPGA I/O pin by number (Proposed by Democrito)
+* Detect system language (https://github.com/Elzair/node-lang-info) (Proposed by Salvador)
 * Manage the wires that are connected, placing a dot en the union. Sometimes is hard to visualize if two wires that cross are or not connected (Proposed by Jose Javier Jimenez Viton)
 
 ### Wishlist
@@ -31,4 +31,5 @@
 * Tooltip with a block description (Proposed by Carlos Santiago Díaz)
 * Multimodule block code. It is a verilog block, similar to the 0.2 block code, but more modules can be put inside. Only the top-level module will be available from icestudio. This feature will let us to re-use all the current opensource cores available in verilog. Without any modification, all these cores can be used in icestudio (just copying and pasting the verilog modules). For example, the simplez educational processor, can be embebed into a bloque, only with the needed pins: rst, clk, ports.. just like using a standar microcontroller, but in icestudio. Without having to change the verilog code (or reimplementing every module in icestudio) (Proposed by Obijuan)
 * Blocks/Examples/Templates manager from GitHub.
+* Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
