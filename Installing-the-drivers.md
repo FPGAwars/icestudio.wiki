@@ -1,1 +1,0 @@
-\> Go to the [documentation](http://apiodoc.readthedocs.io/en/stable/source/installation.html#install-fpga-ftdi-drivers)
