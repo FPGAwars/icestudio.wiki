@@ -44,4 +44,4 @@
 * Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
 * Undo/Redo (Proposed by AlexTC)
-
+* Add labels to wires (Proposed by tonicobi) 
