@@ -26,6 +26,7 @@
 * Add boards photos information (Proposed by Salvador)
 * Notification: save current project before new project.
 * Detect project modifications.
+* Add `Don't ask "remove block" again` option.
 
 
 ### Wishlist
