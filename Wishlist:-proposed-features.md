@@ -16,17 +16,22 @@
 * <strike>View selected board in the panel</strike> (Proposed by AlexTC)
 * <strike>Manage the wires that are connected, placing a dot en the union. Sometimes is hard to visualize if two wires that cross are or not connected</strike> (Proposed by Jose Javier Jimenez Viton)
 
-### Moved to 0.2.4
+### Moved to 0.3.0
 
 * <strike>Block-code with user-defined parameters  (Ex. number of bits of the divisor). When the block is placed, also the parameter can be set</strike>
 * <strike>Use Constant blocks for parameters</strike> (Proposed by Salvador)
-* When exporting a block, the ordination or the outputs should be taken from the y-coordinate. Now it is taken from the ordination of creation of the pin. It is more clear if the ordination is taken from the original block
+* <strike>When exporting a block, the ordination or the outputs should be taken from the y-coordinate. Now it is taken from the ordination of creation of the pin. It is more clear if the ordination is taken from the original block</strike>
+* Add "Project information" section: name, version, description, author, image
+* Include compressed SVG image in the project
+* Update Project format
+* Add "Add project as block" option: remove ".iceb" concept, only ".ice" will be used
+* Port created as virtual (yellow), then they can be converted into FPGA I/O ports (green)
 * Use N-bit wires
 * Tooltip with a block description (Proposed by Carlos Santiago Díaz)
 * Add boards photos information (Proposed by Salvador)
-* Notification: save current project before new project.
-* Detect project modifications.
-* Add `Don't ask "remove block" again` option.
+* Notification: save current project before new project
+* Detect project modifications
+* Add `Don't ask "remove block" again` option
 
 
 ### Wishlist
