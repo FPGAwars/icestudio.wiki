@@ -21,12 +21,12 @@
 * <strike>Block-code with user-defined parameters  (Ex. number of bits of the divisor). When the block is placed, also the parameter can be set</strike>
 * <strike>Use Constant blocks for parameters</strike> (Proposed by Salvador)
 * <strike>When exporting a block, the ordination or the outputs should be taken from the y-coordinate. Now it is taken from the ordination of creation of the pin. It is more clear if the ordination is taken from the original block</strike>
-* Add "Project information" section: name, version, description, author, image
-* Include compressed SVG image in the project
-* Update Project format
-* Add "Add project as block" option: remove ".iceb" concept, only ".ice" will be used
-* Port created as virtual (yellow), then they can be converted into FPGA I/O ports (green)
-* Use N-bit wires
+* <strike>Add "Project information" section: name, version, description, author, image</strike>
+* <strike>Include compressed SVG image in the project</strike>
+* <strike>Update Project format</strike>
+* <strike>Add "Add project as block" option: remove ".iceb" concept, only ".ice" will be used</strike>
+* <strike>Port created as virtual (green), then they can be converted into FPGA I/O ports (yellow)</strike>
+* <strike>Use N-bit wires</strike>
 * Tooltip with a block description (Proposed by Carlos Santiago Díaz)
 * Add boards photos information (Proposed by Salvador)
 * Notification: save current project before new project
@@ -45,8 +45,7 @@
 * Refactor all graphics: jointjs has behavior problems with SVG, HTML elements, Mouse events and zIndexes.
 * Import modules with write access. Currently, when a module is imported into a project, you can only see the code, but cannot change anything. After using icestudio with real project, I think (obijuan) that it would be better if the modules can be changed inside the project. I really do not know if this is easy or hard to implement.  The changes should only happen in the module edited. If there are many instances of a module, only the one instance is changed
 * Option for update the modules.  If you want to include a new updated version of a module, which have many instances in the current project, it would be great to have an option for doing that (all the modules updated)
-* Multimodule block code. It is a verilog block, similar to the 0.2 block code, but more modules can be put inside. Only the top-level module will be available from icestudio. This feature will let us to re-use all the current opensource cores available in verilog. Without any modification, all these cores can be used in icestudio (just copying and pasting the verilog modules). For example, the simplez educational processor, can be embebed into a block, only with the needed pins: rst, clk, ports.. just like using a standar microcontroller, but in icestudio. Without having to change the verilog code (or reimplementing every module in icestudio) (Proposed by Obijuan)
-* Blocks/Examples/Templates manager from GitHub.
+* Blocks/Examples/Templates manager.
 * Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
 * Undo/Redo (Proposed by AlexTC)
