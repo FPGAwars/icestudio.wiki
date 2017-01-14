@@ -27,11 +27,11 @@
 * <strike>Add "Add project as block" option: remove ".iceb" concept, only ".ice" will be used</strike>
 * <strike>Port created as virtual (green), then they can be converted into FPGA I/O ports (yellow)</strike>
 * <strike>Use N-bit wires</strike>
-* Tooltip with a block description (Proposed by Carlos Santiago Díaz)
-* Add boards photos information (Proposed by Salvador)
-* Notification: save current project before new project
-* Detect project modifications
-* Add `Don't ask "remove block" again` option
+* <strike>Tooltip with a block description (Proposed by Carlos Santiago Díaz)
+* <strike>Create new window if required on New/Open</strike>
+* <strike>Detect project modifications</strike>
+* <strike>Don't ask "remove block" notification` option</strike>
+* <strike>Undo/Redo (Proposed by AlexTC)</strike>
 
 
 ### Wishlist
@@ -45,8 +45,7 @@
 * Refactor all graphics: jointjs has behavior problems with SVG, HTML elements, Mouse events and zIndexes.
 * Import modules with write access. Currently, when a module is imported into a project, you can only see the code, but cannot change anything. After using icestudio with real project, I think (obijuan) that it would be better if the modules can be changed inside the project. I really do not know if this is easy or hard to implement.  The changes should only happen in the module edited. If there are many instances of a module, only the one instance is changed
 * Option for update the modules.  If you want to include a new updated version of a module, which have many instances in the current project, it would be great to have an option for doing that (all the modules updated)
-* Blocks/Examples/Templates manager.
+* Blocks/Examples manager.
 * Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
-* Undo/Redo (Proposed by AlexTC)
 * Add labels to wires (Proposed by tonicobi) 
