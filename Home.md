@@ -41,6 +41,7 @@ Check the [documentation](http://icestudio.readthedocs.io/en/stable/)
 |    Ctrl+R    |      Verify     |
 |    Ctrl+B    |      Build      |
 |    Ctrl+U    |      Upload     |
+|     Back     |     Go back     |
 |     Supr     | Remove selected |
 |    Arrows    |  Step selected  |
 |    Ctrl+P    | Take a snapshot |
