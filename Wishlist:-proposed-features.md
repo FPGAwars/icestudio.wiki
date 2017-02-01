@@ -33,6 +33,8 @@
 * <strike>Don't ask "remove block" notification` option</strike>
 * <strike>Undo/Redo</strike> (Proposed by AlexTC)
 * <strike>Block collections manager</strike>
+* Change code/info blocks size
+* Change code/info blocks font size
 
 
 ### Wishlist
