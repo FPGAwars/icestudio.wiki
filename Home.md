@@ -24,26 +24,26 @@ Check the [documentation](http://icestudio.readthedocs.io/en/stable/)
 
 NOTE: availabe in beta3-dev
 
-|      Action     | Linux/Windows |   Mac OS  |
-|:---------------:|:-------------:|:---------:|
-|       New       |     Ctrl+N    |    ⌘+N    |
-|     Open...     |     Ctrl+O    |    ⌘+O    |
-|       Save      |     Ctrl+S    |    ⌘+S    |
-|    Save as...   |  Ctrl+Shift+S | Shift+⌘+S |
-|       Quit      |     Ctrl+Q    |    ⌘+Q    |
-|       Undo      |     Ctrl+Z    |    ⌘+Z    |
-|       Redo      |     Ctrl+Y    |    ⌘+Y    |
-|       Redo      |  Ctrl+Shift+Z | Shift+⌘+Z |
-|   Cut selected  |     Ctrl+X    |    ⌘+X    |
-|  Copy selected  |     Ctrl+C    |    ⌘+C    |
-|      Paste      |     Ctrl+V    |    ⌘+V    |
-|    Select all   |     Ctrl+A    |    ⌘+A    |
-|    Reset view   |     Ctrl+0    |    ⌘+0    |
-|   Fit content   |     Ctrl+1    |    ⌘+1    |
-|      Verify     |     Ctrl+R    |    ⌘+R    |
-|      Build      |     Ctrl+B    |    ⌘+B    |
-|      Upload     |     Ctrl+U    |    ⌘+U    |
-| Remove selected |      Supr     | Fn+Delete |
-|       Back      |      Back     |   Delete  |
-|  Move selected  |     Arrows    |   Arrows  |
-| Take a snapshot |     Ctrl+P    |    ⌘+P    |
+|      Action     | Linux/Windows |      Mac OS     |
+|:---------------:|:-------------:|:---------------:|
+|       New       |     Ctrl+N    |    &#8984;+N    |
+|     Open...     |     Ctrl+O    |    &#8984;+O    |
+|       Save      |     Ctrl+S    |    &#8984;+S    |
+|    Save as...   |  Ctrl+Shift+S | Shift+&#8984;+S |
+|       Quit      |     Ctrl+Q    |    &#8984;+Q    |
+|       Undo      |     Ctrl+Z    |    &#8984;+Z    |
+|       Redo      |     Ctrl+Y    |    &#8984;+Y    |
+|       Redo      |  Ctrl+Shift+Z | Shift+&#8984;+Z |
+|   Cut selected  |     Ctrl+X    |    &#8984;+X    |
+|  Copy selected  |     Ctrl+C    |    &#8984;+C    |
+|      Paste      |     Ctrl+V    |    &#8984;+V    |
+|    Select all   |     Ctrl+A    |    &#8984;+A    |
+|    Reset view   |     Ctrl+0    |    &#8984;+0    |
+|   Fit content   |     Ctrl+1    |    &#8984;+1    |
+|      Verify     |     Ctrl+R    |    &#8984;+R    |
+|      Build      |     Ctrl+B    |    &#8984;+B    |
+|      Upload     |     Ctrl+U    |    &#8984;+U    |
+| Remove selected |      Supr     |    Fn+Delete    |
+|       Back      |      Back     |      Delete     |
+|  Move selected  |     Arrows    |      Arrows     |
+| Take a snapshot |     Ctrl+P    |    &#8984;+P    |
