@@ -33,7 +33,7 @@
 * <strike>Don't ask "remove block" notification` option</strike>
 * <strike>Undo/Redo</strike> (Proposed by AlexTC)
 * <strike>Block collections manager</strike>
-* <strike>Change code/info blocks size</strike>
+* <strike>Change code/info blocks size</strike> (Proposed by Javascam)
 * Zoom code/info blocks font size (Proposed by Juanma Rico)
 * Clipboard in multiple windows (Proposed by Juanma Rico)
 * Keep connections when a Code block is edited (Proposed by Juanma Rico)
