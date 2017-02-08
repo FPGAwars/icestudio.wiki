@@ -33,9 +33,11 @@
 * <strike>Don't ask "remove block" notification` option</strike>
 * <strike>Undo/Redo</strike> (Proposed by AlexTC)
 * <strike>Block collections manager</strike>
-* Change code/info blocks size
-* Change code/info blocks font size
-
+* <strike>Change code/info blocks size</strike>
+* Zoom code/info blocks font size (Proposed by Juanma Rico)
+* Clipboard in multiple windows (Proposed by Juanma Rico)
+* Keep connections when a Code block is edited (Proposed by Juanma Rico)
+* File > Recent projects (Proposed by Juanma Rico)
 
 ### Wishlist
 
