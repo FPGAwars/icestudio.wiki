@@ -53,3 +53,4 @@
 * Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
 * Add labels to wires (Proposed by tonicobi) 
+* Add/Edit block last names (Proposed by Juanma Rico)
