@@ -34,10 +34,9 @@
 * <strike>Undo/Redo</strike> (Proposed by AlexTC)
 * <strike>Block collections manager</strike>
 * <strike>Change code/info blocks size</strike> (Proposed by Javascam)
-* Zoom code/info blocks font size (Proposed by Juanma Rico)
-* Clipboard in multiple windows (Proposed by Juanma Rico)
-* Keep connections when a Code block is edited (Proposed by Juanma Rico)
-* File > Recent projects (Proposed by Juanma Rico)
+* <strike>Zoom code/info blocks font size</strike> (Proposed by Juanma Rico)
+* <strike>Clipboard in multiple windows</strike> (Proposed by Juanma Rico)
+* <strike>Keep connections when a Code block is edited</strike> (Proposed by Juanma Rico)
 
 ### Wishlist
 
@@ -54,3 +53,4 @@
 * Colored wires (Proposed by Democrito)
 * Add labels to wires (Proposed by tonicobi) 
 * Add/Edit block last names (Proposed by Juanma Rico)
+* File > Recent projects (Proposed by Juanma Rico)
