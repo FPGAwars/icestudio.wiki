@@ -54,3 +54,4 @@
 * Add labels to wires (Proposed by tonicobi) 
 * Add/Edit block last names (Proposed by Juanma Rico)
 * File > Recent projects (Proposed by Juanma Rico)
+* Add Peripherals (complex I/O blocks) (Proposed by Obijuan)
