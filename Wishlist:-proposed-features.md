@@ -55,3 +55,7 @@
 * Add/Edit block last names (Proposed by Juanma Rico)
 * File > Recent projects (Proposed by Juanma Rico)
 * Add Peripherals (complex I/O blocks) (Proposed by Obijuan)
+* Group blocks (Proposed by Andrés)
+* Add image block
+* Replace block without removing the wires (Propose by Andrés)
+
