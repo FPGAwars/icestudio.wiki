@@ -57,5 +57,5 @@
 * Add Peripherals (complex I/O blocks) (Proposed by Obijuan)
 * Group blocks (Proposed by Andrés)
 * Add image block
-* Replace block without removing the wires (Propose by Andrés)
-
+* Replace block without removing the wires (Proposed by Andrés)
+* Install Collections from GitHub (Proposed by Carlos)
