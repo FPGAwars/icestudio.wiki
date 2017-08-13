@@ -56,6 +56,7 @@
 * File > Recent projects (Proposed by Juanma Rico)
 * Add Peripherals (complex I/O blocks) (Proposed by Obijuan)
 * Group blocks (Proposed by Andrés)
-* Add image block
 * Replace block without removing the wires (Proposed by Andrés)
 * Install Collections from GitHub (Proposed by Carlos)
+* Multiple system clock configuration (Proposed by Carlos & Salvador)
+* Rotate/Flip blocks (Proposed by Jose Pico)
