@@ -60,3 +60,4 @@
 * Install Collections from GitHub (Proposed by Carlos)
 * Multiple system clock configuration (Proposed by Carlos & Salvador)
 * Rotate/Flip blocks (Proposed by Jose Pico)
+* Automatic same-name ports connection (Proposed by S Cuenca)
