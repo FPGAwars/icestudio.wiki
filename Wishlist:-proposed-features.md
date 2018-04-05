@@ -38,6 +38,10 @@
 * <strike>Clipboard in multiple windows</strike> (Proposed by Juanma Rico)
 * <strike>Keep connections when a Code block is edited</strike> (Proposed by Juanma Rico)
 
+Moved to 0.3.1
+
+* <strike>Automatic same-name ports connection</strike> (Proposed by S Cuenca)
+
 ### Wishlist
 
 * Simulation with GTKwave (Proposed by Carlos Santiago Díaz)
@@ -60,4 +64,6 @@
 * Install Collections from GitHub (Proposed by Carlos)
 * Multiple system clock configuration (Proposed by Carlos & Salvador)
 * Rotate/Flip blocks (Proposed by Jose Pico)
-* Automatic same-name ports connection (Proposed by S Cuenca)
+* Tooltips for I/O ports in custom blocks (Proposed by Jose Pico)
+* Check hierarchy in file detection (constant blocks) to load only the correct files.
+* Define global variables (in empty code blocks)
