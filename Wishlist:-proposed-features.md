@@ -42,6 +42,10 @@ Moved to 0.3.1
 
 * <strike>Automatic same-name ports connection</strike> (Proposed by S Cuenca)
 
+Moved to 0.3.2
+
+* <strike>Replace block without removing the wires</strike> (Proposed by Andrés)
+
 ### Wishlist
 
 * Simulation with GTKwave (Proposed by Carlos Santiago Díaz)
@@ -60,10 +64,8 @@ Moved to 0.3.1
 * File > Recent projects (Proposed by Juanma Rico)
 * Add Peripherals (complex I/O blocks) (Proposed by Obijuan)
 * Group blocks (Proposed by Andrés)
-* Replace block without removing the wires (Proposed by Andrés)
 * Install Collections from GitHub (Proposed by Carlos)
 * Multiple system clock configuration (Proposed by Carlos & Salvador)
 * Rotate/Flip blocks (Proposed by Jose Pico)
 * Tooltips for I/O ports in custom blocks (Proposed by Jose Pico)
-* Check hierarchy in file detection (constant blocks) to load only the correct files.
 * Define global variables (in empty code blocks)
