@@ -49,13 +49,13 @@ Moved to 0.3.2
 ### Wishlist
 
 * Simulation with GTKwave (Proposed by Carlos Santiago Díaz)
-* Serial terminal integrated in Icestudio
+* <strike>Serial terminal integrated in Icestudio (available in nightly builds)</strike>
 * Generation of Finite state machines (Proposed by Carlos Santiago Díaz)
-* Test with Electron
-* Parametrized blocks
-* Iterative block edition
-* Refactor all graphics: jointjs has behavior problems with SVG, HTML elements, Mouse events and zIndexes.
-* Import modules with write access. Currently, when a module is imported into a project, you can only see the code, but cannot change anything. After using icestudio with real project, I think (obijuan) that it would be better if the modules can be changed inside the project. I really do not know if this is easy or hard to implement.  The changes should only happen in the module edited. If there are many instances of a module, only the one instance is changed
+* <strike>Test with Electron (discardted,new version redefine architecture)</strike>
+* <strike>Parametrized blocks(available in plugins with nightly builds)</strike>
+* <strike>Iterative block edition</strike>
+* <strike>Refactor all graphics: jointjs has behavior problems with SVG, HTML elements, Mouse events and zIndexes.</strike>
+* <strike>Import modules with write access. Currently, when a module is imported into a project, you can only see the code, but cannot change anything. After using icestudio with real project, I think (obijuan) that it would be better if the modules can be changed inside the project. I really do not know if this is easy or hard to implement.  The changes should only happen in the module edited. If there are many instances of a module, only the one instance is changed</strike>
 * Option for update the modules.  If you want to include a new updated version of a module, which have many instances in the current project, it would be great to have an option for doing that (all the modules updated)
 * Edit FPGA I/O pin by number (Proposed by Democrito)
 * Colored wires (Proposed by Democrito)
