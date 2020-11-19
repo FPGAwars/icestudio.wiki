@@ -19,6 +19,12 @@ wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 nvm install 10.17.0
 ```
+* Print the **node version** for **checking** that everything is ok:
+
+```
+$ node -v
+v10.17.0
+```
 
 ### Clone the icestudio repo
 
