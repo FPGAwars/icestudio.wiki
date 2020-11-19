@@ -4,6 +4,15 @@ The **latest development icestudio** can be found in the [develop branch](https:
 
 Follow these steps:
 
+### Installing dependencies
+
+For running icestudio you need to install **node 10.17.0**. You can install it very easily with these commands:
+
+* Install nvm
+
+```
+```
+
 ### Clone the icestudio repo
 
 ```
