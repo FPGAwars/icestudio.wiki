@@ -52,4 +52,3 @@ Just type this command and icestudio will show up:
 ```
 npm start
 ```
-
