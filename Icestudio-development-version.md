@@ -1,4 +1,11 @@
-The latest development icestudio can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
+The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
 
-## Executing the development version
+## Executing the development version in Ubuntu Linux 20.04
 
+Follow these steps:
+
+### Clone the icestudio repo
+
+```
+git clone https://github.com/FPGAwars/icestudio.git
+```
