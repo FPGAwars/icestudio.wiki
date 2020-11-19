@@ -6,9 +6,18 @@ Follow these steps:
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 10.17.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm). **Execute** these commands:
+For running icestudio you need to install **node 10.17.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
+
+* **Install nvm**:
 
 ```
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+```
+* **Close** the terminal and **open** it again. Nvm will be now ready
+* **Install node 10.17.0**:
+
+```
+nvm install 10.17.0
 ```
 
 ### Clone the icestudio repo
