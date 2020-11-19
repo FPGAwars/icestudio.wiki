@@ -14,4 +14,7 @@ Every Nightly build version comes with a version notes, where the more important
 
 * The file **version.html** should be renamed to **version-tag.html**, where tag is the version descriptor of the **previous nightly** (e.x 5.1n201120)
 * Start a new version.html for the current nightly version
+* Add the new tag version in the files:
+  * icestudio/package.json, package-lock.json
+  * icestudio/app/package.json, package-lock.json
 
