@@ -31,3 +31,25 @@ v10.17.0
 ```
 git clone https://github.com/FPGAwars/icestudio.git
 ```
+
+### Install de node dependencies
+
+* Enter into the icestudio folder
+
+```
+cd icestudio
+```
+
+* Install the node dependencies:
+
+```
+npm install
+```
+### Run icestudio develop
+
+Just type this command and icestudio will show up:
+
+```
+npm start
+```
+
