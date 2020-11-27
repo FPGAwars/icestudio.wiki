@@ -39,5 +39,7 @@ rm -r *
 python3 -m venv venv
 ```
 
-### Installing Apio
+### Installing Apio within the virtual environment
+
+
 
