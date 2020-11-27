@@ -6,15 +6,25 @@ These are the steps you should follow in order to install the toolchains manuall
 
 ## Ubuntu 20.04
 
-* Install python3:
+### System setup
+
+* Install **python3**:
 
 ```
 sudo apt install python3
 ```
 
-* Install the python virtual environment
+* Install the python **virtual environment** (venv)
 
 ```
 sudo apt install python3-venv
+```
+
+### Installing the virtual environment
+
+Go to your **home folder** and enter into the **.icestudio** directory. That folder is created the first time icestudio is executed and it stores the configuration and the installed toolchains
+
+```
+  cd ~/.icestudio
 ```
 
