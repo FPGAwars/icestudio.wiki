@@ -41,5 +41,27 @@ python3 -m venv venv
 
 ### Installing Apio within the virtual environment
 
+* Execute the command pip from the virtual environment for installing the apio package
 
+```
+venv/bin/pip install apio==0.5.4
+```
+### Installing the toolchain
 
+We will use Apio for downloading the toolchains needed. We want it to install the packages inside the .icestudio/apio folder
+
+* Set the **APIO_HOME_DIR** variable with the target folder for installing the toolchains:
+
+```
+export APIO_HOME_DIR=~/.icestudio/apio
+```
+
+* Install all the toolchains
+
+```
+venv/bin/apio install -a
+```
+
+### Run icestudio
+
+ 
