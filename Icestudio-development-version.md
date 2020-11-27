@@ -34,7 +34,7 @@ v10.17.0
 git clone https://github.com/FPGAwars/icestudio.git
 ```
 
-### Install de node dependencies
+### Install the node dependencies
 
 * Enter into the icestudio folder
 
