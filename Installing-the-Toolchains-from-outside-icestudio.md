@@ -22,9 +22,22 @@ sudo apt install python3-venv
 
 ### Installing the virtual environment
 
-Go to your **home folder** and enter into the **.icestudio** directory. That folder is created the first time icestudio is executed and it stores the configuration and the installed toolchains
+* Go to your **home folder** and enter into the **.icestudio** directory. That folder is created the first time icestudio is executed and it stores the configuration and the installed toolchains
 
 ```
-  cd ~/.icestudio
+cd ~/.icestudio
 ```
+
+* **Remove** all the files and folders within the **.icestudio directory**. You can do it graphically form the file manager or in the command line:
+
+```
+rm -r *
+```
+* Install the python virtual environment with this command:
+
+```
+python3 -m venv venv
+```
+
+### Installing Apio
 
