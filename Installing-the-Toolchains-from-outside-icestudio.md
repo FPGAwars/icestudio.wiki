@@ -66,3 +66,4 @@ venv/bin/apio install -a
 
 Launch icestudio. It will ask you to select your board and then you are done!
  
+![](https://github.com/FPGAwars/icestudio/raw/develop/wiki/Toolchain-external-installation/ubuntu-01.gif)
