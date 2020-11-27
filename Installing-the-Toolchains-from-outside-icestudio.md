@@ -64,4 +64,5 @@ venv/bin/apio install -a
 
 ### Run icestudio
 
+Launch icestudio. It will ask you to select your board and then you are done!
  
