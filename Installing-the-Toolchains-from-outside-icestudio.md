@@ -1,4 +1,4 @@
-Icestudio will install all the toolchains needed the first time is executed. Or you can doo it manually from the Tools/Toolchian/Install menu option.
+Icestudio will install all the toolchains needed the first time is executed. Or you can do it manually from the Tools/Toolchian/Install menu option.
 
 But it may ocurr that for whatever the reason (a bug or an uninstalled dependency) the toolchain cannot be installed
 
