@@ -56,4 +56,13 @@ npm start
 ```
 
 ## Windowns 10
+TODO
+
+## MAC
+TODO
+
+# Apio development version
+
+The icestudio dev version uses the **apio development version**. When the toolchain is updated the **develop branch** from the apio repo is installed, so that the latest features are available for testing
+
 
