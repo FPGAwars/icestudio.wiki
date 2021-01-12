@@ -1,3 +1,7 @@
+## Contents
+
+## Introduction
+
 Icestudio will install all the toolchains needed the first time it is executed. Or you can do it manually from the **Tools/Toolchain/Install** menu option.
 
 But it may ocurr that for whatever the reason (a bug or an uninstalled dependency) the toolchain cannot be installed
