@@ -178,4 +178,6 @@ Launch icestudio. If you go to the **Tools/Toolchain** menu you will see the api
 
 You are ready to go!
 
- 
+## Links
+
+*   [venv — Creation of python virtual environments](https://docs.python.org/3/library/venv.html)  
