@@ -8,6 +8,7 @@
 * [Windows 10](#windows-10)  
   * [System setup](#system-setup-1)  
   * [Installing the virtual environment](#installing-the-virtual-environment-1)
+  * [Installing apio within the virtual environment](#installing-apio-within-the-virtual-environment-1)  
 
 ## Introduction
 
