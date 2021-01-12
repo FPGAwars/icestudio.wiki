@@ -172,7 +172,10 @@ C:\Users\Obijuan\.icestudio>venv\Scripts\apio install -a
 
 ### Run icestudio
 
-Launch icestudio. If you go to the Tools/Toolchain menu you will see the apio version installed
+Launch icestudio. If you go to the **Tools/Toolchain** menu you will see the apio version that has been installed
 
-(Picture)
+![](https://github.com/FPGAwars/icestudio/raw/develop/wiki/Toolchain-external-installation/windows-10-01.png)
+
+You are ready to go!
+
  
