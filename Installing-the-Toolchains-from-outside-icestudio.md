@@ -13,6 +13,7 @@
   * [Installing apio within the virtual environment](#installing-apio-within-the-virtual-environment-1)  
   * [Installling the Toolchain](#installing-the-toolchain-1)  
   * [Run Icestudio](#run-icestudio-1)  
+* [Links](#links)  
 
 ## Introduction
 
