@@ -15,6 +15,8 @@ These are the steps you should follow in order to install the toolchains **manua
 
 ## Ubuntu 20.04
 
+Follow these steps for installing the **FPGA toolchains** for icestudio from the command line in Ubuntu 20.04
+
 ### System setup
 
 * Install **python3**:
@@ -85,5 +87,12 @@ Launch icestudio. It will ask you to select your board and then you are done!
 ![](https://github.com/FPGAwars/icestudio/raw/develop/wiki/Toolchain-external-installation/ubuntu-01.gif)
 
 ## Windows 10
+
+Follow these steps for installing the **FPGA toolchains** for icestudio from the command line in Windows 10
+
+### System setup
+
+* Install **python3**:
+
 
 
