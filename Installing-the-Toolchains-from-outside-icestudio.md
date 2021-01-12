@@ -111,13 +111,17 @@ Once it is installed, open the command line and check again the version with the
 
 ### Installing the virtual environment
 
+Icestudio uses the a **virtual python environment** for installing packages without conflicting with the packages already installed in your system. 
+
 * Go to your **home folder** and enter into the **.icestudio** directory. That folder is created the first time icestudio is executed and it stores the configuration and the installed toolchains
 
 ```
-cd ~/.icestudio
+C:\Users\Obijuan>cd .icestudio
+
+C:\Users\Obijuan\.icestudio>
 ```
 
-* **Remove** all the files and folders within the **.icestudio directory**. You can do it graphically form the file manager or in the command line:
+* **Remove** the venv and apio folder if they exist. You can do it graphically form the file manager or in the command line:
 
 ```
 rm -r *
