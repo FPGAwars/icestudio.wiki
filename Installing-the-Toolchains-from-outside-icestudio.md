@@ -3,6 +3,7 @@
 * [Introduction](#introduction)  
 * [Ubuntu 20.04](#ubuntu-2004)  
   * [System setup](#system-setup)  
+* [Windows 10](#windows-10)  
 
 ## Introduction
 
