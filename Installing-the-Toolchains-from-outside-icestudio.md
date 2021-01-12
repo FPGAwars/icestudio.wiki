@@ -121,13 +121,16 @@ C:\Users\Obijuan>cd .icestudio
 C:\Users\Obijuan\.icestudio>
 ```
 
-* **Remove** the venv and apio folder if they exist. You can do it graphically form the file manager or in the command line:
+* **Remove** the **venv** and **apio** folders if they exist. You can do it graphically form the file manager or in the command line:
 
 ```
-rm -r *
+C:\Users\Obijuan\.icestudio>rmdir /s venv
+C:\Users\Obijuan\.icestudio>rmdir /s apio
 ```
-* Install the python virtual environment with this command:
+
+* Install the **python virtual environment** with this command:
 
 ```
-python3 -m venv venv
+C:\Users\Obijuan\.icestudio>python -m venv venv
 ```
+
