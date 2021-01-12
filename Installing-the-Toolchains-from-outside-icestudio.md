@@ -1,5 +1,7 @@
 ## Contents
 
+* [Introduction](#introduction)  
+
 ## Introduction
 
 Icestudio will install all the toolchains needed the first time it is executed. Or you can do it manually from the **Tools/Toolchain/Install** menu option.
