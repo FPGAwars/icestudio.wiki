@@ -3,6 +3,7 @@
 * [Introduction](#introduction)  
 * [Ubuntu 20.04](#ubuntu-2004)  
   * [System setup](#system-setup)  
+  * [Installing the virtual environment](#installing-the-virtual-environment)  
 * [Windows 10](#windows-10)  
   * [System setup](#system-setup-1)  
 
