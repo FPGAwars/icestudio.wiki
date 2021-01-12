@@ -159,16 +159,18 @@ We will use Apio for downloading the toolchains needed. We want it to install th
 * Set the **APIO_HOME_DIR** variable with the target folder for installing the toolchains:
 
 ```
-export APIO_HOME_DIR=~/.icestudio/apio
+C:\Users\Obijuan\.icestudio> set APIO_HOME_DIR=%USERPROFILE%\.icestudio\apio
 ```
 
 * Install all the toolchains
 
 ```
-venv/bin/apio install -a
+C:\Users\Obijuan\.icestudio>venv\Scripts\apio install -a
 ```
 
 ### Run icestudio
 
-Launch icestudio. It will ask you to select your board and then you are done!
+Launch icestudio. If you go to the Tools/Toolchain menu you will see the apio version installed
+
+(Picture)
  
