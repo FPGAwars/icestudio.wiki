@@ -95,5 +95,16 @@ Follow these steps for installing the **FPGA toolchains** for icestudio from the
 
 * Install **python3**:
 
+Before installing anything, check if you already have python 3.6 or greather already installed. Just open a windows command line (cmd) a execute this command:
+
+```
+C:\Users\Obijuan>python --version
+Python 3.8.2
+```
+
+If the version is greather or equal to python 3.6, everything is fine. If you have another version or python is not installed, download the latest version from this site: [Python downloads](https://www.python.org/downloads/) and install it
+
+Once it is installed, open the command line and check again the version with the previous command: `python --version`
+
 
 
