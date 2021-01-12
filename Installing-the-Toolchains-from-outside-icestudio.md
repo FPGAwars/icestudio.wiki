@@ -5,6 +5,7 @@
   * [System setup](#system-setup)  
   * [Installing the virtual environment](#installing-the-virtual-environment)  
   * [Installing apio within the virtual environment](#installing-apio-within-the-virtual-environment)  
+  * [Installing the toolchain](#installing-the-toolchain)  
 * [Windows 10](#windows-10)  
   * [System setup](#system-setup-1)  
   * [Installing the virtual environment](#installing-the-virtual-environment-1)
