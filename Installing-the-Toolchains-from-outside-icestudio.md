@@ -11,7 +11,8 @@
   * [System setup](#system-setup-1)  
   * [Installing the virtual environment](#installing-the-virtual-environment-1)
   * [Installing apio within the virtual environment](#installing-apio-within-the-virtual-environment-1)  
-  * [Installling the Toolchain](#installing-the-toolchain-1)
+  * [Installling the Toolchain](#installing-the-toolchain-1)  
+  * [Run Icestudio](#run-icestudio-1)  
 
 ## Introduction
 
