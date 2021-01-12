@@ -149,3 +149,24 @@ C:\Users\Obijuan\.icestudio> venv\Scripts\pip install apio
 ```
 C:\Users\Obijuan\.icestudio> venv\Scripts\pip install apio==0.5.4
 ```
+
+### Installing the toolchain
+
+We will use Apio for downloading the toolchains needed. We want it to install the packages inside the .icestudio/apio folder
+
+* Set the **APIO_HOME_DIR** variable with the target folder for installing the toolchains:
+
+```
+export APIO_HOME_DIR=~/.icestudio/apio
+```
+
+* Install all the toolchains
+
+```
+venv/bin/apio install -a
+```
+
+### Run icestudio
+
+Launch icestudio. It will ask you to select your board and then you are done!
+ 
