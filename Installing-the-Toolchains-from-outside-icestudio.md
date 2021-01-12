@@ -135,3 +135,16 @@ C:\Users\Obijuan\.icestudio>rmdir /s apio
 C:\Users\Obijuan\.icestudio>python -m venv venv
 ```
 
+### Installing Apio within the virtual environment
+
+* Execute the command **pip** from the **virtual environment** for installing the **latest stable apio package**
+
+```
+C:\Users\Obijuan\.icestudio> venv\Scripts\pip install apio
+```
+
+* (Optional) If you need a **specific apio version** execute the previous command adding the version number:
+
+```
+C:\Users\Obijuan\.icestudio> venv\Scripts\pip install apio==0.5.4
+```
