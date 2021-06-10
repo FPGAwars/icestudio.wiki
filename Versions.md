@@ -10,15 +10,12 @@ Information about different icestudio Releases
 
 ## Version 0.5.1
 
+This version is focused on upgrading core components, fixing bugs, and some optimizations, oriented to better handle large designs. We hope you enjoy this new version, if you want to know the new features included you can view this video recorded by [@Obijuan_cube](https://twitter.com/Obijuan_cube) (in Spanish)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/mxnWXmacY1I/0.jpg)](https://www.youtube.com/watch?v=mxnWXmacY1I)
+
+
 ```
-<h1>{{ 'Icestudio  (v0.5.1)' | translate }}</h1>
-            <hr>
-            <p>{{ 'Welcome to Icestudio, this version is focused on upgrading core components, fixing bugs, and some optimizations, oriented to better handle large designs.' | translate }}</p>
-            <p>{{ 'We hope you enjoy this new version, if you want to know the new features included you can view this video recorded by' | translate }} <a  ng-click="openUrl('https://twitter.com/Obijuan_cube',$event)" href="https://twitter.com/Obijuan_cube" >@Obijuan_cube</a>:</p>
-            <div class="video-responsive">
-                <a  ng-click="openUrl('https://www.youtube.com/watch?v=mxnWXmacY1I',$event)"  href="https://www.youtube.com/watch?v=mxnWXmacY1I"><img class="img-responsive" src="resources/images/version-notes/0.5.1-nightly/poster.png"></a>
-            </div>
-            <br/>
             <h2>{{'New SOCs' | translate }}</h2>
             <p>{{'It has never been so easy to implement a SOC in an FPGA. Introducing the first two blocks to implement RISC-V and Z80 processors!' | translate }}</p>
             <p>{{'Download or clone and use these SOCs as Icestudio blocks:' | translate }}</p>
