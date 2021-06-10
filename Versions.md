@@ -6,7 +6,6 @@ Information about different icestudio Releases
 | --------------------------|--------------------|
 | [0.5.0](#version-050)     | **Fast & Furious** |
 
-TODO
 
 ## Version 0.5.0
 
@@ -32,19 +31,10 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/generic.gif)
 
+* **Labels**. The labels allow us to connect blocks without using wires
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/labels.gif)  
 
-TODO
+* **Automatic check for new versions**. You will receive notifications when new versions of Icestudio are available
 
-```
-            <h2>{{'Labels' |translate}}</h2>
-            <p>{{'The use of labels permits clarify larger designs, connecting blocks without wires.'|translate}}</p>
- 
-            <p style="padding:20px;"><img  style="width:100%;max-width:927px;" src="resources/images/version-notes/0.5.0-dev/labels.gif"></p>
-            <h2>{{'Automatic check for new versions' |translate }}</h2>
-            <p>{{'Because Icestudio is in actively development it is important to stay your icestudio in the last version. Now we are notifying you!'|translate}}</p>
-
-            <p style="padding:20px;"><img  style="width:100%;max-width:927px;" src="resources/images/version-notes/0.5.0-dev/checkforupdates.gif"></p>
-            -->       
-
-```
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/checkforupdates.gif)
