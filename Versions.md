@@ -19,10 +19,11 @@ This version is focused on upgrading core components, fixing bugs, and some opti
   * [Z80 SOC for Icestudio](https://github.com/Obijuan/Z80-FPGA)
   * [RISC-V SOC for Icestudio](https://github.com/Obijuan/RISC-V-FPGA)
 
+* **New community blocks**. The [FPGAwars](http://fpgawars.github.io/) community has been very active and there are interesting new blocks for Icestudio:
+
+  * [Collection-Jedi](https://github.com/FPGAwars/Collection-Jedi). New blocks in the indispensable Jedi Collection
+
 ```
-            <h2>{{'New community blocks' | translate }}</h2>
-            <p><a  ng-click="openUrl('http://fpgawars.github.io/',$event)"  href="http://fpgawars.github.io/">FPGAWars</a> {{'community has been very active and there are interesting new blocks for Icestudio:' | translate }}</p>
-            <p><a  ng-click="openUrl('https://github.com/FPGAwars/Collection-Jedi',$event)"  href="https://github.com/FPGAwars/Collection-Jedi">New blocks in the indispensable Jedi Collection</a>.</p>
             <p><a   ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits',$event)"  href="https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits">16bit SPI Master</a> by <a  ng-click="openUrl('https://github.com/Democrito',$event)"  href="https://github.com/Democrito">Demócrito</a>.</p>
             <p><a  ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write',$event)"   href="https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write">Write only i2C</a> by <a   ng-click="openUrl('https://github.com/Democrito',$event)" href="https://github.com/Democrito">Demócrito</a>.</p>
             <br/>
