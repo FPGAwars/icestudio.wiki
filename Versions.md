@@ -10,7 +10,7 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n200331
 
-TODO
+* Initial support for the serial terminal in Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200331/serial-terminal.jpg) 
 
