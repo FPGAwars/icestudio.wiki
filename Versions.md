@@ -26,24 +26,22 @@ For the moment, the developed plugins help us to define the public API and speci
   * [Z80 SOC for Icestudio](https://github.com/Obijuan/Z80-FPGA)  
   * [RISC-V SOC for Icestudio](https://github.com/Obijuan/RISC-V-FPGA)  
 
-* **New collections**. A collection is a group of blocks ready to use. There are a lot of powerful blocks!
+* **More Collections!**. A collection is a group of blocks ready to use. There are a lot of powerful blocks!
   * New blocks in the indispensable [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi), by [Obijuan](https://github.com/Obijuan)
   * [Coleccion-FPGA-Icestudio](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio): Components used in the Spanish vocational training centers on electronic maintenance by [Ion Hernández](https://twitter.com/ionhs_FP)  
-  * [Collection-stdio](https://github.com/FPGAwars/Collection-stdio): Blocks for Standard Input-Output in different devices, by [Obijuan](https://github.com/Obijuan)
+  * [Collection-stdio](https://github.com/FPGAwars/Collection-stdio): Blocks for Standard Input-Output in different devices, by [Obijuan](https://github.com/Obijuan)  
+  * [iceCrystal](https://github.com/cavearr/icecrystal): Block Collection to drive graphic displays from Open Source FPGAs, by [Carlos Venegas](https://github.com/cavearr)  
+  * [Collection-iPxs](https://github.com/sergicuen/collection-iPxs): Icestudio PiXel Stream collection. Generate video VGA or static images, by [https://github.com/sergicuen](Sergio Cuenca)  
+  * [Collection-kefir_i](https://github.com/set-soft/collection-kefir_i): Collection for the Kefir I board in Icestudio, by [Salvador E. Tropea](https://github.com/set-soft)
+
+* **Blocks from the community!**
+  * [OLED blocks and experiments](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/fpga-wars-explorando-el-lado-libre/lea8VkKIhV4/VzAMxtBUBwAJ), by [Democrito](https://github.com/Democrito)  
+  * [ESP8266-ESP-01 WIFI block](https://github.com/vascodh/Chapuzas-con-FPGA-S-Libres/tree/master/Controladores/Esp8266-ESP-01), by [Diego Harosteguy](https://github.com/vascodh)  
 
 TODO
 
 ```
-            <p><a  ng-click="openUrl('https://github.com/cavearr/icecrystal',$event)"  href="https://github.com/cavearr/icecrystal">Icestudio Block Collection to drive graphic displays from Open Source FPGAs</a> by <a ng-click="openUrl('https://github.com/cavearr',$event)" href="https://github.com/cavearr">Carlos Venegas</a>.</p>
-            <p><a  ng-click="openUrl('https://github.com/sergicuen/collection-iPxs',$event)"  href="https://github.com/sergicuen/collection-iPxs">Icestudio PiXel Stream collection. Generate video VGA or static images</a> by <a ng-click="openUrl('https://github.com/sergicuen',$event)" href="https://github.com/sergicuen">Sergio Cuenca</a>.</p>
-            <p><a  ng-click="openUrl('https://github.com/juanmard/collection-Pong',$event)"  href="https://github.com/juanmard/collection-Pong">Icestudio PiXel Stream collection for the game Pong</a>  by <a ng-click="openUrl('https://github.com/juanmard',$event)" href="https://github.com/juanmard">Juan Manuel Rico</a>.</p>
-            <p><a  ng-click="openUrl('https://github.com/set-soft/collection-kefir_i',$event)"  href="https://github.com/set-soft/collection-kefir_i">Collection for the Kefir I board in Icestudio</a> by <a ng-click="openUrl('https://github.com/set-soft',$event)" href="https://github.com/set-soft">Salvador E. Tropea</a>.</p>
-            <br/>
-
-            <h2>{{'New community blocks' | translate }}</h2>
-            <p><a  ng-click="openUrl('https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/fpga-wars-explorando-el-lado-libre/lea8VkKIhV4/VzAMxtBUBwAJ',$event)"  href="https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/fpga-wars-explorando-el-lado-libre/lea8VkKIhV4/VzAMxtBUBwAJ">OLED blocks and experiments</a> by  <a  ng-click="openUrl('https://github.com/Democrito',$event)"  href="https://github.com/Democrito">Demócrito</a>.</p>
-            <p><a  ng-click="openUrl('https://github.com/vascodh/Chapuzas-con-FPGA-S-Libres/tree/master/Controladores/Esp8266-ESP-01',$event)"  href="https://github.com/vascodh/Chapuzas-con-FPGA-S-Libres/tree/master/Controladores/Esp8266-ESP-01">ESP8266-ESP-01 WIFI block</a> by <a  ng-click="openUrl('https://github.com/vascodh',$event)"  href="https://github.com/vascodh">Diego Harosteguy</a>.</p>
-            <p><a   ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits',$event)"  href="https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits">16 bit SPI Master</a> by <a  ng-click="openUrl('https://github.com/Democrito',$event)"  href="https://github.com/Democrito">Demócrito</a>.</p>
+ <p><a   ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits',$event)"  href="https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits">16 bit SPI Master</a> by <a  ng-click="openUrl('https://github.com/Democrito',$event)"  href="https://github.com/Democrito">Demócrito</a>.</p>
             <p><a  ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write',$event)"   href="https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write">Write only I2C</a> by <a   ng-click="openUrl('https://github.com/Democrito',$event)" href="https://github.com/Democrito">Demócrito</a>.</p>
             <br/>
             <h2>{{'On the Media'}}</h2>
