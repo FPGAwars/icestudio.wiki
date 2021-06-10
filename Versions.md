@@ -14,14 +14,12 @@ This version is focused on upgrading core components, fixing bugs, and some opti
 
 [![Click to see the youtube video](http://img.youtube.com/vi/mxnWXmacY1I/0.jpg)](https://www.youtube.com/watch?v=mxnWXmacY1I)
 
+* **New SOCs**. It has never been so easy to implement a SOC in an FPGA. Introducing the first two blocks to implement RISC-V and Z80 processors! Download or clone and use these SOCs as Icestudio blocks:
+
+  * [Z80 SOC for Icestudio](https://github.com/Obijuan/Z80-FPGA)
+  * [RISC-V SOC for Icestudio](https://github.com/Obijuan/RISC-V-FPGA)
 
 ```
-            <h2>{{'New SOCs' | translate }}</h2>
-            <p>{{'It has never been so easy to implement a SOC in an FPGA. Introducing the first two blocks to implement RISC-V and Z80 processors!' | translate }}</p>
-            <p>{{'Download or clone and use these SOCs as Icestudio blocks:' | translate }}</p>
-            <p><a  ng-click="openUrl('https://github.com/Obijuan/Z80-FPGA',$event)" href="https://github.com/Obijuan/Z80-FPGA">Z80 SOC for Icestudio</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a>.</p>
-            <p><a   ng-click="openUrl('https://github.com/Obijuan/RISC-V-FPGA',$event)" href="https://github.com/Obijuan/RISC-V-FPGA">RISC-V SOC for Icestudio</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a>.</p>
-            <br/>
             <h2>{{'New community blocks' | translate }}</h2>
             <p><a  ng-click="openUrl('http://fpgawars.github.io/',$event)"  href="http://fpgawars.github.io/">FPGAWars</a> {{'community has been very active and there are interesting new blocks for Icestudio:' | translate }}</p>
             <p><a  ng-click="openUrl('https://github.com/FPGAwars/Collection-Jedi',$event)"  href="https://github.com/FPGAwars/Collection-Jedi">New blocks in the indispensable Jedi Collection</a>.</p>
