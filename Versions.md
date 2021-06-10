@@ -4,6 +4,7 @@ Information about different icestudio Releases
 
 | Version number            | Comments           |
 | --------------------------|--------------------|
+| [0.5.1](#version-051)     |                    |
 | [0.5.0](#version-050)     | **Fast & Furious** |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
 
