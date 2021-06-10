@@ -8,6 +8,12 @@ Information about different icestudio Releases
 | [0.5.0](#version-050)     | **Fast & Furious** |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
 
+## Version 0.5.1n200331
+
+TODO
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200331/serial-terminal.jpg) 
+
 ## Version 0.5.1
 
 This version is focused on upgrading core components, fixing bugs, and some optimizations, oriented to better handle large designs. We hope you enjoy this new version, if you want to know the new features included you can view this **video** recorded by [@Obijuan_cube](https://twitter.com/Obijuan_cube) (in Spanish) (Click on the image to watch it in youtube)
