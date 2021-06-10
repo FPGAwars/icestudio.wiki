@@ -36,32 +36,16 @@ For the moment, the developed plugins help us to define the public API and speci
 * **Blocks from the community!**
   * [OLED blocks and experiments](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/fpga-wars-explorando-el-lado-libre/lea8VkKIhV4/VzAMxtBUBwAJ), by [Democrito](https://github.com/Democrito)  
   * [ESP8266-ESP-01 WIFI block](https://github.com/vascodh/Chapuzas-con-FPGA-S-Libres/tree/master/Controladores/Esp8266-ESP-01), by [Diego Harosteguy](https://github.com/vascodh)  
-  * [16 bit SPI Master](https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits), by [Democrito](https://github.com/Democrito) 
+  * [16 bit SPI Master](https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits), by [Democrito](https://github.com/Democrito)  
+  * [Write only I2C](https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write), by [Democrito](https://github.com/Democrito)
 
-TODO
+* **On the media**. We remind you of this video that explains the new feature of copy-paste or copy-clone block, recorded by [Obijuan](https://github.com/Obijuan)
 
-```
-            <p><a  ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write',$event)"   href="https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write">Write only I2C</a> by <a   ng-click="openUrl('https://github.com/Democrito',$event)" href="https://github.com/Democrito">Demócrito</a>.</p>
-            <br/>
-            <h2>{{'On the Media'}}</h2>
-            <p>{{ 'We remind you of this video that explains the new feature of copy-paste or copy-clone block, recorded by' | translate }} <a  ng-click="openUrl('https://twitter.com/Obijuan_cube',$event)" href="https://twitter.com/Obijuan_cube" >@Obijuan_cube</a>:</p>
-            <div class="video-responsive">
-                <a  ng-click="openUrl('https://www.youtube.com/watch?v=mxnWXmacY1I',$event)"  href="https://www.youtube.com/watch?v=mxnWXmacY1I"><img class="img-responsive" src="resources/images/version-notes/0.5.1-nightly/poster.png"></a>
-            </div>
- <br/>
-            <h2>{{'Community News' | translate }}</h2>
-            <p><a  ng-click="openUrl('https://hackaday.io/project/164932-axiom-100kw-motor-controller',$event)"  href="https://hackaday.io/project/164932-axiom-100kw-motor-controller">Marcos Chaparro and his team</a> have been finalists in the  <a  ng-click="openUrl('https://prize.supplyframe.com/',$event)"  href="https://prize.supplyframe.com/">Hackaday prize 2019</a>!, using Icestudio and the FPGA open source toolchain.</p>
-            <br/>
-            <h2>{{'Acknowledgment' | translate }}</h2>
-            <p>This release has been possible thanks to the great work done by Carlos Venegas (Charliva at FPGAwars community and @cavearr at github or twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!</p>
-            <p>Thanks to Tim Rudy (https://github.com/TimRudy) for language fixes.</p>
-            <br/>
-            <br/>
-            <p><strong>This is a nightly build and there can be some bugs. If you find one, please submit an issue at <a  ng-click="openUrl('https://github.com/FPGAwars/icestudio/issues',$event)" href="https://github.com/FPGAwars/icestudio/issues">Icestudio repository</a>, indicating with a tag [nightly] in the issue subject</a></strong></p>
-            <br>
-            <p>Icestudio is part of <a ng-click="openUrl('http://fpgawars.github.io/')">FPGAwars</a> community</p>
-        </div>
-```
+[![Click to see the youtube video](http://img.youtube.com/vi/mxnWXmacY1I/0.jpg)](https://www.youtube.com/watch?v=mxnWXmacY1I)
+
+* **Acknowledgments**.  
+  * This release has been possible thanks to the great work done by [Carlos Venegas](https://github.com/cavearr) (Charliva at FPGAwars community and @cavearr at github or twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!
+  * Thanks to [Tim Rudy](https://github.com/TimRudy) for language fixes
 
 ## Version 0.5.1n200331
 
