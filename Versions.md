@@ -6,15 +6,16 @@ TODO
 
 ## Version 0.5.0
 
+Wellcome to **Fast & Furious**, Icestudio version, focused on upgrading its core components, fix bugs, and optimizacion. There are a number of updates in this version that we hope you will like, some of the key highlights include:
+
+* **Submodule edition**. This version improve the edition capatabilities, including the possibility of editing block contents
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/block-edition.gif)
+
+
+TODO
 
 ```
-<p>{{ 'Wellcome to Fast & Furious, Icestudio version, focused on upgrading its core components, fix bugs, and optimizacion' | translate }}</p>
-            <!--<p>{{ 'There are a number of updates in this version that we hope you will like, some of the key highlights include:' | translate }}</p>
-            
-            <h2>{{'Submodule edition' | translate }}</h2>
-            <p>{{'This version improve the edition capatabilities, including the possibility of editing block contents.' | translate }}</p>
-            <p style="padding:20px;"><img style="width:100%;max-width:927px;" src="resources/images/version-notes/0.5.0-dev/block-edition.gif"></p>
-
             <h2>{{'Copy & Paste OR Copy & Clone blocks' | translate }}</h2>
             <p>{{'Submodule edition affect at all of the same block types. For example if you have in you design six AND blocks, if you modify one of them, yo modify all of them.' | translate }}</p>
             <p>{{'This is a very powerfull feature to maintain large designs.' | translate }}</p>
