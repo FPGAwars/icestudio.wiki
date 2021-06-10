@@ -27,7 +27,7 @@ This version is focused on upgrading core components, fixing bugs, and some opti
 
 * **Community News**:
 
-  * [https://hackaday.io/project/164932-axiom-100kw-motor-controller](Axiom: 100+kW Motor Controller): Marcos Chaparro and his team have been finalists in the [Hackaday prize 2019](https://prize.supplyframe.com/), using Icestudio and the FPGA open source toolchain 
+  * [Axiom: 100+kW Motor Controller](https://hackaday.io/project/164932-axiom-100kw-motor-controller): Marcos Chaparro and his team have been finalists in the [Hackaday prize 2019](https://prize.supplyframe.com/), using Icestudio and the FPGA open source toolchain 
 
 ## Version 0.5.0
 
