@@ -12,25 +12,18 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n200403
 
+Icestudio nightly build (v0.5.1n200403). This version is focused on upgrading core components, fixing bugs, compatibility with **OSX Mojave** and **Catalina** and some **optimizations**, oriented to better handle large designs. To highlight, this version works with **nextpnr** and supports the **ECP5 FPGA family**, and it includes the first attempt at a **plugin system**, including a working serial terminal
+
+* **Plugin system in progress**. This version includes the first **plugin system core**. The developer's API is coming, and soon it will be possible to develop plugins to extend Icestudio functionality.
+
+For the moment, the developed plugins help us to define the public API and specifications, providing, along the way, amazing functionalities for users. In this release you can play with a serial terminal embedded in Icestudio - very powerful for testing purposes
+
+* **NEXTPNR toolchain and ECP5 READY!**. Special thanks to [Miodrag Milanović](https://github.com/mmicko)(mmicko) for providing support for **nextpnr toolchain** in both **APIO** and **Icestudio**. Now the ECP5 FPGA family can be used in Icestudio. That is a big step forward! 
+
 TODO
 
-```
-<div class="version-info-tab--body--content">
-
-            <h1>{{ 'Icestudio nightly build (v0.5.1n200403)' | translate }}</h1>
-            <hr>
-            <p>{{ 'Welcome to Icestudio: This version is focused on upgrading core components, fixing bugs, compatibility with OSX Mojave and Catalina and some optimizations, oriented to better handle large designs. To highlight, this version works with nextpnr and supports the ECP5 FPGA family, and it includes the first attempt at a plugin system, including a working serial terminal.' | translate }}</p>
-            <br/>
-            <h2>{{ 'Plugin system in progress' | translate }}</h2>
-            <p>{{ 'This version includes the first plugin system core. The developer\'s API is coming, and soon you can develop plugins to extend Icestudio functionality.' | translate }}</p>
-            <p>{{ 'For the moment, plugins developed help us to define the public API and specifications, providing, along the way, amazing functionalities for users.' | translate }}</p>
-            <p>{{ 'In this release you can play with a serial terminal embedded in Icestudio - very powerful for testing purposes.' | translate }}</p>
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n200331/serial-terminal.jpg"></p>
-            <br/>
-            <h2>NEXTPNR toolchain and ECP5 READY!</h2>
-            <p>Special thanks to micko for providing support for nextpnr toolchain in both APIO and Icestudio. Now the ECP5 FPGA family can be used in Icestudio. That is a big step forward!</p>
-
-            <br/>
+```    
+          
             <h2>{{'New SOCs' | translate }}</h2>
             <p>{{'It has never been so easy to implement a SOC in an FPGA. Drag and Drop your cores!' | translate }}</p>
             <p>{{'Download or clone repositories and use these SOCs as Icestudio blocks:' | translate }}</p>
