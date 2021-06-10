@@ -10,7 +10,7 @@ Information about different icestudio Releases
 
 ## Version 0.5.1
 
-This version is focused on upgrading core components, fixing bugs, and some optimizations, oriented to better handle large designs. We hope you enjoy this new version, if you want to know the new features included you can view this video recorded by [@Obijuan_cube](https://twitter.com/Obijuan_cube) (in Spanish)
+This version is focused on upgrading core components, fixing bugs, and some optimizations, oriented to better handle large designs. We hope you enjoy this new version, if you want to know the new features included you can view this **video** recorded by [@Obijuan_cube](https://twitter.com/Obijuan_cube) (in Spanish) (Click on the image to watch it in youtube)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/mxnWXmacY1I/0.jpg)](https://www.youtube.com/watch?v=mxnWXmacY1I)
 
