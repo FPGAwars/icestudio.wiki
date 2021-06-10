@@ -22,18 +22,21 @@ Wellcome to **Fast & Furious**, Icestudio version, focused on upgrading its core
 
 But, if you **copy** and **clone** a block, it will be independent from the original block. Later modifications will only affect to this block (not the others)
 
-When clonning blocks, it is very important than you **change the block information** to identify the new features
+When cloning blocks, it is important to **change the block information** for describing the new features
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/copy-clone.gif)
+
+* **Generic blocks**.  When developing a new Collection, if it very helpfull to use **Generic blocks** as templates. When placing a Generic block from a collection, it acts as a clone, and you can modify it **without** doing a **copy and clone operation**
+
+Generics blocks can be created easily just by adding the prefix **Generic-**
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/generic.gif)
+
+
 
 TODO
 
 ```
-            <h2>{{'Generic blocks' |translate}}</h2>
-            <p>{{'If you are developing a collection, you can make Generic blocks that works as templates. When you insert a generic block from a collection, acts as a clone for rapidly modifications without do a copy and clone operation.'|translate}}</p>
-            <p>{{'To do it, only is necessary that prefix the block identifier with Generic-' |translate}}</p>
-
-            <p style="padding:20px;"><img  style="width:100%;max-width:927px;" src="resources/images/version-notes/0.5.0-dev/generic.gif"></p>
             <h2>{{'Labels' |translate}}</h2>
             <p>{{'The use of labels permits clarify larger designs, connecting blocks without wires.'|translate}}</p>
  
