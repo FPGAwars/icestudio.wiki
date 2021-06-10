@@ -23,18 +23,17 @@ For the moment, the developed plugins help us to define the public API and speci
 * **New SOCs**. It has never been so easy to implement a **SOC** in an **FPGA**. Drag and Drop your cores!. Download or clone repositories and use these SOCs as **Icestudio blocks**:
 
   * [J1A-SWAPFORTH SOC for Icestudio](https://github.com/Obijuan/j1a-icestudio), by [Obijuan](https://github.com/Obijuan)  
+  * [Z80 SOC for Icestudio](https://github.com/Obijuan/Z80-FPGA)  
+  * [RISC-V SOC for Icestudio](https://github.com/Obijuan/RISC-V-FPGA)  
+
+* **New collections**. A collection is a group of blocks ready to use. There are a lot of powerful blocks!
+  * New blocks in the indispensable [Jedi Collection](https://github.com/FPGAwars/Collection-Jedi), by [Obijuan](https://github.com/Obijuan)
+  * [Coleccion-FPGA-Icestudio](https://github.com/ionhsFP/Coleccion-FPGA-Icestudio): Components used in the Spanish vocational training centers on electronic maintenance by [Ion Hernández](https://twitter.com/ionhs_FP)  
+  * [Collection-stdio](https://github.com/FPGAwars/Collection-stdio): Blocks for Standard Input-Output in different devices, by [Obijuan](https://github.com/Obijuan)
 
 TODO
 
-```    
-            <p><a  ng-click="openUrl('https://github.com/Obijuan/Z80-FPGA',$event)" href="https://github.com/Obijuan/Z80-FPGA">Z80 SOC for Icestudio</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a>.</p>
-            <p><a   ng-click="openUrl('https://github.com/Obijuan/RISC-V-FPGA',$event)" href="https://github.com/Obijuan/RISC-V-FPGA">RISC-V SOC for Icestudio</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a>.</p>
-            <br/>
-            <h2>{{'New collections' | translate }}</h2>
-            <p>{{ 'A collection is a group of blocks ready to use. There are a lot of powerful blocks!:'| translate}}</p>
-            <p><a  ng-click="openUrl('https://github.com/FPGAwars/Collection-Jedi',$event)"  href="https://github.com/FPGAwars/Collection-Jedi">New blocks in the indispensable Jedi Collection</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a></p>
-            <p><a  ng-click="openUrl('https://github.com/ionhsFP/Coleccion-FPGA-Icestudio',$event)"  href="https://github.com/ionhsFP/Coleccion-FPGA-Icestudio">Components used in the Spanish vocational training centers on electronic maintenance </a> by <a ng-click="openUrl('https://twitter.com/ionhs_FP',$event)" href="https://twitter.com/ionhs_FP">Ion Hernández</a>.</p>
-            <p><a  ng-click="openUrl('https://github.com/FPGAwars/Collection-stdio',$event)"  href="https://github.com/FPGAwars/Collection-stdio">Blocks for Standard Input-Output in different devices.</a> by <a   ng-click="openUrl('https://github.com/Obijuan',$event)" href="https://github.com/Obijuan">Obijuan</a></p>
+```
             <p><a  ng-click="openUrl('https://github.com/cavearr/icecrystal',$event)"  href="https://github.com/cavearr/icecrystal">Icestudio Block Collection to drive graphic displays from Open Source FPGAs</a> by <a ng-click="openUrl('https://github.com/cavearr',$event)" href="https://github.com/cavearr">Carlos Venegas</a>.</p>
             <p><a  ng-click="openUrl('https://github.com/sergicuen/collection-iPxs',$event)"  href="https://github.com/sergicuen/collection-iPxs">Icestudio PiXel Stream collection. Generate video VGA or static images</a> by <a ng-click="openUrl('https://github.com/sergicuen',$event)" href="https://github.com/sergicuen">Sergio Cuenca</a>.</p>
             <p><a  ng-click="openUrl('https://github.com/juanmard/collection-Pong',$event)"  href="https://github.com/juanmard/collection-Pong">Icestudio PiXel Stream collection for the game Pong</a>  by <a ng-click="openUrl('https://github.com/juanmard',$event)" href="https://github.com/juanmard">Juan Manuel Rico</a>.</p>
