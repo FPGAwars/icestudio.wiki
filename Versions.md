@@ -38,3 +38,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 * **Automatic check for new versions**. You will receive notifications when new versions of Icestudio are available
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/checkforupdates.gif)
+
+## Versions <= 0.5
+
+[Earlier version documentation](https://icestudio.readthedocs.io/en/latest/)  
