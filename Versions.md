@@ -2,6 +2,10 @@ Information about different icestudio Releases
 
 ## Index
 
+| Version number            | Comments           |
+| --------------------------|--------------------|
+| [0.5.0](#version-050)     | **Fast & Furious** |
+
 TODO
 
 ## Version 0.5.0
