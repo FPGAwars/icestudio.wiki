@@ -16,15 +16,13 @@ Wellcome to **Fast & Furious**, Icestudio version, focused on upgrading its core
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/block-edition.gif)
 
+* **Copy & Paste OR Copy & Clone blocks**. Submodule edition affects all blocks of the same types. For example if you have in you design six AND blocks and you edit one, all of them will be changed. This is a very powerfull feature, very useful for maintaing large designs
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/copy-paste.gif)
+
 
 TODO
-
 ```
-            <h2>{{'Copy & Paste OR Copy & Clone blocks' | translate }}</h2>
-            <p>{{'Submodule edition affect at all of the same block types. For example if you have in you design six AND blocks, if you modify one of them, yo modify all of them.' | translate }}</p>
-            <p>{{'This is a very powerfull feature to maintain large designs.' | translate }}</p>
-
-            <p  style="padding:20px;"><img  style="width:100%;max-width:927px;" src="resources/images/version-notes/0.5.0-dev/copy-paste.gif"></p>
             <p>{{'In other way, if you copy and clone a block, you make it independently of the original block type and  the modifications only affect at this new block type' | translate }}</p>
             <p>{{'If you are clonning blocks, it is very important than you change block information to identify the new block features.' | translate }}</p>
             
