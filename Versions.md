@@ -21,7 +21,6 @@ For the moment, the developed plugins help us to define the public API and speci
 * **NEXTPNR toolchain and ECP5 READY!**. Special thanks to [Miodrag Milanović](https://github.com/mmicko) (mmicko) for providing support for **nextpnr toolchain** in both **APIO** and **Icestudio**. Now the ECP5 FPGA family can be used in Icestudio. That is a big step forward! 
 
 * **New SOCs**. It has never been so easy to implement a **SOC** in an **FPGA**. Drag and Drop your cores!. Download or clone repositories and use these SOCs as **Icestudio blocks**:
-
   * [J1A-SWAPFORTH SOC for Icestudio](https://github.com/Obijuan/j1a-icestudio), by [Obijuan](https://github.com/Obijuan)  
   * [Z80 SOC for Icestudio](https://github.com/Obijuan/Z80-FPGA)  
   * [RISC-V SOC for Icestudio](https://github.com/Obijuan/RISC-V-FPGA)  
