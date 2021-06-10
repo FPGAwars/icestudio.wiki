@@ -5,7 +5,7 @@ Information about different icestudio Releases
 | Version number            | Comments           |
 | --------------------------|--------------------|
 | [0.5.1n200403](#version-051n200403) |                 |
-| [0.5.1n200331](#version-051n200331) | Serial Terminal |
+| [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
