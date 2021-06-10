@@ -36,11 +36,11 @@ For the moment, the developed plugins help us to define the public API and speci
 * **Blocks from the community!**
   * [OLED blocks and experiments](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/fpga-wars-explorando-el-lado-libre/lea8VkKIhV4/VzAMxtBUBwAJ), by [Democrito](https://github.com/Democrito)  
   * [ESP8266-ESP-01 WIFI block](https://github.com/vascodh/Chapuzas-con-FPGA-S-Libres/tree/master/Controladores/Esp8266-ESP-01), by [Diego Harosteguy](https://github.com/vascodh)  
+  * [16 bit SPI Master](https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits), by [Democrito](https://github.com/Democrito) 
 
 TODO
 
 ```
- <p><a   ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits',$event)"  href="https://github.com/Democrito/FPGA-peripherals/tree/master/SPI16bits">16 bit SPI Master</a> by <a  ng-click="openUrl('https://github.com/Democrito',$event)"  href="https://github.com/Democrito">Demócrito</a>.</p>
             <p><a  ng-click="openUrl('https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write',$event)"   href="https://github.com/Democrito/FPGA-peripherals/tree/master/I2C_only_write">Write only I2C</a> by <a   ng-click="openUrl('https://github.com/Democrito',$event)" href="https://github.com/Democrito">Demócrito</a>.</p>
             <br/>
             <h2>{{'On the Media'}}</h2>
