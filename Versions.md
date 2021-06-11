@@ -40,27 +40,15 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Alchitry_CU_FPGA.jpg)
 
+* **Preliminary support for the Fomu FPGA board**, by [Carlos Venegas](https://github.com/cavearr) Thanks a lot! 😀️
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/fomu.jpg)  
+
+* **IceChips Collection**. [IceChips](https://github.com/TimRudy/ice-chips-verilog), is a library of all common discrete logic devices: The 74LS, 74HC, 74HCT family of chips, created by [Tim Rudy](https://github.com/TimRudy). Thank you very much
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/icechip-01.png)  
 
 ``` 
-            <h2>Initial support for the Fomu FPGA board</h2>
-            <p>{{ 'Preliminary support for the Fomu FPGA board, by ' | translate }}
-
-                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas (cavearr)</a>
-                {{ '. Thanks a lot! :-)' | translate }}
-
-                <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/fomu.jpg">
-            </p>
-
-            <h2>IceChips Collection</h2>
-            <p>
-                <a ng-click="openUrl('https://github.com/TimRudy/ice-chips-verilog', $event)" href="https://github.com/TimRudy/ice-chips-verilog">IceChips</a>
-                {{ ' is a library of all common discrete logic devices: The 74LS, 74HC, 74HCT family of chips, created by ' | translate }}
-                <a ng-click="openUrl('https://github.com/TimRudy', $event)" href="https://github.com/TimRudy">Tim Rudy</a>
-                {{ '. Thank you very much' | translate }}
-
-                <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/icechip-01.png">
-            </p>
 
             <h2>Camera OV7670: Video and color filtering</h2>
             <p>
