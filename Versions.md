@@ -4,6 +4,7 @@ Information about different icestudio Releases
 
 | Version number            | Comments           |
 | --------------------------|--------------------|
+| [0.5.1n200523](#version-051n200523)   |   |
 | [0.5.1n200403](#version-051n200403) | Nextpnr, ECP5 FPGA family, Initial plugin system  |
 | [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
