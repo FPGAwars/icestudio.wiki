@@ -4,8 +4,8 @@ Information about different icestudio Releases
 
 | Version number            | Comments           |
 | --------------------------|--------------------|
-| []()                      |
-| [0.5.1n200523](#version-051n200523)   | UI Theme Supportd. Dark Theme added  |
+| [0.5.1n201009](#version-051n201009) |   |
+| [0.5.1n200523](#version-051n200523)   | UI Theme Support. Dark Theme added  |
 | [0.5.1n200403](#version-051n200403) | Nextpnr, ECP5 FPGA family, Initial plugin system  |
 | [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
@@ -14,21 +14,13 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n201009
 
+Icestudio nightly build (v0.5.1n201009). Welcome to Icestudio!. This version adds the new **iceRok plugin** and several new boards:
+
+* **Initial Sigrok plugin**. Capture the signals in your designs and visualize them using [PulseView](https://sigrok.org/wiki/PulseView). Thanks to [Carlos Venegas](https://github.com/cavearr) 
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/sigrok-example.gif)
+
 ```
-  <h1>{{ 'Icestudio nightly build (v0.5.1n201009)' | translate }}</h1>
-            <hr>
-            <p>{{ 'Welcome to Icestudio!. This version adds the new iceRok plugin and several new boards:' | translate }}</p>
-            <br/>
-
-            <h2>{{ 'Initial Sigrok plugin' | translate }}</h2>
-            <p>{{ 'Capture the signals in your designs and visualize them using ' | translate }}
-                <a ng-click="openUrl('https://sigrok.org/wiki/PulseView', $event)" href="https://sigrok.org/wiki/PulseView">PulseView</a>
-                {{ '. Thanks to ' | translate }}
-                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas (cavearr)</a>
-            </p>
-
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/sigrok-example.gif"></p>
-
             <h2>{{ 'iceRok Collection' | translate }}</h2>
             <p>{{ 'Find the probe blocks for capturing data and examples on how to use the Sigrok plugin in the ' | translate }}
                 <a ng-click="openUrl('https://github.com/FPGAwars/iceRok', $event)" href="https://github.com/FPGAwars/iceRok">iceRok collection</a>
