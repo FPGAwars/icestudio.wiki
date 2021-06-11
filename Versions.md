@@ -19,20 +19,15 @@ Icestudio nightly build (v0.5.1n200523). Welcome to Icestudio!. This version fix
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200523/dark-theme.gif)
 
-```
+ To change UI theme, go to **Edit > Preferences > UI Theme**, select visual mode and restart Icestudio.
 
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n200523/dark-theme.gif"></p>
-            <br>
-            <p>{{'To change UI theme , go to Edit > Preferences > UI Theme  , select visual mode and restart Icestudio.'}}</p>
-            <br/>
-          
-            <h2>{{ 'STDIO collection' | translate }}</h2>
-            <p>{{ 'Still in development. Blocks for Standad Input and Output. Let your circuits communicate easily with the PC though the serial port' | translate }}</p>
-            <p>{{ 'Thanks to Obijuan!' | translate }}, <a ng-click="openUrl('https://github.com/FPGAwars/Collection-stdio',$event)" href="https://github.com/FPGAwars/Collection-stdio"> you can download from here.</a></p>
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n200523/stdio-matrix.gif"></p>
-            <br/>
+* [STDIO collection](https://github.com/FPGAwars/Collection-stdio). Still in development. Blocks for Standad Input and Output. Let your circuits communicate easily with the PC though the serial port. Thanks to [Obijuan](https://github.com/Obijuan) 
 
-           
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200523/stdio-matrix.gif)
+
+
+
+```      
             <h2>{{ 'LOVE-FPGA' | translate }}</h2>
             <p>{{ 'Still in development. Linking Of Virtual Electronics to FPGAs slightly_smiling_face. Use virtual components with real hardware for debugging without simulation' | translate }}</p>
             <p>{{ 'Thanks to Obijuan!' | translate }}, <a ng-click="openUrl('https://github.com/FPGAwars/LOVE-FPGA',$event)" href="https://github.com/FPGAwars/LOVE-FPGA"> you can download from here.</a></p>
