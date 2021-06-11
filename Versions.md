@@ -32,25 +32,11 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/ulx3s.jpg)
 
+* **Support for the EDU-CIAA-FPGA board**. The [EDU-CIAA-FPGA board](http://www.proyecto-ciaa.com.ar/devwiki/doku.php?id=desarrollo:edu-fpga) is fully supported. Many thanks to Roberto Dhios, Diego (vascodh), Facundo Larosa, Ramiro, Pablo V. and many others for their help in testing the board.
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/EDU-CIAA-FPGA.jpeg)
+
 ``` 
-       </p>
-                <div class="video-responsive">
-                    <a ng-click="openUrl('https://www.youtube.com/watch?v=JWnGnSOtm3I', $event)" href="https://www.youtube.com/watch?v=JWnGnSOtm3I">
-                        <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/ulx3s-video.png"></a>
-                </div>
-            </p>
-
-            <h2>Support for the EDU-CIAA-FPGA board</h2>
-            <p>{{ 'The ' | translate }}
-
-                <a ng-click="openUrl('http://www.proyecto-ciaa.com.ar/devwiki/doku.php?id=desarrollo:edu-fpga', $event)"
-                    href="http://www.proyecto-ciaa.com.ar/devwiki/doku.php?id=desarrollo:edu-fpga">EDU-CIAA-FPGA board</a>
-
-                {{ ' is fully supported. Many thanks to Roberto Dhios, Diego (vascodh), Facundo Larosa, Ramiro, Pablo V. and many others for their help in testing the board' | translate }}
-
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/EDU-CIAA-FPGA.jpeg"></p>
-            </p>
-
             <h2>Initial support for the Alchitry Cu FPGA board</h2>
             <p><a ng-click="openUrl('https://github.com/agoodney', $event)" href="https://github.com/agoodney">Andrew Goodney</a>
                 {{ ' has provided support for the ' | translate }}
