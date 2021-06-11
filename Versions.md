@@ -4,7 +4,7 @@ Information about different icestudio Releases
 
 | Version number            | Comments           |
 | --------------------------|--------------------|
-| [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! |
+| [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu FPGA board|
 | [0.5.1n200523](#version-051n200523)   | UI Theme Support. Dark Theme added  |
 | [0.5.1n200403](#version-051n200403) | Nextpnr, ECP5 FPGA family, Initial plugin system  |
 | [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
