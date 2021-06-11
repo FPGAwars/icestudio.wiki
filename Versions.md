@@ -50,31 +50,19 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 
 * **Camera OV7670: Video and color filtering**. The FPGA receives the video from the OV7670 camera, processes it and sends it to VGA. An 80x60 video image is displayed. Work done by [Felipe Machado](https://github.com/felipe-m). You can find more information on [this GitHub repo](https://github.com/JdeRobot/FPGA-robotics/tree/master/Projects/ComputerVision/ov7670_colorfilter) 
 
+(Click on the Image to see the Video on Youtube)
+
 [![Click to see the youtube video](http://img.youtube.com/vi/HEQOUGxpeGI/0.jpg)](https://www.youtube.com/watch?v=HEQOUGxpeGI)
 
+* **From Nand to Tetris: Hack CPU core**. The Hack CPU from the [Nand2tetris project](https://www.nand2tetris.org/) and all its components are available in the [nand2tetris-icestudio](https://github.com/Obijuan/nand2tetris-icestudio) collection, by [Obijuan](https://github.com/Obijuan) 
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris.jpg)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris.gif)  
+
+Thanks to [Carlos Venegas](https://github.com/cavearr) for adding support for the 
+![OLED display  ](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris-OLED.png)  
+
 ``` 
-
-            <h2>From Nand to Tetris: Hack CPU core</h2>
-            <p>
-                {{ 'The Hack CPU from the ' | translate }}
-
-                <a ng-click="openUrl('https://www.nand2tetris.org/', $event)" href="https://www.nand2tetris.org/">Nand2tetris project</a>
-
-                {{ 'and all its components are available in the ' | translate }}
-
-                <a ng-click="openUrl('https://github.com/Obijuan/nand2tetris-icestudio', $event)"
-                    href="https://github.com/Obijuan/nand2tetris-icestudio">nand2tetris-icestudio</a>
-
-                {{ ' collection ' | translate }}
-
-                by <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>
-                <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/Nand2tetris.jpg">
-                <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/Nand2tetris.gif">
-
-                Thanks to <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas</a>
-                for adding support for the OLED display
-                <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/Nand2tetris-OLED.png">
-            </p>
 
             <h2>Video Tutorials</h2>
             <p>
