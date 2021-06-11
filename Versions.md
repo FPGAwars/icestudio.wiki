@@ -60,7 +60,7 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris.gif)  
 
 Thanks to [Carlos Venegas](https://github.com/cavearr) for adding support for the 
-![OLED display  ](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris-OLED.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris-OLED.png) OLED display 
 
 ``` 
 
