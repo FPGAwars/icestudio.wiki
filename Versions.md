@@ -2,7 +2,7 @@ Information about different icestudio Releases
 
 ## Index
 
-| Version number            | Comments           |
+| Version                   | Comments           |
 | --------------------------|--------------------|
 | [0.5.1n210224](#version-051n210224) |   |
 | [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu FPGA board|
