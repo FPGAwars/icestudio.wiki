@@ -24,25 +24,16 @@ Icestudio nightly build (v0.5.1n201009). Welcome to Icestudio!. This version add
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/banner-icerok.png)  
 
+* **Support for the ULX3S Radiona board improved**. Many people from the FPGAwars community have received their [ULX3S board](https://ulx3s.github.io/) during these days. The support has been completed in Linux (both synthesis and upload). In Mac and Windows currently, only synthesis is supported. In [this video](https://www.youtube.com/watch?v=JWnGnSOtm3I) the synthesis and upload of the Blinky example is shown. 
+
+[![Click to see the youtube video](http://img.youtube.com/vi/JWnGnSOtm3I/0.jpg)](https://www.youtube.com/watch?v=JWnGnSOtm3I)
+
+The improvements are based on the great work done by [Miodrag Milanović](https://github.com/mmicko)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/ulx3s.jpg)
+
 ``` 
-            <h2>Support for the ULX3S Radiona board improved</h2>
-            <p>{{ 'Many people from the FPGAwars community have received their ' | translate }}
-
-                <a ng-click="openUrl('https://ulx3s.github.io/', $event)" href="https://ulx3s.github.io/">ULX3S board</a>
-
-                {{ 'during these days. The support has been completed in Linux (both synthesis and upload).
-                    In Mac and Windows currently, only synthesis is supported. In ' | translate }}
-
-                <a ng-click="openUrl('https://www.youtube.com/watch?v=JWnGnSOtm3I', $event)" href="https://www.youtube.com/watch?v=JWnGnSOtm3I">this video</a>
-
-                {{ 'the synthesis and upload of the Blinky example is shown. The improvements are based on the great work done by ' | translate }}
-
-                <a ng-click="openUrl('https://github.com/mmicko', $event)" href="https://github.com/mmicko">Miodrag Milanovic (mmicko)</a>
-
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/ulx3s.jpg"></p>
-            </p>
-
-            </p>
+       </p>
                 <div class="video-responsive">
                     <a ng-click="openUrl('https://www.youtube.com/watch?v=JWnGnSOtm3I', $event)" href="https://www.youtube.com/watch?v=JWnGnSOtm3I">
                         <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/ulx3s-video.png"></a>
