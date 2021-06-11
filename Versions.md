@@ -48,27 +48,11 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/icechip-01.png)  
 
+* **Camera OV7670: Video and color filtering**. The FPGA receives the video from the OV7670 camera, processes it and sends it to VGA. An 80x60 video image is displayed. Work done by [Felipe Machado](https://github.com/felipe-m). You can find more information on [this GitHub repo](https://github.com/JdeRobot/FPGA-robotics/tree/master/Projects/ComputerVision/ov7670_colorfilter) 
+
+[![Click to see the youtube video](http://img.youtube.com/vi/HEQOUGxpeGI/0.jpg)](https://www.youtube.com/watch?v=HEQOUGxpeGI)
+
 ``` 
-
-            <h2>Camera OV7670: Video and color filtering</h2>
-            <p>
-                {{ 'The FPGA receives the video from the OV7670 camera, processes it and sends it to VGA. An 80x60 video image is displayed.
-                    Work done by ' | translate }}
-
-                    <a ng-click="openUrl('https://github.com/felipe-m', $event)" href="https://github.com/felipe-m">Felipe Machado</a>
-
-                    {{ '. You can find more information in ' | translate }}
-
-                    <a ng-click="openUrl('https://github.com/JdeRobot/FPGA-robotics/tree/master/Projects/ComputerVision/ov7670_colorfilter', $event)"
-                        href="https://github.com/JdeRobot/FPGA-robotics/tree/master/Projects/ComputerVision/ov7670_colorfilter">this GitHub repo</a>
-            </p>
-
-            </p>
-                <div class="video-responsive">
-                    <a ng-click="openUrl('https://www.youtube.com/watch?v=HEQOUGxpeGI', $event)" href="https://www.youtube.com/watch?v=HEQOUGxpeGI">
-                        <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/ov7670-video-filtering.png"></a>
-                </div>
-            </p>
 
             <h2>From Nand to Tetris: Hack CPU core</h2>
             <p>
