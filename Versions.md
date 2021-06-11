@@ -24,10 +24,7 @@ Icestudio nightly build (v0.5.1n201009). Welcome to Icestudio!. This version add
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/banner-icerok.png)  
 
-```
-
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/banner-icerok.png"></p>
- 
+``` 
             <h2>Support for the ULX3S Radiona board improved</h2>
             <p>{{ 'Many people from the FPGAwars community have received their ' | translate }}
 
