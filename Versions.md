@@ -62,30 +62,17 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 Thanks to [Carlos Venegas](https://github.com/cavearr) for adding support for the OLED display  
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Nand2tetris-OLED.png)  
 
+* **Vídeo Tutorials**. The YouTube user ACADENAS has recorded 4 videos (in Spanish) to show how easy it is to create digital circuits using Icestudio:
+
+(Click on the image to watch the video on youtube)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/gROVNLvCQz0/0.jpg)](https://www.youtube.com/watch?v=gROVNLvCQz0)
+
+* ...And much more!! The FPGAwars community has been very active these months. Check out these other awesome projects!
+  * [Tutorial on the use of I2C bus](https://github.com/Democrito/I2C_only_write) (read only mode) by [Democrito](https://github.com/Democrito)  
+  * [Controller for the Atari Joystick](https://github.com/jcarolinares/ATARI-Joystick-FPGA-Driver) by [Julian Caro Linares](https://github.com/jcarolinares)
+
 ``` 
-
-            <h2>Video Tutorials</h2>
-            <p>
-                The YouTube user ACADENAS has recorded 4 videos (in Spanish) to show how easy it is to create digital circuits using Icestudio:
-                <a ng-click="openUrl('https://www.youtube.com/watch?v=gROVNLvCQz0', $event)" href="https://www.youtube.com/watch?v=gROVNLvCQz0">Como realizar circuito digital con FPGA y ICESTUDIO muy facil (Clase 15)</a>
-                <div class="video-responsive">
-                    <a ng-click="openUrl('https://www.youtube.com/watch?v=gROVNLvCQz0', $event)" href="https://www.youtube.com/watch?v=gROVNLvCQz0">
-                    <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/tutorial-acadenas.png"></a>
-                </div>
-            </p>
-
-            <h2>...And much more!!</h2>
-            <p>The FPGAwars community has been very active these months. Check out these other awesome projects!
-              <ul>
-                    <li>
-                        <a ng-click="openUrl('https://github.com/Democrito/I2C_only_write', $event)" href="https://github.com/Democrito/I2C_only_write">Tutorial on the use of I2C bus</a>
-                        (read only mode), by <a ng-click="openUrl('https://github.com/Democrito', $event)" href="https://github.com/Democrito">Demócrito</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://github.com/jcarolinares/ATARI-Joystick-FPGA-Driver', $event)"
-                            href="https://github.com/jcarolinares/ATARI-Joystick-FPGA-Driver">Controller for the Atari Joystick</a>, by
-                        <a ng-click="openUrl('https://github.com/jcarolinares', $event)" href="https://github.com/jcarolinares">Julian Caro Linares</a>
-                    </li>
                     <li>
                         <a ng-click="openUrl('https://github.com/FPGAwars/Collection-stdio/tree/master/examples/Multi-board', $event)"
                             href="https://github.com/FPGAwars/Collection-stdio/tree/master/examples/Multi-board">Multiboard Hello world serial examples</a>
