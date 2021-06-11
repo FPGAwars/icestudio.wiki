@@ -13,15 +13,14 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n200523
 
+Icestudio nightly build (v0.5.1n200523). Welcome to Icestudio!. This version fixes some bugs, improves velocity and includes the following features:
+
+* **UI Theme Support**. This version includes the first user interface Theme Support. Currently there are only two themes. Light and Dark mode (like modern apps). Thanks to [Sam](https://twitter.com/sam210723)! for the impressive **CSS Dark Mode** mode.
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200523/dark-theme.gif)
+
 ```
-<h1>{{ 'Icestudio nightly build (v0.5.1n200523)' | translate }}</h1>
-            <hr>
-            <p>{{ 'Welcome to Icestudio!. This version fix some bugs, improve velocity and includes the next new features:' | translate }}</p>
-            <br/>
-            <h2>{{ 'UI Theme Support' | translate }}</h2>
-            <p>{{ 'This version includes the first user interface Theme Support.' | translate }}</p>
-            <p>{{ 'For the moment,  we have only two themes. Light and Dark mode (like modern apps).' | translate }}</p>
-            <p>{{ 'Thanks to Sam!' | translate }} (<a ng-click="openUrl('https://twitter.com/sam210723',$event)" href="https://twitter.com/sam210723">@sam210723</a> ) {{'for the impressive CSS Dark Mode base.' | translate }}</p>
+
             <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n200523/dark-theme.gif"></p>
             <br>
             <p>{{'To change UI theme , go to Edit > Preferences > UI Theme  , select visual mode and restart Icestudio.'}}</p>
