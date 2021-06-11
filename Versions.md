@@ -25,17 +25,13 @@ Icestudio nightly build (v0.5.1n200523). Welcome to Icestudio!. This version fix
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200523/stdio-matrix.gif)
 
+* **LOVE-FPGA**. Still in development. Linking Of Virtual Electronics to FPGAs slightly_smiling_face. Use virtual components with real hardware for debugging without simulation. Thanks to [Obijuan](https://github.com/Obijuan) 
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n200523/love-fpga-panel.gif)
 
 
-```      
-            <h2>{{ 'LOVE-FPGA' | translate }}</h2>
-            <p>{{ 'Still in development. Linking Of Virtual Electronics to FPGAs slightly_smiling_face. Use virtual components with real hardware for debugging without simulation' | translate }}</p>
-            <p>{{ 'Thanks to Obijuan!' | translate }}, <a ng-click="openUrl('https://github.com/FPGAwars/LOVE-FPGA',$event)" href="https://github.com/FPGAwars/LOVE-FPGA"> you can download from here.</a></p>
-            <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n200523/love-fpga-panel.gif"></p>
-            <br/>
 
- 
-           
+```  
             <h2>{{'New SOCs' | translate }}</h2>
             <p>{{'It has never been so easy to implement a SOC in an FPGA. Drag and Drop your cores!' | translate }}</p>
             <p>{{'Download or clone repositories and use these SOCs as Icestudio blocks:' | translate }}</p>
