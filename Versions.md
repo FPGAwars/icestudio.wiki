@@ -70,51 +70,19 @@ Thanks to [Carlos Venegas](https://github.com/cavearr) for adding support for th
 
 * ...And much more!! The FPGAwars community has been very active these months. Check out these other awesome projects!
   * [Tutorial on the use of I2C bus](https://github.com/Democrito/I2C_only_write) (read only mode) by [Democrito](https://github.com/Democrito)  
-  * [Controller for the Atari Joystick](https://github.com/jcarolinares/ATARI-Joystick-FPGA-Driver) by [Julian Caro Linares](https://github.com/jcarolinares)
+  * [Controller for the Atari Joystick](https://github.com/jcarolinares/ATARI-Joystick-FPGA-Driver) by [Julian Caro Linares](https://github.com/jcarolinares)  
+  * [Multiboard Hello world serial examples](https://github.com/FPGAwars/Collection-stdio/tree/master/examples/Multi-board) by [Obijuan](https://github.com/Obijuan) 
+  * [Matrix keyboard controller](https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Teclado%20Matricial%204x4) by [Alberto Nicás](https://github.com/altenife)  
+  * [NEC IR Remote controller](https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Mando%20IR), by [Alberto Nicás](https://github.com/altenife)  
+  * [Position control for stepper motors](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/v-gzvkIyNoI/m/7oGyU4R9AAAJ) by [Obijuan](https://github.com/Obijuan)  
+  * [Breadboard shield for the Alhambra II board](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/p1Pdp_Cllt8) by [Carlos Venegas](https://github.com/cavearr)  
+  * [Hardware Test Benches](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/8ZAsVxEbBP0) by [Obijuan](https://github.com/Obijuan) 
+  * [Technical notebook 8: Web panels](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales)
 
-``` 
-                    <li>
-                        <a ng-click="openUrl('https://github.com/FPGAwars/Collection-stdio/tree/master/examples/Multi-board', $event)"
-                            href="https://github.com/FPGAwars/Collection-stdio/tree/master/examples/Multi-board">Multiboard Hello world serial examples</a>
-                        by <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Teclado%20Matricial%204x4', $event)" href="https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Teclado%20Matricial%204x4">Matrix keyboard controller</a>
-                        by <a ng-click="openUrl('https://github.com/altenife', $event)" href="https://github.com/altenife">Alberto Nicás</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Mando%20IR', $event)" href="https://github.com/altenife/Things-cosas-icestudio/tree/master/Bloques/Mando%20IR">NEC IR Remote controller</a>
-                        by <a ng-click="openUrl('https://github.com/altenife', $event)" href="https://github.com/altenife">Alberto Nicás</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/v-gzvkIyNoI/m/7oGyU4R9AAAJ', $event)" href="https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/v-gzvkIyNoI/m/7oGyU4R9AAAJ">Position control for stepper motors</a>
-                        by <a ng-click="openUrl('https://github.com/Democrito', $event)" href="https://github.com/Democrito">Demócrito</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/p1Pdp_Cllt8', $event)" href="https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/p1Pdp_Cllt8">Breadboard shield for the Alhambra II board</a>
-                        by <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/8ZAsVxEbBP0', $event)" href="https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/8ZAsVxEbBP0">Hardware Test Benches</a>
-                        by <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>
-                    </li>
-                    <li>
-                        <a ng-click="openUrl('https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales', $event)" href="https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.8:-Entrada-y-Salida-de-bits-con-componentes-virtuales">Technical notebook 8: Web panels</a>
-                        by <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>
-                    </li>
-              </ul>
-            </p>
+* **Acknowledgments**.  
+  * This release has been possible thanks to the great work done by [Carlos Venegas](https://github.com/cavearr) (Charliva at FPGAwars community and @cavearr at github or twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!
 
-            <h2>{{ 'Acknowledgment' | translate }}</h2>
-            <p>This release has been possible thanks to the great work done by
-                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas</a>
-                (Charliva at FPGAwars community and @cavearr at GitHub or Twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!</p>
-            <p><strong>This is a nightly build and there can be some bugs. If you find one, please submit an issue at <a ng-click="openUrl('https://github.com/FPGAwars/icestudio/issues', $event)" href="https://github.com/FPGAwars/icestudio/issues">Icestudio repository</a>, indicating with a tag [nightly] in the issue subject</a></strong></p>
-            <br>
-            <p>Icestudio is part of <a ng-click="openUrl('http://fpgawars.github.io/')">FPGAwars</a> community</p>
-        </div>
-
-```
+Icestudio is part of the [FPGAwars](http://fpgawars.github.io/) community
 
 ## Version 0.5.1n200523
 
