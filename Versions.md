@@ -20,13 +20,11 @@ Icestudio nightly build (v0.5.1n201009). Welcome to Icestudio!. This version add
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/sigrok-example.gif)
 
+* **iceRok Collection**. Find the probe blocks for capturing data and examples on how to use the Sigrok plugin in the [iceRok collection](https://github.com/FPGAwars/iceRok). Thanks to [Carlos Venegas](https://github.com/cavearr) 
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/banner-icerok.png)  
+
 ```
-            <h2>{{ 'iceRok Collection' | translate }}</h2>
-            <p>{{ 'Find the probe blocks for capturing data and examples on how to use the Sigrok plugin in the ' | translate }}
-                <a ng-click="openUrl('https://github.com/FPGAwars/iceRok', $event)" href="https://github.com/FPGAwars/iceRok">iceRok collection</a>
-                {{ '. Thanks to ' | translate }}
-                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas (cavearr)</a>
-            </p>
 
             <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/banner-icerok.png"></p>
  
