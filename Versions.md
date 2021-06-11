@@ -36,21 +36,13 @@ The improvements are based on the great work done by [Miodrag Milanović](https:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/EDU-CIAA-FPGA.jpeg)
 
+* **Initial support for the Alchitry Cu FPGA board**. [Andrew Goodney](https://github.com/agoodney) has provided support for the [Alchitry Cu board](https://alchitry.com/products/alchitry-cu-fpga-development-board). You can see the blinking lights in action on [this tweet](https://twitter.com/agoodney/status/1314080394573082625). Thanks Andrew!
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201009/Alchitry_CU_FPGA.jpg)
+
+
+
 ``` 
-            <h2>Initial support for the Alchitry Cu FPGA board</h2>
-            <p><a ng-click="openUrl('https://github.com/agoodney', $event)" href="https://github.com/agoodney">Andrew Goodney</a>
-                {{ ' has provided support for the ' | translate }}
-
-                <a ng-click="openUrl('https://alchitry.com/products/alchitry-cu-fpga-development-board', $event)"
-                    href="https://alchitry.com/products/alchitry-cu-fpga-development-board">Alchitry Cu board</a>
-                {{ '. You can see the blinking lights in action in' | translate }}
-                <a ng-click="openUrl('https://twitter.com/agoodney/status/1314080394573082625', $event)"
-                    href="https://twitter.com/agoodney/status/1314080394573082625">this tweet</a>
-                 {{ '. Thanks Andrew!' | translate }}
-
-                 <img class="img-responsive" src="resources/images/version-notes/0.5.1n201009/Alchitry_CU_FPGA.jpg">
-            </p>
-
             <h2>Initial support for the Fomu FPGA board</h2>
             <p>{{ 'Preliminary support for the Fomu FPGA board, by ' | translate }}
 
