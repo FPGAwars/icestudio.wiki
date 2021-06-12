@@ -15,6 +15,9 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n210224
 
+
+## Version 0.5.1n210107
+
 Icestudio nightly build (v0.5.1n210224). Welcome to Icestudio!. This version adds new boards an improvements to the iceRok plugin
 
 * **Support for the icesugar board**. The [icesugar board](https://github.com/wuxx/icesugar) is now supported in Icestudio for Linux, Windows and MacOS thanks to [Alberto (aalku)](https://github.com/aalku)
