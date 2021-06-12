@@ -19,19 +19,17 @@ Icestudio nightly build (v0.5.1n210107). Welcome to Icestudio!. This version add
 
 * **Support for the icesugar board**. The [icesugar board](https://github.com/wuxx/icesugar) is now supported in Icestudio for Linux, Windows and MacOS thanks to [Alberto (aalku)](https://github.com/aalku)
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201120/iCESugar.jpg)  
+
+* **New ice-build folder**. Everytime you upload or sinthesize a design the ice-build folder is created. It contains all the intermediate files generated: verilog files, constraint files (.pcf), bitstream and so on. Just enter into that folder and have a look!
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201120/ice-build-folder.png)  
+
 TODO
 
 ```
-<div class="version-info-tab--body--content">
 
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201120/iCESugar.jpg"></p>
-            </p>
-
-            <h2> New ice-build folder</h2>
-               
-            <p>
-                Everytime you upload or sinthesize a design the ice-build folder is created. It contains all the intermediate files generated: 
-                verilog files, constraint files (.pcf), bitstream and so on. Just enter into that folder and have a look!
+                
 
                 <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201120/ice-build-folder.png"></p>
             </p>
