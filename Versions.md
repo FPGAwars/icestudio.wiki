@@ -4,7 +4,7 @@ Information about different icestudio Releases
 
 | Version                   | Comments           |
 | --------------------------|--------------------|
-| [0.5.1n210224](#version-051n210224) |   |
+| [0.5.1n210224](#version-051n210224) | ice-build folder, verilog generation improved, support for the icesugar board  |
 | [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu FPGA board|
 | [0.5.1n200523](#version-051n200523)   | UI Theme Support. Dark Theme added  |
 | [0.5.1n200403](#version-051n200403) | Nextpnr, ECP5 FPGA family, Initial plugin system  |
