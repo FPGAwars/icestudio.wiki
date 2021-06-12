@@ -16,6 +16,66 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n210224
 
+Icestudio WIP build. Welcome to Icestudio! This version of Icestudio, introduces very important changes in its kernel. Icestudio is starting to use multithreading for plugins and some tasks, improving overall performance and allowing you to do tasks in parallel. We need your support to detect new bugs and receive your feedback. Thanks a lot to try this WIP version
+
+* **Initial version of the Collection Manager**. [Carlos Venegas](https://github.com/cavearr) has implemented the initial version of the Collection manager. Now you can select components from different collections very easily. Thanks! 😀️
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n210224/collection-manager.gif)  
+
+* **...From the FPGAwars community**
+  * [Serial to hex block](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/6fdjytogYlA/m/WRXxfeUkAAAJ). Block for receiving a two-digit hexadecimal number via the serial port and convert it into an 8-bits binary number. Developed by [Democrito](https://github.com/Democrito). Thanks!
+  * **Examples for the icesugar Board**. Developed by Aalku. All the information is locate on this repository [icestudio-iCESugar-Examples](https://github.com/aalku/icestudio-iCESugar-Examples)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n210224/RGB-Blink-iCESugar.png)  
+
+  * **Focus of a Telescope with Icestudio and FPGA**. By Miguel Ginard. Click on the image to see the video on youtube
+
+[![Click to see the youtube video](http://img.youtube.com/vi/pgqPBMcroy0/0.jpg)](https://www.youtube.com/watch?v=pgqPBMcroy0)
+
+TODO
+```
+
+
+            <h3>Serial Studio and Icestudio</h3>
+
+            <p>
+                By
+                <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>. 
+                
+                Example of an 
+                
+                <a ng-click="openUrl('https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/mVYIFMHUzP0/m/mcoUi8G6CwAJ', $event)"
+                 href="https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/mVYIFMHUzP0/m/mcoUi8G6CwAJ">Icestudio circuit</a>. 
+
+                 
+                that sends information though the serial port to
+                the 
+                
+                <a ng-click="openUrl('https://github.com/Serial-Studio/Serial-Studio', $event)" 
+                href="https://github.com/Serial-Studio/Serial-Studio">Serial Studio</a> 
+                
+                
+                application. A 4-bits counter is incremented every second and 
+                it is displayed on the Seial Studio graphical console
+
+                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n210224/serial-studio-1.png"></p>
+                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n210224/serial-studio-2.png"></p>
+            </p>
+
+
+            <!-- Last nightly-->
+
+            <h2>{{ 'Acknowledgment' | translate }}</h2>
+            <p>This release has been possible thanks to the great work done by
+                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas</a>
+                (Charliva at FPGAwars community and @cavearr at GitHub or Twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!</p>
+                <p>Thanks Steinþór Hafsteinsson for the suggestion on renaming from nightly built to WIP (work in progress).</p>
+                <p><strong>This is a WIP build and there can be some bugs. If you find one, please submit an issue at <a ng-click="openUrl('https://github.com/FPGAwars/icestudio/issues', $event)" href="https://github.com/FPGAwars/icestudio/issues">Icestudio repository</a>. Write the tag [WIP] in the issue subject</a></strong></p>
+            <br>
+            <p>Icestudio is part of <a ng-click="openUrl('http://fpgawars.github.io/')">FPGAwars</a> community</p>
+        </div>
+
+```
 
 ## Version 0.5.1n210107
 
