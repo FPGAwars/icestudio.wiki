@@ -295,8 +295,6 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ## Versions <= 0.5
 
-[Earlier version documentation](https://icestudio.readthedocs.io/en/latest/)  
 
----
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/wiki-header.svg)
