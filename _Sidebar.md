@@ -2,4 +2,4 @@
 
 ## Icestudio
 
-* [Versions](https://github.com/FPGAwars/icestudio/wiki/Versions)  
+* [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
