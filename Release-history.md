@@ -1,4 +1,6 @@
-Information about different icestudio Releases
+## Introduction 
+
+Here you can find the **release notes** for the different versions of Icestudio
 
 ## Index
 
