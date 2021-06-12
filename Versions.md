@@ -47,22 +47,13 @@ This file can be opened from [PulseView](https://sigrok.org/wiki/PulseView)
 
 * **Added Python 3.9 to version check**. Thanks to [Kyle Lomen](https://github.com/KyleLomen)
 
+* **Icemem Collection**. [Icemem](https://github.com/FPGAwars/iceMem): Icestudio collection for working with Memories. Install it and checkout all the examples!
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n201120/iceMem-logo.png)
+
 TODO
 
 ```   
-        
-
-            <h2>Icemem Collection</h2>
-
-            <p>
-                <a ng-click="openUrl('https://github.com/FPGAwars/iceMem', $event)"
-                href="https://github.com/FPGAwars/iceMem">Icemem</a>
-
-                Icestudio collection for working with Memories. Install it and checkout all the examples!
-
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201120/iceMem-logo.png"></p>
-            </p>
-
             <h2> Icestudio Block for the TM1637 4-digit Display driver </h2>
 
             <p>
