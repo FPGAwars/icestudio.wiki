@@ -1,6 +1,6 @@
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)
 
-# Documentation wiki!
+# Documentation wiki
 
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
 
