@@ -15,25 +15,14 @@ Information about different icestudio Releases
 
 ## Version 0.5.1n210224
 
+Icestudio nightly build (v0.5.1n210107). Welcome to Icestudio!. This version adds new boards an improvements to the iceRok plugin
+
+* **Support for the icesugar board**. The [icesugar board](https://github.com/wuxx/icesugar) is now supported in Icestudio for Linux, Windows and MacOS thanks to [Alberto (aalku)](https://github.com/aalku)
+
 TODO
 
 ```
 <div class="version-info-tab--body--content">
-
-            <h1>Icestudio nightly build (v0.5.1n210107)</h1>
-            <hr>
-            <p>Welcome to Icestudio!. This version adds new boards an improvements to the iceRok plugin:</p>
-            <br/>
-
-            <h2>Support for the icesugar board</h2>
-            <p>The 
-
-                <a ng-click="openUrl('https://github.com/wuxx/icesugar', $event)"
-                    href="https://github.com/wuxx/icesugar">icesugar board</a>
-
-                is now supported in Icestudio for Linux, Windows and MacOS thanks to 
-                
-                <a ng-click="openUrl('https://github.com/aalku', $event)" href="https://github.com/aalku">Alberto (aalku)</a>.
 
                 <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n201120/iCESugar.jpg"></p>
             </p>
