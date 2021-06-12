@@ -1,3 +1,5 @@
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)
+
 ## Introduction 
 
 Here you can find the **release notes** for the different versions of Icestudio
