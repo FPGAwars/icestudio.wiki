@@ -32,50 +32,19 @@ Icestudio WIP build. Welcome to Icestudio! This version of Icestudio, introduces
 
 [![Click to see the youtube video](http://img.youtube.com/vi/pgqPBMcroy0/0.jpg)](https://www.youtube.com/watch?v=pgqPBMcroy0)
 
-TODO
-```
+  * **Serial Studio and Icestudio** by [Obijuan](https://github.com/Obijuan)  Example of an [Icestudio circuit](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/mVYIFMHUzP0/m/mcoUi8G6CwAJ) that sends information though the serial port to the [Serial Studio](https://github.com/Serial-Studio/Serial-Studio)  application. A 4-bits counter is incremented every second and it is displayed on the Seial Studio graphical console
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n210224/serial-studio-1.png)   
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.1n210224/serial-studio-2.png)  
 
-            <h3>Serial Studio and Icestudio</h3>
+* **Acknowledgments**.  
+  * This release has been possible thanks to the great work done by [Carlos Venegas](https://github.com/cavearr) (Charliva at FPGAwars community and @cavearr at github or twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!
+  * Thanks Steinþór Hafsteinsson for the suggestion on renaming from nightly built to WIP (work in progress) 
+ 
+  This is a WIP build and there can be some bugs. If you find one, please submit an issue at [Icestudio repository](https://github.com/FPGAwars/icestudio/issues). Write the tag [WIP] in the issue subject
 
-            <p>
-                By
-                <a ng-click="openUrl('https://github.com/Obijuan', $event)" href="https://github.com/Obijuan">Obijuan</a>. 
-                
-                Example of an 
-                
-                <a ng-click="openUrl('https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/mVYIFMHUzP0/m/mcoUi8G6CwAJ', $event)"
-                 href="https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/mVYIFMHUzP0/m/mcoUi8G6CwAJ">Icestudio circuit</a>. 
+Icestudio is part of the [FPGAwars](http://fpgawars.github.io/) community
 
-                 
-                that sends information though the serial port to
-                the 
-                
-                <a ng-click="openUrl('https://github.com/Serial-Studio/Serial-Studio', $event)" 
-                href="https://github.com/Serial-Studio/Serial-Studio">Serial Studio</a> 
-                
-                
-                application. A 4-bits counter is incremented every second and 
-                it is displayed on the Seial Studio graphical console
-
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n210224/serial-studio-1.png"></p>
-                <p><img class="img-responsive" src="resources/images/version-notes/0.5.1n210224/serial-studio-2.png"></p>
-            </p>
-
-
-            <!-- Last nightly-->
-
-            <h2>{{ 'Acknowledgment' | translate }}</h2>
-            <p>This release has been possible thanks to the great work done by
-                <a ng-click="openUrl('https://github.com/cavearr', $event)" href="https://github.com/cavearr">Carlos Venegas</a>
-                (Charliva at FPGAwars community and @cavearr at GitHub or Twitter). We all in the FPGAwars community appreciate it very much. You rock! Thank you very much!</p>
-                <p>Thanks Steinþór Hafsteinsson for the suggestion on renaming from nightly built to WIP (work in progress).</p>
-                <p><strong>This is a WIP build and there can be some bugs. If you find one, please submit an issue at <a ng-click="openUrl('https://github.com/FPGAwars/icestudio/issues', $event)" href="https://github.com/FPGAwars/icestudio/issues">Icestudio repository</a>. Write the tag [WIP] in the issue subject</a></strong></p>
-            <br>
-            <p>Icestudio is part of <a ng-click="openUrl('http://fpgawars.github.io/')">FPGAwars</a> community</p>
-        </div>
-
-```
 
 ## Version 0.5.1n210107
 
