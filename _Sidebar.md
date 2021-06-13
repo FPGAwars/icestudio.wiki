@@ -6,6 +6,9 @@
 
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
 
+## Developers
+* [Collection managers](https://github.com/FPGAwars/icm/wiki)  
+
 ## Notes
 
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
