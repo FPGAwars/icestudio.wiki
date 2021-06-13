@@ -1,3 +1,5 @@
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)](https://github.com/FPGAwars/icestudio/wiki)
+
 ## Contents
 
 * [Introduction](#introduction)  
@@ -182,3 +184,6 @@ You are ready to go!
 ## Links
 
 *   [venv — Creation of python virtual environments](https://docs.python.org/3/library/venv.html)  
+
+----------
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
