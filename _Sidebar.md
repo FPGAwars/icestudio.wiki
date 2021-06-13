@@ -1,4 +1,4 @@
-[Home Page](https://github.com/FPGAwars/icestudio/wiki)  
+### [Home Page](https://github.com/FPGAwars/icestudio/wiki)  
 
 # Icestudio
 
