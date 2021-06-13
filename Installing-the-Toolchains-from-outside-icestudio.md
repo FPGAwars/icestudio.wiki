@@ -96,7 +96,7 @@ venv/bin/apio install -a
 
 Launch icestudio. It will ask you to select your board and then you are done!
  
-![](https://github.com/FPGAwars/icestudio/raw/develop/wiki/Toolchain-external-installation/ubuntu-01.gif)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Toolchain-external-installation/ubuntu-01.gif)
 
 ## Windows 10
 
@@ -177,7 +177,7 @@ C:\Users\Obijuan\.icestudio>venv\Scripts\apio install -a
 
 Launch icestudio. If you go to the **Tools/Toolchain** menu you will see the apio version that has been installed
 
-![](https://github.com/FPGAwars/icestudio/raw/develop/wiki/Toolchain-external-installation/windows-10-01.png)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Toolchain-external-installation/windows-10-01.png)
 
 You are ready to go!
 
