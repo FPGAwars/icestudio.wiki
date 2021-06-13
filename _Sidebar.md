@@ -7,7 +7,7 @@
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
 
 ## Developers
-* [Collection managers](https://github.com/FPGAwars/icm/wiki)  
+* [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
 
 ## Notes
 
