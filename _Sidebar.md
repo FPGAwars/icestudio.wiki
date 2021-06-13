@@ -2,7 +2,7 @@
 
 # Icestudio
 
-### Collections
+## Collections
 
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
 
