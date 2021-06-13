@@ -300,4 +300,4 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
 ----------
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
