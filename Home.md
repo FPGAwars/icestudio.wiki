@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-github.svg)
 
 # Documentation wiki
 
