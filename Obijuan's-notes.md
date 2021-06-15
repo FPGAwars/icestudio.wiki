@@ -7,6 +7,6 @@ This information is temporary. These are just notes taken when reading the icest
 * **Boards**: `app/scripts/services/boards.js` (Information in the comments)
   * The Board files are located in `app/resources/boards/<board-name>`
 
-## Objetos globales:
+## Global objects:
 
-* **common**: Definido en `app/scripts/services/common.js`
+* **common**: Defined in `app/scripts/services/common.js`
