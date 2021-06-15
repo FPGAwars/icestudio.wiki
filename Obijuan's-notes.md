@@ -13,4 +13,4 @@ This information is temporary. These are just notes taken when reading the icest
 
 ## Execution
 
-* The first file processed is `index.html`. There can be found the css files (style) and all the .js files
+* The first file processed is `app/index.html`. There can be found the css files (style) and all the .js files
