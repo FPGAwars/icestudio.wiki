@@ -1,7 +1,8 @@
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)](https://github.com/FPGAwars/icestudio/wiki)
 
 # Contents
- *
+ * [Introduction](#introduction)  
+ * []()
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
