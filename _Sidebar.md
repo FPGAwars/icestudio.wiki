@@ -12,4 +12,5 @@
 ## Notes
 
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
+* [Icestudio development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version)  
 * [Installing the Toolchains from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)  
