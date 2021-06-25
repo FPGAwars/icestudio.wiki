@@ -1,3 +1,5 @@
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)](https://github.com/FPGAwars/icestudio/wiki)
+
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
 
 # Executing the development version
@@ -83,3 +85,6 @@ The **icestudio/app/package.json** file should have the **apio.branch** attribut
 ```
 
 When **apio.branch** is empty ("") the **master branch** is used (stable version)
+
+----------
+[![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
