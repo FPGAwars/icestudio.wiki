@@ -2,7 +2,7 @@
 
 # Contents
  * [Introduction](#introduction)  
- * []()
+ * [Running the development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
