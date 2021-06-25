@@ -70,28 +70,5 @@ TODO
 ## MAC
 TODO
 
-# Apio development version
-
-The icestudio dev version uses the **apio development version**. When the toolchain is updated the **develop branch** from the [apio repo](https://github.com/FPGAwars/apio) is installed, so that the latest features are available for testing
-
-The **icestudio/app/package.json** file should have the **apio.branch** attribute set to **"develop"**:
-
-```json
-"apio": {
-    "min": "0.5.0",
-    "max": "1.0.0",
-    "extras": [
-      "blackiceprog",
-      "tinyfpgab",
-      "tinyprog",
-      "icefunprog"
-    ],
-    "external": "",
-    "branch": "develop"
-  },
-```
-
-When **apio.branch** is empty ("") the **master branch** is used (stable version)
-
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
