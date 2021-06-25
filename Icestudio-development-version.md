@@ -65,6 +65,12 @@ npm start
 ```
 
 ## Windows 10
+
+### Installing dependencies
+
+For running icestudio you need to install **node 10.17.0**. In this link you will find the [node 10.17.0 installers for different operating systems](https://nodejs.org/download/release/v10.17.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
+
+
 TODO
 
 ## MAC
