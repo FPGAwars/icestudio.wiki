@@ -74,7 +74,32 @@ Once installed, make sure it is the correct version. Open a **command line conso
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-01.png)
 
+Also you need to [install git](https://git-scm.com/download/win)  
 
+### Clone the icestudio repo
+
+```
+git clone https://github.com/FPGAwars/icestudio.git
+```
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-02.png)
+
+### Install the node dependencies
+
+* Enter into the icestudio folder
+
+```
+cd icestudio
+```
+
+* Install the node dependencies:
+
+```
+npm install
+```
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-03.png)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-04.png)
 
 TODO
 
