@@ -4,6 +4,7 @@
  * [Introduction](#introduction)  
  * [Running the development version](#running-the-development-version)  
    * [Ubuntu-linux-20.04](#ubuntu-linux-2004)  
+   * [Windows](#windows-10)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
@@ -63,7 +64,7 @@ Just type this command and icestudio will show up:
 npm start
 ```
 
-## Windowns 10
+## Windows 10
 TODO
 
 ## MAC
