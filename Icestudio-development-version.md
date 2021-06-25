@@ -101,9 +101,19 @@ npm install
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-04.png)
 
-TODO
+### Run icestudio develop
+
+Just type this command and icestudio will show up:
+
+```
+npm start
+```
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-05.png)
+
 
 ## MAC
+
 TODO
 
 ----------
