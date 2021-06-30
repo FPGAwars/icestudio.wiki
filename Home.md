@@ -13,6 +13,10 @@ TODO
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
 * [APIO](https://github.com/FPGAwars/apio/wiki): Backend (Toolchains)  
 
+## Help
+
+* FAQs and Troubleshooting
+
 ## Notes
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
 * [Installing the toolchain from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)
