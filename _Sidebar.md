@@ -12,7 +12,7 @@
 
 ## HELP
 
-* FAQs and Troubleshooting
+* [FAQs and Troubleshooting](https://github.com/FPGAwars/icestudio/wiki/FAQs-and-troubleshooting)  
 
 
 
