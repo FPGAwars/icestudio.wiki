@@ -15,7 +15,7 @@ TODO
 
 ## Help
 
-* FAQs and Troubleshooting
+* [FAQs and Troubleshooting](https://github.com/FPGAwars/icestudio/wiki/FAQs-and-troubleshooting)
 
 ## Notes
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
