@@ -1,8 +1,8 @@
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)](https://github.com/FPGAwars/icestudio/wiki)
 
-## Installation
+# Installation
 
-### Windows
+## Windows
 
 ### **Error: nw_elf.dll not found**
 
