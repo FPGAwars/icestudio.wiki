@@ -51,6 +51,5 @@ After that, the installation completed successfully:
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Antivirus-error-03.png)
 
 
-
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
