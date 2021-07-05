@@ -30,7 +30,7 @@ When installing the toolchain from icestudio, the installation bar freezes at 30
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Antivirus-error-01.png)
 
 
-* Reported by: [Francisco Jose Carnero](https://github.com/fran-minas) in 
+* Reported by: [Francisco Jose Carnero](https://github.com/fran-minas)  
 * [Issue 512](https://github.com/FPGAwars/icestudio/issues/512)  
 * **Solution**: (by [Francisco Jose Carnero](https://github.com/fran-minas))
 
