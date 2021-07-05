@@ -5,7 +5,7 @@
 * [Installation](#installation)  
   * [Windows](#windows)  
     * [Error: nw_elf.dll not found](#error-nw_elfdll-not-found)  
-    * [Toolchain installation stalled at 30%](toolchain-installation-stalled-at-30)  
+    * [Toolchain installation stalled at 30%](#toolchain-installation-stalled-at-30)  
 
 -----
 
