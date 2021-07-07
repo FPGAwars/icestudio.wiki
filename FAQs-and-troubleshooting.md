@@ -76,7 +76,14 @@ In this section you can find **screenshots** and **log files** for succesfull in
 
 ## Linux
 
+TODO
+
 ## Mac 
+
+* Information provided by: [Alejandro Mejía](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/MkMEAyHKIbE/m/Tx4ngWlJCQAJ)
+* **View/System info**
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-system-info.png)
 
 ## Windows
 
