@@ -7,6 +7,7 @@
     * [Error: nw_elf.dll not found](#error-nw_elfdll-not-found)  
     * [Toolchain installation stalled at 30%](#toolchain-installation-stalled-at-30)  
   * [MAC OSX 11.4 Big Sur](#mac-osx-114-big-sur)  
+    * [Error installing drivers. Homebrew is required](#error-installing-drivers-homebrew-is-required)  
  
 -----
 
