@@ -95,6 +95,11 @@ TODO
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-03.png)  
   * Toolchain sucessfully installed
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-04.png)  
+  * Drivers sucessfully installed
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-05.png)  
+  * Tools/Toolchains menu
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-06.png)  
+
 
 ## Windows
 
