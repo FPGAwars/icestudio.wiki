@@ -107,9 +107,19 @@ TODO
 
 # Acknowledgments
 
-Thanks a lot to all the people that has tested Icestudio and provided feedback for improving it
+Thanks a lot to all the people that has tested Icestudio and provided feedback for releasing the stable version and the information for answering the FAQs
 
-* dd
+* [Carlos Venegas Arrabé](https://github.com/cavearr) (Charliva, cavearr)  
+* Alejandro Mejía
+* [Demócrito](https://github.com/Democrito)
+* Antonio Pascual
+* Rafa Couto
+* Joaquim
+* Alexander
+* R-Hidalgo
+* Angel Micelti
+* Iker García
+
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
