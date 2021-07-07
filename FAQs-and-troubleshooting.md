@@ -119,6 +119,7 @@ Thanks a lot to all the people that has tested Icestudio and provided feedback f
 * R-Hidalgo
 * Angel Micelti
 * Iker García
+* Obijuan
 
 
 ----------
