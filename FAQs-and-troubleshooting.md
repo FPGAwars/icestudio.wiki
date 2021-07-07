@@ -10,7 +10,8 @@
     * [Error installing drivers. Homebrew is required](#error-installing-drivers-homebrew-is-required)  
 * [Resources for debugging (developers)](#resources-for-debugging-developers)  
   * [MAC](#mac)  
- 
+* []() 
+
 -----
 
 # Installation
@@ -102,6 +103,13 @@ TODO
 
 
 ## Windows
+TODO
+
+# Acknowledgments
+
+Thanks a lot to all the people that has tested Icestudio and provided feedback for improving it
+
+* dd
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
