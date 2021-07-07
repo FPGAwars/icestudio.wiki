@@ -90,7 +90,7 @@ TODO
   * Executable file used
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-01.png)
   * Initial execution
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-01.png)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-02.png)
 
 
 ## Windows
