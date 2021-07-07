@@ -6,7 +6,7 @@
   * [Windows](#windows)  
     * [Error: nw_elf.dll not found](#error-nw_elfdll-not-found)  
     * [Toolchain installation stalled at 30%](#toolchain-installation-stalled-at-30)  
-
+ 
 -----
 
 # Installation
@@ -49,6 +49,22 @@ The problem was not detected because the first time Icestudio was executed it di
 After that, the installation completed successfully:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Antivirus-error-03.png)
+
+## MAC OSX 11.4 (Big Sur)
+
+### Error installing drivers: Homebrew is required
+
+After sucessfully installing icestudio and the toolchains, when the **drivers are enabled** the message "Homebrew is required. Click here to install it" is shown up. After clicking the homebrew is not installed (icestudio cannot find homebrew)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/MaxOS-11.4-homebrew-installation.png)
+
+* Reported by: Alejandro Mejía on [this thread of the FPGAwas google group](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/MkMEAyHKIbE/m/oepeE4Q9CQAJ (In spanish)
+* **More Information on the problem**:
+  Icestudio 0.6.0 in Mac uses the **hombrebrew for the x86 runtime**. What is happening is that either the homebrew (for x86) is **not installed** or it is installed hombrew for the ARM runtime (and Icesutudio does not find it. Which will be solved in future releases) 
+* **Solution**: (by Alejandro Mejía)
+
+**Steps to solve the problem**:
+* Install homebrew for the x86 (runtime)
 
 
 ----------
