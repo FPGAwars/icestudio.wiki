@@ -77,6 +77,13 @@ In this section you can find **screenshots** and **log files** for succesfull in
 
 ## Linux
 
+
+* Information provided by: [Obijuan](https://github.com/Obijuan)
+* [icestudio.log](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/obijuan-icestudio.log): Installation log (plain text file) 
+* **View/System info**:
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-01.png)
+
 TODO
 
 ## Mac 
