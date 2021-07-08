@@ -11,6 +11,7 @@
 * [Resources for debugging (developers)](#resources-for-debugging-developers)  
   * [Linux](#linux)  
   * [MAC](#mac)  
+  * [Windows 10](#windows-10)  
 * [Acknowledgments](#acknowledgments)  
 
 -----
