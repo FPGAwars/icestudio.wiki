@@ -75,7 +75,7 @@ After sucessfully installing icestudio and the toolchains, when the **drivers ar
 
 # Resources for debugging (Developers)
 
-In this section you can find **screenshots** and **log files** for succesfull installation of icestudio 0.6.0 on different platform, provided by users of the [FPGAwars google group](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre). This information is quite useful for detecting the cause of the failures. Generate an installation log and compare it with the correct one on your platform
+In this section you can find **screenshots** and **log files** of succesfull installations of icestudio 0.6.0 on different platform, provided by users of the [FPGAwars google group](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre). This information is quite useful for detecting the cause of the failures. If you have an installation problem, generate an installation log and compare it with the correct one on your platform
 
 ## Linux
 
