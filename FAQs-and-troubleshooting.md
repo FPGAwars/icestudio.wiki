@@ -95,10 +95,9 @@ In this section you can find **screenshots** and **log files** for succesfull in
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-03.png)  
   * Toolchain sucessfully installed
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-04.png)  
-  * Drivers sucessfully installed
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-05.png)  
   * Tools/Toolchains menu
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-06.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Linux/Obijuan-linux-05.png)  
+
 
 ## Mac 
 
