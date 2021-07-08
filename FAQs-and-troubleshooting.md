@@ -122,8 +122,27 @@ In this section you can find **screenshots** and **log files** for succesfull in
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/MAC/Alejandro-Mejias-install-06.png)  
 
 
-## Windows
-TODO
+## Windows 10
+
+* Information provided by: [Obijuan](https://github.com/Obijuan)
+* [icestudio.log](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-icestudio.log): Installation log (plain text file) 
+* **View/System info**:
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-win10-01.png)
+
+* **Screenshots of the installation**
+
+  * Initial execution
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-win10-02.png)
+
+  * Installing the toolchain
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-win10-03.png)  
+  * Toolchain sucessfully installed
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-win10-04.png)  
+  * Tools/Toolchains menu
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/FAQs/Resources/0.6.0-rc2/Win10/Obijuan-win10-05.png)  
+
 
 # Acknowledgments
 
@@ -132,13 +151,14 @@ Thanks a lot to all the people that has tested Icestudio and provided feedback f
 * [Carlos Venegas Arrabé](https://github.com/cavearr) (Charliva, cavearr)  
 * Alejandro Mejía
 * [Demócrito](https://github.com/Democrito)
-* Antonio Pascual
+* Antonio García Pascual
 * Rafa Couto
 * Joaquim
 * Alexander
 * R-Hidalgo
 * Angel Micelti
 * Iker García
+* Steinþór G. Hafsteinsson
 * Obijuan
 
 
