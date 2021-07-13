@@ -1,7 +1,5 @@
 ### [Home Page](https://github.com/FPGAwars/icestudio/wiki)  
 
-# Icestudio
-
 ## Getting started
 
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
