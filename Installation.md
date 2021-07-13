@@ -11,6 +11,7 @@
     * [Step 4: Running icestudio](#step-4-running-icestudio)  
     * [Step 5: Select your default board](#step-5-select-your-default-board)  
     * [Step 6: Installing the toolchains](#step-6-installing-the-toolchains)  
+    * [Step 7 (Last step): Installing the driver](#step-7-last-step-installing-the-driver)  
 
 ------------
 
