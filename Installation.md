@@ -63,7 +63,7 @@ You can see the whole process on this animation
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-02.gif)
 
-Alternativelly you can execute the app image from the command line:
+Alternativelly you can execute the app image from the **command line**:
 
 ```
 ./icestudio-0.6.0-linux64.AppImage
