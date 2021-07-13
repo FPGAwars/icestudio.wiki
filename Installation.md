@@ -43,5 +43,11 @@ You can do it directly from the **file manager**....
 chmod +x icestudio-0.6.0-linux64.AppImage
 ```
 
+* **Step 4**: Running icestudio
+
+Just **doble click** on the **icestudio appimage** file to **run it**
+
+
+
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
