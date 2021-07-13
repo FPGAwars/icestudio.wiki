@@ -29,9 +29,14 @@ sudo apt install python3 python3-pip python3-venv xclip
 
 Download the executable file from the [github Releases page](https://github.com/FPGAwars/icestudio/releases/)  
 
-For example, for instaling the 0.6.0 version on Linux 64 bits, this is the file you would download: [icestudio-0.6.0-linux64.AppImage](https://github.com/FPGAwars/icestudio/releases/download/v0.6.0/icestudio-0.6.0-linux64.AppImage)
+For example, for instaling the **0.6.0 version** on **Linux 64 bits**, this is the file you would download: [icestudio-0.6.0-linux64.AppImage](https://github.com/FPGAwars/icestudio/releases/download/v0.6.0/icestudio-0.6.0-linux64.AppImage)
+
+* **Step 3**: Give executable permisions to the icestudio appimage file
 
 
+
+
+Go inside the folder were you downloaded the icestudio appimage and tyep these command:
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
