@@ -99,6 +99,10 @@ It can also be done later with the option **Tool/Toolchains/Install** from the m
 
 ### Step 6: Installing the toolchains
 
+At this point you will be abe to **create** and **view** icestudio circuits. But if you want to build them and upload them into your FPGA board you need to **install the toolchains**
+
+Click on the yellow notificacion from the previous step or click on the **Tools/Toolchains/Install** menu option. You need internet conection for this steps, as the toolchains should be downloaded
+
 
 
 ----------
