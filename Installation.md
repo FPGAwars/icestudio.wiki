@@ -47,13 +47,13 @@ chmod +x icestudio-0.6.0-linux64.AppImage
 
 Just **doble click** on the **icestudio appimage** file to **run it**
 
-The first time you run it this window pop up:
+The first time you run it this window pops up:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-04.png)
 
 You can either click **yes** or **no**. (It just creates a .desktop file in your `~/.local/share/applications` local folder)  
 
-Then the Icestudio main window will show up:
+Then the Icestudio main window shows up:
 
  
 
