@@ -21,31 +21,13 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 
 * **Step 1**: Installing the dependencies
 
-### Dependencies
-
-* **Install the latest python 3 interpreter**
-
 ```
-sudo apt install python3
+sudo apt install python3 python3-pip python3-venv xclip
 ```
 
-* **Install the pip3 python package manager**
+* **Step 2**: Downloading icestudio
 
-```
-sudo apt install python3-pip
-```
 
-* **Install the virtual env python package**
-
-```
-sudo apt install python3-venv
-```
-
-* **Install the xclip package**
-
-```
-sudo apt install xclip
-```
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
