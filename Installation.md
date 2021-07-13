@@ -9,6 +9,7 @@
     * [Step 2: Downloading icestudio](#step-2-downloading-icestudio)  
     * [Step 3: Give executable permisions to the icestudio appimage file](#step-3-give-executable-permisions-to-the-icestudio-appimage-file)  
     * [Step 4: Running icestudio](#step-4-running-icestudio)  
+    * [Step 5: Select your default board](#step-5-select-your-default-board)  
 
 ------------
 
