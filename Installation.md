@@ -57,11 +57,19 @@ Then the Icestudio main window shows up:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-05.png)
 
+Finally click on the **Close** button
+
 You can see the whole process on this animation
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-02.gif)
 
+Alternativelly you can execute the app image from the command line:
 
+```
+./icestudio-0.6.0-linux64.AppImage
+```
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-06.png)
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
