@@ -111,7 +111,11 @@ Click on **OK**
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-12.png)  
 
+* Then the **python packages are installed** in the virtual environment, using the pip tool from this environment. These packages are [apio](https://pypi.org/project/apio/) and some programmers for different boards: [Blackiceprog](https://pypi.org/project/blackiceprog/), [Tinyfpgab](https://pypi.org/project/tinyfpgab/), [Tinyprog](https://pypi.org/project/tinyprog/), [icefunprog](https://pypi.org/project/icefunprog/)
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-13.png)
+
+**Notice** that these python tools **are installed in the Virtual environment**, so that they **DO NOT interfere** with other python packages installed on your machine
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
