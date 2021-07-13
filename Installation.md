@@ -5,7 +5,7 @@
 * [Introduction](#introduction)  
 * [Installation on Linux](#installation-on-linux)  
   * [Ubuntu 20.04](#ubuntu-2004)  
-    * [Step 1: Installing the dependencies](step-1-installing-the-dependencies)  
+    * [Step 1: Installing the dependencies](#step-1-installing-the-dependencies)  
 
 ------------
 
