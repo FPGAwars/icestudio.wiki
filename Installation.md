@@ -2,7 +2,8 @@
 
 # Contents
 
-* [Introduction](https://github.com/FPGAwars/icestudio/wiki/Installation#introduction)  
+* [Introduction](#introduction)  
+* [Installation on Linux](#installation-on-linux)  
 
 ------------
 
