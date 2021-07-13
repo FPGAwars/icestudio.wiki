@@ -77,7 +77,21 @@ The first time you run icestudio it will ask you to **select a board**
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-07.png)
 
-Just pick one from the list (it can be changed later):
+Just pick one from the list (it can be changed later on the **Select/Board** menu option):
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-08.png)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-09.png)
+
+Click on **OK** when done
+
+Two new notifications will show up on the bottom right. The green one indicates that the board has been selected and icestudio is ready. The yellow notification is the next step to follow: Installing the toolchains.
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-10.png)
+
+It can also be done later with the option **Tool/Toolchains/Install** from the menu
+
+### Step 6: Installing the toolchains
 
 
 
