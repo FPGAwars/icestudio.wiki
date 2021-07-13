@@ -19,11 +19,11 @@
 
 ## Introduction
 
-Icestudio will install all the toolchains needed the first time it is executed. Or you can do it manually from the **Tools/Toolchain/Install** menu option.
+Icestudio will install all the toolchains needed the first time it is executed. Or you can do it anytime from the **Tools/Toolchain/Install** menu option.
 
 But it may ocurr that for whatever the reason (a bug or an uninstalled dependency) the toolchain cannot be installed
 
-These are the steps you should follow in order to install the toolchains **manually** from the **command console**, outside icestudio
+These are the steps you should follow in order to install the toolchains from the **command console**, outside icestudio
 
 ## Ubuntu 20.04
 
