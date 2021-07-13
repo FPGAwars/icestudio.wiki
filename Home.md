@@ -2,6 +2,8 @@
 
 # Documentation wiki
 
+## Getting Started
+
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
 
 ## Collections
