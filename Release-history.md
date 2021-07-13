@@ -8,7 +8,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 | Version                   | Comments           |
 | --------------------------|--------------------|
-| [0.6 (Stable)](#version-06-stable)           | 
+| [0.6 (Stable)](#version-06-stable)  | Toolchain installation improved. It includes all the features from the development versions since the last 0.5 stable release  | 
 | [0.5.1n210224](#version-051n210224) | Initial collection manager |
 | [0.5.1n210107](#version-051n210107) | ice-build folder, verilog generation improved, support for the icesugar board  |
 | [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu FPGA board|
