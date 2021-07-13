@@ -2,9 +2,20 @@
 
 # Contents
 
+* [Introduction](https://github.com/FPGAwars/icestudio/wiki/Installation#introduction)  
+
 ------------
 
-## Introduction 
+# Introduction 
+
+Icestudio needs the following tools to work. Make sure you have installed them before running icestudio:
+
+* [Python 3.6 or higher](https://www.python.org/)  
+* [Python venv module](https://docs.python.org/3/library/venv.html)  
+
+## Ubuntu 20.04
+
+
 
 
 ----------
