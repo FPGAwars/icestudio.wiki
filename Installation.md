@@ -7,6 +7,7 @@
   * [Ubuntu 20.04](#ubuntu-2004)  
     * [Step 1: Installing the dependencies](#step-1-installing-the-dependencies)  
     * [Step 2: Downloading icestudio](#step-2-downloading-icestudio)  
+    * [Step 3: Give executable permisions to the icestudio appimage file](#step-3-give-executable-permisions-to-the-icestudio-appimage-file)  
 
 ------------
 
