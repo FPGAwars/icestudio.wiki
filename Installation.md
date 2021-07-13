@@ -19,6 +19,10 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 
 ## Ubuntu 20.04
 
+* **Step 1**: Installing the dependencies
+
+### Dependencies
+
 * **Install the latest python 3 interpreter**
 
 ```
