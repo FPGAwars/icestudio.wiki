@@ -101,9 +101,15 @@ It can also be done later with the option **Tool/Toolchains/Install** from the m
 
 At this point you will be abe to **create** and **view** icestudio circuits. But if you want to build them and upload them into your FPGA board you need to **install the toolchains**
 
-Click on the yellow notificacion from the previous step or click on the **Tools/Toolchains/Install** menu option. You need internet conection for this steps, as the toolchains should be downloaded
+Click on the yellow notificacion from the previous step or click on the **Tools/Toolchains/Install** menu option. You need internet conection for this steps, as the toolchains should be downloaded. You can also [install the toolchains manually](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-11.png)
+
+Click on **OK**
+
+* **Initially** the **python virtual environment** (venv) will be created
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-12.png)  
 
 
 
