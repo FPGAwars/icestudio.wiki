@@ -2,6 +2,8 @@
 
 # Icestudio
 
+* [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
+
 ## Collections
 
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
