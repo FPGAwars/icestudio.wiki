@@ -71,5 +71,9 @@ Alternativelly you can execute the app image from the **command line**:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-06.png)
 
+### Step 5: Select your default board
+
+The first time you run icestudio it will ask you to **select a board**. Just pick one from the list (it can be changed later):
+
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
