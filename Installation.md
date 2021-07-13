@@ -4,7 +4,7 @@
 
 * [Introduction](#introduction)  
 * [Installation on Linux](#installation-on-linux)  
-  * [](#installation-on-linux)  
+  * [Ubuntu 20.04](#ubuntu-2004)  
 
 ------------
 
