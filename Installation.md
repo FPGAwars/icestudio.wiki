@@ -103,6 +103,8 @@ At this point you will be abe to **create** and **view** icestudio circuits. But
 
 Click on the yellow notificacion from the previous step or click on the **Tools/Toolchains/Install** menu option. You need internet conection for this steps, as the toolchains should be downloaded
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-11.png)
+
 
 
 ----------
