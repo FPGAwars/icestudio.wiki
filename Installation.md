@@ -13,6 +13,8 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 * [Python 3.6 or higher](https://www.python.org/)  
 * [Python venv module](https://docs.python.org/3/library/venv.html)  
 
+## Installation on Linux
+
 ## Ubuntu 20.04
 
 
