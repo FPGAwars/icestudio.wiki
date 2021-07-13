@@ -19,19 +19,19 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 
 ## Ubuntu 20.04
 
-* **Step 1**: Installing the dependencies
+### Step 1: Installing the dependencies
 
 ```
 sudo apt install python3 python3-pip python3-venv xclip
 ```
 
-* **Step 2**: Downloading icestudio
+### Step 2: Downloading icestudio
 
 Download the executable file from the [github Releases page](https://github.com/FPGAwars/icestudio/releases/)  
 
 For example, for instaling the **0.6.0 version** on **Linux 64 bits**, this is the file you would download: [icestudio-0.6.0-linux64.AppImage](https://github.com/FPGAwars/icestudio/releases/download/v0.6.0/icestudio-0.6.0-linux64.AppImage)
 
-* **Step 3**: Give executable permisions to the icestudio appimage file
+### Step 3: Give executable permisions to the icestudio appimage file
 
 You can do it directly from the **file manager**....
 
@@ -43,10 +43,24 @@ You can do it directly from the **file manager**....
 chmod +x icestudio-0.6.0-linux64.AppImage
 ```
 
-* **Step 4**: Running icestudio
+### Step 4: Running icestudio
 
 Just **doble click** on the **icestudio appimage** file to **run it**
 
+The first time you run it this window pop up:
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-04.png)
+
+You can either click **yes** or **no**. (It just creates a .desktop file in your `~/.local/share/applications` local folder)  
+
+Then the Icestudio main window will show up:
+
+ 
+
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-02.gif)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-04.png)
 
 
 ----------
