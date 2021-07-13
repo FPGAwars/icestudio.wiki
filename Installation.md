@@ -137,6 +137,18 @@ The yellow notification is the next step to follow: **Installing the Drivers**
 
 ### Step 7 (Last step): Installing the Driver
  
+At this point you will be abe to **verify** and **build** circuits (create the bitstreams). But if you want to upload them into your FPGA board you have to **grant Icestudio access to your USBs**. It requires **privilegde access**
+
+For enabling the Driver just click on the white box ("Click here to enable the Drivers") or do it with the **Tools/Drivers/Enable** menu option. You will be asked to enter you user password
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-23.png)
+
+After enabling the driver just unplug and reconnect the board, and you are done!
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-24.png)
+
+
+
 (TODO)  
 
 ----------
