@@ -33,11 +33,11 @@ For example, for instaling the **0.6.0 version** on **Linux 64 bits**, this is t
 
 * **Step 3**: Give executable permisions to the icestudio appimage file
 
-You can do it directly from the files manager....
+You can do it directly from the **file manager**....
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-01.gif)
 
-...or you can give permission from the command line. Go inside the folder were you downloaded the icestudio appimage and type this command:
+...or you can give permission from the **command line**. Go inside the folder were you downloaded the icestudio appimage and type this command:
 
 ```
 chmod +x icestudio-0.6.0-linux64.AppImage
