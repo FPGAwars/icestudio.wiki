@@ -120,7 +120,7 @@ Click on **OK**
 * **Finally** all the **apio packages** are installed. This is the most important part as it contains the tools for doing the **synthesis**, **place and route** and **verification** for the different FPGA families. These packages are **downloaded** from their **repos on github**
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-14.png)  
-
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-15.png)  
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
