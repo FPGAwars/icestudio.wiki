@@ -143,7 +143,7 @@ For enabling the Driver just click on the white box ("Click here to enable the D
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-23.png)
 
-After enabling the driver just unplug and reconnect the board, and you are done!
+After enabling the driver just **unplug** and **reconnect** the board. You are done!
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-24.png)
 
