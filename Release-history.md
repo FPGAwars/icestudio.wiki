@@ -20,10 +20,14 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Version 0.6 (stable)
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.0/icestudio-version-notes.png)
+
 It includes all the features a bug fixed developed during the **wip** cycle
 
-Summary of changes since the previous 0.5 stable release:
+### Summary of changes since 0.5 stable release:
 
+* Apio version: 0.6.7
+* Manu bug fixed on the installation of the toolchain on different platforms
 * Submodule edition
 * Clone blocks
 * Generic blocks
