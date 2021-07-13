@@ -55,12 +55,12 @@ You can either click **yes** or **no**. (It just creates a .desktop file in your
 
 Then the Icestudio main window shows up:
 
- 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-05.png)
 
+You can see the whole process on this animation
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-02.gif)
 
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Installation/Linux-ubuntu-20-04-04.png)
 
 
 ----------
