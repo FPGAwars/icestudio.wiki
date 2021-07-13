@@ -2,7 +2,9 @@
 
 # Documentation wiki
 
-TODO
+* [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
+
+(TODO)
 
 ## Collections
 
