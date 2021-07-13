@@ -18,6 +18,25 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
 
+## Version 0.6 (stable)
+
+It includes all the features a bug fixed developed during the **wip** cycle
+
+Summary of changes since the previous 0.5 stable release:
+
+* Submodule edition
+* Clone blocks
+* Generic blocks
+* Optimizations
+* Toolchain update: Nextpnr. ECP5 Family
+* Initial Plugin system
+* Dark Theme support
+* iceRok Plugin: Measure your circuits!
+* Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu, Fomu, Icesugar
+* Ice-build folder
+* Verilog generation improved
+* Initial Collection manager menu
+
 ## Version 0.5.1n210224
 
 Icestudio WIP build. Welcome to Icestudio! This version of Icestudio, introduces very important changes in its kernel. Icestudio is starting to use multithreading for plugins and some tasks, improving overall performance and allowing you to do tasks in parallel. We need your support to detect new bugs and receive your feedback. Thanks a lot to try this WIP version
