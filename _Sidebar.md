@@ -2,6 +2,8 @@
 
 # Icestudio
 
+## Getting started
+
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
 
 ## Collections
