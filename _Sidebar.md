@@ -11,16 +11,12 @@
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
 * [APIO](https://github.com/FPGAwars/apio/wiki): Backend (Toolchains)  
+* [Installing the Toolchains from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)  
+* [Icestudio development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version) 
 
 ## HELP
 
 * [FAQs and Troubleshooting](https://github.com/FPGAwars/icestudio/wiki/FAQs-and-troubleshooting)  
-
-
-
-
-## Notes
-
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
-* [Icestudio development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version)  
-* [Installing the Toolchains from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)  
+
+
