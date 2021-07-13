@@ -137,5 +137,7 @@ The yellow notification is the next step to follow: **Installing the Drivers**
 
 ### Step 7 (Last step): Installing the Driver
  
+(TODO)  
+
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
