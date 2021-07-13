@@ -10,8 +10,8 @@
 
 Icestudio needs the following tools to work. Make sure you have installed them before running icestudio:
 
-* [Python 3.6 or higher](https://www.python.org/)  
-* [Python venv module](https://docs.python.org/3/library/venv.html)  
+* [Python 3.6 or higher](https://www.python.org/). Python interpreter. It is very likely that you already have it installed
+* [Python venv module](https://docs.python.org/3/library/venv.html). Python virtual environment. On some platforms it is installed when intalling the python interpreter
 
 ## Installation on Linux
 
