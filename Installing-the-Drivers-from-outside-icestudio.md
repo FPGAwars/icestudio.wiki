@@ -16,9 +16,13 @@ The **Drivers** for accessing the FPGA boards are configured from the `Tools/Dri
 
 On Linux platforms the hardware that is hotpluged is controlled by the [udev](https://en.wikipedia.org/wiki/Udev) system. There is a special folder located at `/etc/udev/rules.d/` which contains files with the rules for configuring the hardware once is plugged
 
+* Type this command for creating the `80-fpga-fdti.rules` file:
+
 ```
 sudo gedit /etc/udev/rules.d/80-fpga-ftdi.rules
 ```
+
+* Copy and paste the following text:
 
 ```
 ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", MODE="0660", GROUP="plugdev", TAG+="uaccess"
@@ -41,7 +45,18 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5bf0", MODE="0664"
 
 # -- for USB-Blaster JTAG Programmer
 ATTRS{idVendor}=="09FB", ATTRS{idProduct}=="6001", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+
 ```
+
+* Run the following commands:
+
+```
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+sudo service udev restart
+```
+
+* Unplug and connect again your board. You are done!
 
 
 
