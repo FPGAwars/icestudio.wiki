@@ -327,6 +327,25 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.2.1
+
+- Date: 2016-09-12
+- Add mux/demux blocks (#66 by @C47D)
+- Add pull-up/pull-up-inv blocks (#67 by @C47D)
+- Add FF blocks (#75 by @C47D)
+- Add full Spanish translation
+- Add Galician translation (#73 by @xoan)
+- Add Basque translation (#74 by @Obijuan)
+- Improve block examination
+- Add verilog files inclusion
+- Remote host execution: Edit > Remote hostname
+- Optimize json files size for distribution
+- Support [iCE40-HX8K board](http://www.latticesemi.com/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx) (#68 by @C47D)
+- Support [icoBOARD 1.0](http://icoboard.org/icoboard-1-0.html)
+
+
+
+
 ## Version 0.2.0
 
 - Date: 2016-08-11
