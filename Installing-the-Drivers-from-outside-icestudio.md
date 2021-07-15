@@ -16,7 +16,32 @@ The **Drivers** for accessing the FPGA boards are configured from the `Tools/Dri
 
 On Linux platforms the hardware that is hotpluged is controlled by the [udev](https://en.wikipedia.org/wiki/Udev) system. There is a special folder located at `/etc/udev/rules.d/` which contains files with the rules for configuring the hardware once is plugged
 
+```
+sudo gedit /etc/udev/rules.d/80-fpga-ftdi.rules
+```
 
+```
+ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6014", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5af0", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5bf0", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+
+# Ulx3s boards
+# -- fujprog libusb access
+ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", MODE="666", GROUP="dialout"
+# -- For usb-serial tty device
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6015", MODE="664", GROUP="dialout" 
+
+# -- for iCESugar board
+ATTRS{idVendor}=="1d50", ATTRS{idProduct}=="602b", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+
+# -- for Fomu board
+SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="5bf0", MODE="0664", GROUP="plugdev"
+
+# -- for USB-Blaster JTAG Programmer
+ATTRS{idVendor}=="09FB", ATTRS{idProduct}=="6001", MODE="0660", GROUP="plugdev", TAG+="uaccess"
+```
 
 
 
