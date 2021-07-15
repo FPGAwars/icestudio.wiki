@@ -342,6 +342,32 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.3
+
+- **Date**: 2018-09-16
+
+### General
+- Check apio debug settings for dist
+- Update fr_FR translation (#254, #272 by @pcotret)
+- Add Alhambra II pinout SVG (#257 by @EladioDM)
+- Update eu_ES translation (#262 by @Lorea-Aldabaldetreku)
+- Add de_DE translation (#263 by @PhilippvK)
+- Add `Bootloader not active` for TinyFPGA boards
+- Add prompt for selecting the board at the beginning
+- Add Live command output: `View > Command output`
+- Fix `removeAllCollections` for one item
+- Fix translations for info blocks
+- Use collection-default 0.3.3
+- Fix selection-box render for info blocks
+- Load translations of the default collection
+- Enable pointer events for `details` tag in Info block
+- Propagate double click for selected blocks
+- Update apio to 0.3.6
+- Update gl_ES translation (#273 by @xoan)
+
+
+
+
 ## Version 0.3.3-rc 
 
 - **Date**: 2018-08-17
