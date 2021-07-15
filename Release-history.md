@@ -330,7 +330,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ## Version 0.2.1
 
-- Date: 2016-09-12
+- **Date**: 2016-09-12
 - Add mux/demux blocks (#66 by @C47D)
 - Add pull-up/pull-up-inv blocks (#67 by @C47D)
 - Add FF blocks (#75 by @C47D)
@@ -349,7 +349,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ## Version 0.2.0
 
-- Date: 2016-08-11
+- **Date**: 2016-08-11
 - Edit > Language: English, Spanish
 - Add more logic gates
 - Add logo
@@ -364,7 +364,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ## Version 0.2.0-beta2 
 
-- Date: 2016-07-20
+- **Date**: 2016-07-20
 - Add grid, pan (left-click) and zoom (wheel).
 - Add selection tool (right-click).
 - Improve blocks and wires appearance.
@@ -382,7 +382,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 ## Version 0.2.0-beta1
 
-- Date: 2016-06-29
+- **Date**: 2016-06-29
 - Rewrite all the application using:
   - nodejs
   - angularjs
@@ -433,7 +433,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 
 ## Version 0.1.0 
-- Date: 2016-03-09
+- **Date**: 2016-03-09
 - Prototype release 
 
 ----------
