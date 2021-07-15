@@ -3,6 +3,7 @@
 # Contents
 
 * [Introduction](#introduction)  
+* [Ubuntu 20.04](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Drivers-from-outside-icestudio#ubuntu-2004)  
 
 
 ---------
