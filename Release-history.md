@@ -18,7 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
-| []() | Windows installer |
+| [0.3.0-beta3](#version-030-beta3) | Windows installer, Board rules |  
 | [0.3.0-beta2](#version-030-beta2) | New project format. 1.1. Multiple windows |
 | [0.3.0-beta](#version-030-beta) | New project format 1.0 |
 | [0.2.3](#version-023) | |
