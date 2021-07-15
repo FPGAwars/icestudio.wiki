@@ -58,7 +58,13 @@ sudo service udev restart
 
 * Unplug and connect again your board. You are done!
 
+## Configuring the Drivers from Apio
 
+If you have installed [Apio](https://github.com/FPGAwars/apio/wiki) the drivers can be activated with the following commnad:
+
+```
+apio drivers --ftdi-enable
+```
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
