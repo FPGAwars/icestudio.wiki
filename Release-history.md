@@ -341,6 +341,46 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.3-rc 
+
+- **Date**: 2018-08-17
+
+### Memory address (#250)
+- Add `Address format` combo (bin, dec, hex)
+- Refactor forms
+- Improve forms style
+
+### External collections (#251)
+- Add `Edit > Preferences > External collections` form
+- Refactor `Select > Collections`:
+    - Default collection
+    - Internal collections
+    - External collections
+- Reload collection when a block/example is saved
+- Improve collections load speed
+- Allow symbolic linked dirs as collections
+
+### Support for TinyFPGA BX
+- Add TinyFPGA BX information (#232 by @tinyfpga)
+- Auto install `tinyprog` programmer
+
+### General
+- Update fr_FR translation (#240 by @pcotret)
+- Update gl_ES translation (#245 by @xoan)
+- Update es_ES translation
+- Fix check toolchain (#246 by @set-soft)
+- Fix project.version on save
+- Fix restore input form values
+- Improve Memory block BLIF errors
+- Improve select box size
+- Disable undo/redo while adding blocks
+- Add `View > Toolchain output`
+- Show scroll only on focus
+- Refactor `Edit > Preferences > Board rules` menu
+- Refactor `Select > Boards` menu
+- Update documentation
+
+
 ## Version 0.3.3-beta
 
 - **Date**: 2018-05-24
