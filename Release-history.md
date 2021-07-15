@@ -2,7 +2,9 @@
 
 ## Introduction 
 
-Here you can find the **release notes** for the different versions of Icestudio
+Here you can find the **release notes** for the different versions of Icestudio  
+
+[Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/) 
 
 ## Index
 
