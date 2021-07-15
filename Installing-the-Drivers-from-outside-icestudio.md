@@ -14,6 +14,11 @@ The **Drivers** for accessing the FPGA boards are configured from the `Tools/Dri
 
 # Ubuntu 20.04  
 
+On Linux platforms the hardware that is hotpluged is controlled by the [udev](https://en.wikipedia.org/wiki/Udev) system. There is a special folder located at `/etc/udev/rules.d/` which contains files with the rules for configuring the hardware once is plugged
+
+
+
+
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
