@@ -18,6 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
+| []() | |
 | [0.3.1](#version-031) | FPGA resources option. New boards added |
 | [0.3.1-rc](#version-031-rc) | Improvements |
 | [0.3.0](#version-030) | Update apio to 0.2.4. Improve upload speed |
@@ -337,6 +338,39 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 ## Versions <= 0.5
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
+
+## Version 0.3.2-beta
+
+- **Date**: 2018-02-03
+- Update fr_FR translation (#181 by @pcotret)
+- Add Kefir I SVG pinout (#182, #183 by @set-soft)
+- Update Icezum Alhambre SVG pinout (by @obijuan)
+- Add Breakout Board HX8K SVG pinout (#186 by @yomboprime)
+- Update gl_ES translation (#188 by @danyd)
+- Serial drivers (#192)
+  - Refactor drivers configuration
+  - Install drivers for the selected board (FTDI/Serial/None)
+- Improve **Info block**
+  - Fix zoom and font family
+  - Add support for emoji and web links
+  - Avoid interaction with wires
+  - Toogle info block with double-click
+- Add **Drag & Replace** blocks (#198)
+- Add FFs and LUTs to FPGA resources (#199)
+- Optimize FPGA resources detection
+- Style improvements
+
+### Support for TinyFPGA B2 (#193)
+- Add TinyFPGA B2 information (#185 by @tinyfpga)
+- Detect `bootloader` and `disconnected` errors
+- Auto install `tinyfpgab` programmer
+
+### Support for BlackIce (#195)
+- Add BlackIce I information
+- Add BlackIce II information
+- Auto install `blackiceprog` programmer
+
+
 
 ## Version 0.3.1
 
