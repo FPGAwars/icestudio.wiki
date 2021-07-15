@@ -15,6 +15,7 @@
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
 * [APIO](https://github.com/FPGAwars/apio/wiki): Backend (Toolchains)  
 * [Installing the toolchain from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Toolchains-from-outside-icestudio)
+* [Installing the drivers from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Drivers-from-outside-icestudio)  
 
 ## Help
 
