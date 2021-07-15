@@ -328,7 +328,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
-## Version 0.2.2]
+## Version 0.2.2
 
 - **Date**: 2016-11-10
 - Add Hex 7 Segments CC (#80 by @C47D)
