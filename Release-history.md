@@ -325,6 +325,24 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## [0.2.0-beta2] 
+
+- Date: 2016-07-20
+- Add grid, pan (left-click) and zoom (wheel).
+- Add selection tool (right-click).
+- Improve blocks and wires appearance.
+- Improve blocks and wires behavior.
+- Add basic > info block.
+- Edit code block ports by double-click.
+- File menu: add basic examples.
+- File menu: add templates.
+- File menu: Export verilog and PCF.
+- Edit menu: Add Image path.
+- Add View menu and Reset view item.
+- Tools menu: add verify (uses apio > icarus verilog).
+- Tools menu: improve toolchain installation.
+- Add config block: input-config (pullup).
+
 ## Version 0.2.0-beta1
 
 - Date: 2016-06-29
