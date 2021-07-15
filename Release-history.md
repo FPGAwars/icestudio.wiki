@@ -326,6 +326,21 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.2.0
+
+- Date: 2016-08-11
+- Edit > Language: English, Spanish
+- Add more logic gates
+- Add logo
+- Add dmg packaging
+- Check input-config connections
+- Recursive resources detection
+- Sync list files
+- Optimize >30% packages size
+- Minor GUI improvements
+- Increase apio exec maxBuffer
+
+
 ## Version 0.2.0-beta2 
 
 - Date: 2016-07-20
