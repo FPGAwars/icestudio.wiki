@@ -18,6 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |  
+| [0.3.3-rc](#version-033-rc) |  |
 | [0.3.3-beta](#version-033-beta) | New File formata version 1.2. Apio 0.3.3. Memory blocks |
 | [0.3.2](#version-032) | Bug fixed. Translations updated |
 | [0.3.2-beta](#version-032-beta) | New boards: TinyFPGA, Blackice |
