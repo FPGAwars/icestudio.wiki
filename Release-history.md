@@ -324,7 +324,8 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
-## [0.1.0] - 2016-03-09
+## Version 0.1.0 
+- Date: 2016-03-09
 - Prototype release 
 
 ----------
