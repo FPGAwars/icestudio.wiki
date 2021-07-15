@@ -149,7 +149,7 @@ After enabling the driver just **unplug** and **reconnect** the board. You are d
 
 On Linux, what the **Enable driver menu option does** is to create the `/etc/udev/rules.d/80-fpga-ftdi.rules` file. This file grants the user access to the USB
 
-You can also create it **manually** if you are an advanced linux user (Todo: link to the instructions on installing the driver manually)
+You can also create it **manually** if you are an advanced linux user ([Installing the Drivers from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Drivers-from-outside-icestudio))  
 
 
 ----------
