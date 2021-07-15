@@ -17,7 +17,6 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
-| [< 0.5.0](#versions--05)  | Earlier versions   |  
 | [0.4.0](#version-040) | Support for UP5K boards. Bugfixes |
 | [0.3.3](#version-033) | Apio 0.3.6. Improvements |
 | [0.3.3-rc](#version-033-rc) | External collections. Translations |
@@ -339,10 +338,6 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 * **Automatic check for new versions**. You will receive notifications when new versions of Icestudio are available
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.5.0/checkforupdates.gif)
-
-## Versions <= 0.5
-
-[Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
 ## Version 0.4.0
 
