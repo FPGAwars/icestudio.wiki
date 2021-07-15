@@ -336,6 +336,36 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.1-rc
+
+- **Date**: 2017-10-15
+- Use zip instead of tar.gz (internal toolchain)
+- Add `Project information` changes to undo stack
+- Add clickable notification to install the toolchain
+- Fix setup drivers in Linux from AppImage (#163)
+- Refactor read/save files using Promises
+- Check toolchain version on init
+- Move up `Project information` menu option
+- Export BLIF, ASC and Bitstream files
+- Refactor apioRun using Promises
+- Show/Hide tooltip in the selected blocks
+- Allow enter in the selected blocks
+- Remove `Reset view` menu option
+- Improve footer: better breadcrumbs collapse
+- Fix blocks offset on created
+- Change header/footer colors
+- Improve `endmodule` error detection in code blocks
+- Detect errors in constant blocks
+- Reset warning/error notifications
+- Improve `toolchain install` notifications
+- Add `setup drivers` clickable message before toolchain install
+- Improve close alert
+- Explicit include `.list` files in code blocks
+- Use tmp build directories for each open window
+- Improve menu show/hide/click behavior
+- Update spanish translations
+
+
 ## Version 0.3.0
 
 - **Date**: 2017-06-04
