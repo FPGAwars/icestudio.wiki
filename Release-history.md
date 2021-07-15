@@ -18,7 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |  
-| [0.4.0](#version-040) | |
+| [0.4.0](#version-040) | Support for UP5K boards. Bugfixes |
 | [0.3.3](#version-033) | Apio 0.3.6. Improvements |
 | [0.3.3-rc](#version-033-rc) | External collections. Translations |
 | [0.3.3-beta](#version-033-beta) | New File formata version 1.2. Apio 0.3.3. Memory blocks |
