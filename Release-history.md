@@ -18,6 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
+| [0.3.1-rc](#version-031-rc) | Improvements |
 | [0.3.0](#version-030) | Update apio to 0.2.4. Improve upload speed |
 | [0.3.0-rc](#version-030-rc) | Verilog error detection |
 | [0.3.0-beta3](#version-030-beta3) | Windows installer, Board rules |  
