@@ -337,6 +337,22 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.1
+
+- **Date**: 2017-11-01
+- Add *iCE40-HX8K Breakout Board* SVG pinout (#173 by @yomboprime)
+- Add `FPGA resources` section (#177)
+  - View > FPGA resources
+  - Show used/total resources for each board
+- Update modals' style
+- Add more *Kéfir I iCE40-HX4K* pins (#178 by @set-soft)
+- Update Basque translation (#179 by @Lorea-Aldabaldetreku)
+- Add *Olimex iCE40HX8K-EVB* pinout (#180 by @brianredbeard)
+- Improve `Basic menu` style (fix for Mac OS)
+- Detect yosys libffi error
+- Fix cursor padding on zoom
+- Improve menu auto show/hide behavior
+
 ## Version 0.3.1-rc
 
 - **Date**: 2017-10-15
