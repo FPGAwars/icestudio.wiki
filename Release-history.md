@@ -329,6 +329,32 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.2.3-beta
+
+- **Date**: 2016-11-21
+- Improve development mode
+- Add osx32 package
+- Add Config > Tri-state block (#91 by @set-soft)
+- Add French translation (#92 by @Martoni)
+- Reorder File > Export menu
+- Add grunt toolchain task to generate standalone distributions
+- Add Toolchain > Reset default
+- Add apio min/max version
+- Add [Travis-ci packaging](https://travis-ci.org/FPGAwars/icestudio)
+- Add [Travis-ci deployment](https://travis-ci.org/FPGAwars/icestudio)
+- Reorder examples by board
+- Update IceZUM Alhambra examples
+- Remove \_build dir on start
+- Add Apio version in Tools > Toolchain
+- Refactor boards management
+- Add View > PCF
+- Add View > Pinout (SVG)
+- Add View > Datasheet (url)
+- Reorder Edit > Preferences
+- Improve Drivers > Enable in Mac (thanks **AlexTC**)
+- Improve translation system: using PO files
+
+
 ## Version 0.2.2
 
 - **Date**: 2016-11-10
