@@ -330,6 +330,34 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.2.3
+
+- **Date**: 2016-12-01
+- Detect system language
+- Add iCE40-HX8K PCF pinout (#103 by @Democrito)
+- Add multiple input prompt in Code block dialog
+- Add warning notifications for invalid connections
+- Add FPGA used resources notification
+- Improve Verilog compiler
+- Synchronize included files from a "Imported block"
+- Fix translations in dialog buttons
+- Add back link in block examination
+- Add selected board in the footer
+- Improve notifications: errors up to 30s
+- Fix Code block shortcuts (Mac OS)
+- Remove block using "Back" key (Mac OS)
+- Include a base directory in the zip packages (#107)
+- Remove grid: canvas truncate problem
+- Add Ctrl+p to take a snapshot
+- Add dot bifurcations in wires
+- Fix SVG Pinout viewer (Windows)
+- Little update in French translation (#109 by @pcotret)
+- Minor style improvements and bug fixes
+
+Thanks to **AlexTC** for the feedback and suggestions!
+
+
+
 ## Version 0.2.3-beta
 
 - **Date**: 2016-11-21
