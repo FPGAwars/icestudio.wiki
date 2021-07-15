@@ -18,6 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
+| [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
 ## Version 0.6 (stable)
