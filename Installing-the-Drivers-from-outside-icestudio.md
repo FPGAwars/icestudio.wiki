@@ -7,7 +7,7 @@ TODO
 
 # Introduction
 
-TODO
+The **Drivers** for accessing the FPGA boards are configured from the `Tools/Drivers/Enable` menu option. But it can also be configured from outside icestudio
 
 # Ubuntu 20.04  
 
