@@ -18,7 +18,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
 | [0.5.0](#version-050)     | **Fast & Furious**: New important features |
 | [< 0.5.0](#versions--05)  | Earlier versions   |
-| [0.3.0-rc](#version-030-rc) | |
+| [0.3.0-rc](#version-030-rc) | Verilog error detection |
 | [0.3.0-beta3](#version-030-beta3) | Windows installer, Board rules |  
 | [0.3.0-beta2](#version-030-beta2) | New project format. 1.1. Multiple windows |
 | [0.3.0-beta](#version-030-beta) | New project format 1.0 |
@@ -353,6 +353,9 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 - Mark Generic block errors
 - Mark Code block errors
 - Add warning/error annotations to Code blocks
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Cv_ZxP_pJvs/0.jpg)](https://www.youtube.com/watch?v=Cv_ZxP_pJvs)
+
 
 #### General
 - Fix Project Information SVG management
