@@ -339,6 +339,25 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.2 
+
+- **Date**: 2018-04-14
+- Fix drivers configuration for Windows
+- Fix "profile not found" message
+- Add Python packages management
+- Add Chinese translation (#212 by @VladimirDuan)
+- Install scons package from apio
+- Update fr_FR translation (#216 by @pcotret)
+- Update ca_ES translation (#217 by @fsayas)
+- Update virtualenv package to v15.2.0
+- Add virtualenv "--always-copy" option to avoid symlink issues
+- Improve tmp build_dir management
+- Allow Chinese chars in I/O/Constant blocks
+- Improve blocks edition alerts
+- Center replaced blocks
+- Fix undo/redo bug with ace-builds v1.2.9
+
+
 ## Version 0.3.2-beta
 
 - **Date**: 2018-02-03
