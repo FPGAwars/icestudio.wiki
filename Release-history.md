@@ -328,6 +328,27 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.2.2]
+
+- **Date**: 2016-11-10
+- Add Hex 7 Segments CC (#80 by @C47D)
+- Add Hex 7 Segments CA (#81 by @C47D)
+- Support [Kefir I](http://fpgalibre.sourceforge.net/Kefir/index.html) board (@set-soft)
+- Add `default_nettype none` to generated verilog files
+- Add Icestudio headers to generated files
+- Add verilog header (.vh) files inclusion
+- Add File > Export testbench
+- Add File > Export GTKWave
+- Compatible with apio-debian (#87 by @set-soft)
+- Add Tools > Enable/Disable drivers for Linux, Mac and Windows
+- Install gtkwave toolchain package (only for Windows)
+- Update spanish translation
+- Improve internet connection detection
+- Add iceblink40 pinout (#90 by @Democrito)
+- Minor fixes Windows and Mac OSX
+- Use apio version [0.1.9, 0.2.0)
+
+
 ## Version 0.2.1
 
 - **Date**: 2016-09-12
@@ -343,8 +364,6 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 - Optimize json files size for distribution
 - Support [iCE40-HX8K board](http://www.latticesemi.com/Products/DevelopmentBoardsAndKits/iCE40HX8KBreakoutBoard.aspx) (#68 by @C47D)
 - Support [icoBOARD 1.0](http://icoboard.org/icoboard-1-0.html)
-
-
 
 
 ## Version 0.2.0
