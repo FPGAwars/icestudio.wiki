@@ -354,6 +354,7 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 - Mark Code block errors
 - Add warning/error annotations to Code blocks
 
+(Click on the image to watch the video)  
 [![Click to see the youtube video](http://img.youtube.com/vi/Cv_ZxP_pJvs/0.jpg)](https://www.youtube.com/watch?v=Cv_ZxP_pJvs)
 
 
