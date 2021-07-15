@@ -335,6 +335,38 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.0
+
+- **Date**: 2017-06-04
+- Fix v/vh/list files installation from a collection
+- Fix Python 32-bit in win32 installer (#153)
+- Update eu_ES translations (#156 by @1138-4EB)
+- Improve selected board/collection initialization
+- Rearrange selected board/collection when lang changes
+- Fix verilog errors detection in Windows
+- Fix rules update on board change
+- Enable code/info blocks scroll-zoom
+- Improve clock render
+- Enable Ctrl+U in code/info blocks
+- Improve Verify errors
+- Improve render style
+- Fix content changes detection
+- Check Alt key in shortcuts
+- Update apio to 0.2.4:
+  - Improve upload speed ~70%
+- Fix restore I/O values on board change undo/redo
+- Improve 'Project load' message
+- Fix code block ports edition
+- Check max bus size up to 96
+- Update fr_FR translations (#159 by @pcotret)
+- Update iCEstick IrDA_SD pin
+- Update Default collection to 0.3.0
+- Verify/Build/Upload optimization: run only if changed
+- Show FPGA resources in upload command
+- Improve code/info blocks zoom
+- Update Icestudio logo
+
+
 ## Version 0.3.0-rc
 
 - **Date**: 2017-03-30
