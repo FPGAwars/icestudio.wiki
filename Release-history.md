@@ -334,6 +334,51 @@ Generics blocks can be created easily just by adding the prefix **Generic-**
 
 [Earlier version of the documentation](https://icestudio.readthedocs.io/en/latest/)  
 
+## Version 0.3.0-rc
+
+- **Date**: 2017-03-30
+
+#### Collections
+- Fix adding multiple collections files
+- Install README.md, .v, .vh and .list files from a collection
+- Save included files when a project is saved
+- Install the "Default collection" with npm install
+- Edit collection name on install
+- Add View > Collection info: README viewer
+
+#### Verilog error detection: [video](https://www.youtube.com/watch?v=Cv_ZxP_pJvs)
+- Detect and parse iverilog errors
+- Detect and parse yosys errors
+- Mark Generic block errors
+- Mark Code block errors
+- Add warning/error annotations to Code blocks
+
+#### General
+- Fix Project Information SVG management
+- Windows installer: separate 32/64 bit installation
+- Add linux [un]installer scripts
+- Update galician translation (#142 by @xoan)
+- Update basque translation (#143 by @Lorea)
+- Update basque translation (#144 by @1138-4EB)
+- Add catalan translation (#145 by @fsayas)
+- Create AppImage packaging (also [grunt-appimage](https://www.npmjs.com/package/grunt-appimage) plugin)
+- Add "Remove selected blocks" using "Back" key
+- Improve Mac OS drivers management ([More information](https://github.com/FPGAwars/apio/wiki/FTDI-Drivers-flowchart-Mac-OS))
+- Open Homebrew website when the notification is clicked
+- Draw "Remove wire tool" at the end of the wire
+- Package windows_(x86|amd64) toolchains
+- Refactor mouse interaction ([More information](https://github.com/FPGAwars/icestudio/wiki))
+- Improve blocks creation (move and click)
+- Update french translation (#148 #149 #150 #151 by @pcotret)
+- Add "missing xclip" notification
+- Avoid to close menu on click
+- Fit desing to window: open project and resize
+- Apply translations to Info blocks
+- Disabe Code/Info selection on blur
+- Add Readonly property to Info block
+- Add "language change" to the undo stack
+- Update es_ES translation
+
 ## Version 0.3.0-beta3
 
 - **Date**: 2017-02-14
