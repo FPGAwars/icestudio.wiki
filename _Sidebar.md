@@ -19,5 +19,6 @@
 
 * [FAQs and Troubleshooting](https://github.com/FPGAwars/icestudio/wiki/FAQs-and-troubleshooting)  
 * [Release history](https://github.com/FPGAwars/icestudio/wiki/Release-history)  
+* [Old documentation](https://icestudio.readthedocs.io/en/latest/)  
 
 
