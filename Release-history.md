@@ -32,11 +32,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.3.0-beta3](#version-030-beta3) | Windows installer, Board rules |  
 | [0.3.0-beta2](#version-030-beta2) | New project format. 1.1. Multiple windows |
 | [0.3.0-beta](#version-030-beta) | New project format 1.0 |
-| [0.2.3](#version-023) | |
-| [0.2.3-beta](#version-023-beta) | | 
-| [0.2.2](#version-022) |  |  
-| [0.2.1](#version-021) |  |
-| [0.2.0](#version-020)     |  |
+| [0.2.3](#version-023) | Bug fixed. Translations |
+| [0.2.3-beta](#version-023-beta) | Add travis CI. Tri-state blocks | 
+| [0.2.2](#version-022) | Apio version 0.2.0. Improved verilog generation |  
+| [0.2.1](#version-021) | Translations. More supported boards |
+| [0.2.0](#version-020)     | More logic gates. DMG packaging for mac |
 | [0.2.0-beta2](#version-020-beta2) | Improvements |
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
