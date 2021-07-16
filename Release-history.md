@@ -39,6 +39,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
+## Version 0.6.1w20210715
+
+* Ace editor updated (1.4.12)
+* Fixed issues: [481](https://github.com/FPGAwars/icestudio/issues/481), [511](https://github.com/FPGAwars/icestudio/issues/511)
+
 ## Version 0.6 (stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.0/icestudio-version-notes.png)
