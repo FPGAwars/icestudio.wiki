@@ -20,7 +20,7 @@ Icestudio is a design tool focused on **new comers** to the FPGA world
 
 * **Step 3**: Done! 😀️
 
-
+Icestudio generates **Verilog files** from your **visual circuits**, build the **Bitstream** automatically and **upload** it to your FPGA board. This process is done **using only Opensource Tools** (Thanks to the [Symbiflow project](https://symbiflow.github.io/))
 
 ## Getting Started
 
