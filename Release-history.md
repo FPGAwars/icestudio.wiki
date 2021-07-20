@@ -40,6 +40,16 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
+## Version 0.6.1w202107190607
+
+* Updated FPGA resources display. Thanks to [Joaquim](https://github.com/jojo535275) (@jojo535275)
+
+  * ECP5 FPGA example
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.1w20210719/resources-ecp5.png)
+
+  * ICE40 FPGA example
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.1w20210719/resources-ice40.png)
+
 ## Version 0.6.1w20210715
 
 * Ace editor updated (1.4.12)
