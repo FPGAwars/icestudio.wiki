@@ -8,7 +8,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 | Version                   | Comments           |
 | --------------------------|--------------------|
-| [0.6.1w202107211007](#version-061w202107211007) | Apio version 0.7.5. Colorlight board Supported |
+| [0.6.1w202107211007](#version-061w202107211007) | Apio version 0.7.5. Colorlight boards Supported |
 | [0.6.1w20210719](#version-061w202107190607) |FPGA resources display updated |
 | [0.6.1w20210715](#version-061w20210715) | Ace edit updated (1.4.12). Bug fixed |
 | [0.6 (Stable)](#version-06-stable)  | Toolchain installation improved. It includes all the features from the development versions since the last 0.5 stable release  | 
