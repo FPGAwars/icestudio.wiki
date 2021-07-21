@@ -41,6 +41,27 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
+## Version 0.6.1w202107211007
+
+* **Apio** bumped to version **0.7.5**. Installed by default (stable toolchain)
+* Only **stable version** of the **apio packages** are installed:
+
+| Apio package  | Version    |
+|-------------- |---------   |
+| oss-cad-suite | 0.0.3      |
+| ecp5          | 2019.12.12 |
+| yosys         | 2019.12.11 |
+| ice40         | 2019.12.11 |
+| verilator     | 1.0.0      |
+| iverilog      | 1.1.1      | 
+| dfu           | 2020.11.24 |
+| fujprog       | 2020.10.6  |
+| icesprog      | 1.0.0      |   
+| scons         | 3.0.1      |    
+ 
+* Apio system package has been replaced by oss-cad-suite (0.0.3)
+* Colorlight boards fully supported (Thanks to [Fernando Mosquera](https://github.com/benitoss) (@benitoss)) 
+
 ## Version 0.6.1w202107190607
 
 * Updated FPGA resources display. Thanks to [Joaquim](https://github.com/jojo535275) (@jojo535275)
