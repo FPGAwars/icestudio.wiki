@@ -45,6 +45,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Version 0.6.1w202107211007
 
 * **Apio** bumped to version **0.7.5**. Installed by default (stable toolchain)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.1w202107211007/install-01.png)
+
 * Only **stable version** of the **apio packages** are installed:
 
 | Apio package  | Version    |
@@ -61,6 +64,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 | scons         | 3.0.1      |    
  
 * Apio system package has been replaced by oss-cad-suite (0.0.3)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.1w202107211007/install-02.png)
+
 * Colorlight boards fully supported (Thanks to [Fernando Mosquera](https://github.com/benitoss) (@benitoss)) 
 
 ## Version 0.6.1w202107190607
