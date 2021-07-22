@@ -57,6 +57,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt-contrib-uglify (➡️ 5.0.1)
 * grunt-contrib-watch (1.0.0 ➡️ 1.1.0)
 * grunt-exec (1.0.0 ➡️ 3.0.0) 
+* grunt-replace (1.0.1 ➡️ 2.0.2)
 
 
 ## Version 0.6.1w202107221107
