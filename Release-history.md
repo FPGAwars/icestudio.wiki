@@ -50,6 +50,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt-contrib-clean upgraded  (1.0.0 ➡️ 2.0.0)
 * bower upgraded (1.8.0 ➡️ 1.8.12)
 * grunt upgraded (1.0.4  ➡️ 1.4.1)
+* grunt-angular-gettext (2.5.0 ➡️ 2.5.3)
+
 
 
 ## Version 0.6.1w202107221107
