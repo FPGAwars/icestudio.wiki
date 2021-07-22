@@ -58,7 +58,6 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt-contrib-watch (1.0.0 ➡️ 1.1.0)
 * grunt-exec (1.0.0 ➡️ 3.0.0) 
 * grunt-replace (1.0.1 ➡️ 2.0.2)
-* grunt-terser (1.0.0  ➡️ 2.0.0)
 * grunt-zip (0.17.1  ➡️ 0.18.2)
 * load-grunt-tasks (3.5.0 ➡️ 5.1.0)
 * npm-platform-dependencies (0.0.12 ➡️ 0.1.0)
