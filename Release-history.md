@@ -52,6 +52,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt upgraded (1.0.4  ➡️ 1.4.1)
 * grunt-angular-gettext (2.5.0 ➡️ 2.5.3)
 * grunt-cli (1.2.0 ➡️ 1.4.3)
+* grunt-contrib-compress (1.6.0 ➡️ 2.0.0)
 
 
 ## Version 0.6.1w202107221107
