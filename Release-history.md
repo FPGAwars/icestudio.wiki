@@ -42,6 +42,15 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
+## Version 0.6.1w202107221107
+
+* Support for 32-bits platform removed
+* Packages generated for the following platforms:
+  * Linux 64-bits
+  * MAC 64-bits
+  * Window 64-bits
+* gruntfile: reviewed and comments added
+
 ## Version 0.6.1w202107211007
 
 * **Apio** bumped to version **0.7.5**. Installed by default (stable toolchain)
