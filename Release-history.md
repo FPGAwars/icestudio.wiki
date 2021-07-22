@@ -59,6 +59,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt-exec (1.0.0 ➡️ 3.0.0) 
 * grunt-replace (1.0.1 ➡️ 2.0.2)
 * grunt-terser (1.0.0  ➡️ 2.0.0)
+* grunt-zip (0.17.1  ➡️ 0.18.2)
 
 ## Version 0.6.1w202107221107
 
