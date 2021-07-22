@@ -55,6 +55,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * grunt-contrib-compress (1.6.0 ➡️ 2.0.0)
 * grunt-contrib-jshint (1.1.0 ➡️ 3.0.0)
 * grunt-contrib-uglify (➡️ 5.0.1)
+* grunt-contrib-watch (1.0.0 ➡️ 1.1.0)
 
 
 ## Version 0.6.1w202107221107
