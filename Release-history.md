@@ -46,7 +46,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Latest
 
 * Cleaning (Removed unused grunt custom tasks)
-* Upgrade to Node 12.13
+* Build tested with Node 12.13 (updated in the github action)
 * grunt-contrib-clean upgraded  (1.0.0 ➡️ 2.0.0)
 * bower upgraded (1.8.0 ➡️ 1.8.12)
 * grunt upgraded (1.0.4  ➡️ 1.4.1)
