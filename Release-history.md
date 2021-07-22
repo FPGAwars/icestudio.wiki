@@ -43,6 +43,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
+## Latest
+
+* Cleaning (Removed unused grunt custom tasks)
+
 ## Version 0.6.1w202107221107
 
 * Support for 32-bits platform removed
