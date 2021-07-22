@@ -18,7 +18,7 @@ Follow these steps:
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 10.17.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
+For running icestudio you need to install **node 12.13.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
 
 * **Install nvm**:
 
@@ -26,16 +26,16 @@ For running icestudio you need to install **node 10.17.0**. You can install it v
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 * **Close** the terminal and **open** it again. Nvm will be now ready
-* **Install node 10.17.0**:
+* **Install node 12.13.0**:
 
 ```
-nvm install 10.17.0
+nvm install 12.13.0
 ```
 * Print the **node version** for **checking** that everything is ok:
 
 ```
 $ node -v
-v10.17.0
+v12.13.0
 ```
 
 ### Clone the icestudio repo
@@ -69,7 +69,7 @@ npm start
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 10.17.0**. In this link you will find the [node 10.17.0 installers for different operating systems](https://nodejs.org/download/release/v10.17.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
+For running icestudio you need to install **node 12.13.0**. In this link you will find the [node 12.13.0 installers for different operating systems](https://nodejs.org/download/release/v12.13.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
 
 Once installed, make sure it is the correct version. Open a **command line console** (cmd) and type `node --version`:
 
