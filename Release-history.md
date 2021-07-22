@@ -46,6 +46,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Latest
 
 * Cleaning (Removed unused grunt custom tasks)
+* Upgrade to Node 12.13
 
 ## Version 0.6.1w202107221107
 
