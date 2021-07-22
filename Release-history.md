@@ -49,6 +49,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Upgrade to Node 12.13
 * grunt-contrib-clean upgraded  (1.0.0 ➡️ 2.0.0)
 * bower upgraded (1.8.0 ➡️ 1.8.12)
+* grunt upgraded (1.0.4  ➡️ 1.4.1)
 
 
 ## Version 0.6.1w202107221107
