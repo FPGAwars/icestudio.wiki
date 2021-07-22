@@ -47,7 +47,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * Cleaning (Removed unused grunt custom tasks)
 * Upgrade to Node 12.13
-* grunt-contrib-clean upgraded to 2.0.0
+* grunt-contrib-clean upgraded  (1.0.0 ➡️ 2.0.0)
 
 
 ## Version 0.6.1w202107221107
