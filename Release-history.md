@@ -8,6 +8,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 | Version                   | Comments           |
 | --------------------------|--------------------|
+| [Latest changes](#latests-changes) | |
 | [0.6.1w202107241107](#version-061w202107241107) | Some grunt packages removed. Cleanning.|
 | [0.6.1w202107230607](#version-061w202107230607) | Grunt packages upgraded. Cleanning. |
 | [0.6.1w202107221107](#version-061w202107221107) | Support for 32-bits platforms removed (only 64-bits platforms) |
