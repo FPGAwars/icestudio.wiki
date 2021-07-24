@@ -43,7 +43,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
 
-## Latest
+## Latests changes
+
+
+
+## Version 0.6.1w202107230607
 
 * Cleaning (Removed unused grunt custom tasks)
 * Build tested with Node 12.13 (updated in the github action)
