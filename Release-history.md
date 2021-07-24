@@ -46,11 +46,13 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-* grunt-usemin package removed
-* grunt-ugly package removed
-* grunt-wiredep package removed
-* grunt-terser package removed
-* grunt-replace package removed
+* Samples folder moved to the icestudio-wiki repo
+* Packages removed:
+  * grunt-usemin
+  * grunt-ugly
+  * grunt-wiredep
+  * grunt-terser
+  * grunt-replace
 
 
 ## Version 0.6.1w202107230607
