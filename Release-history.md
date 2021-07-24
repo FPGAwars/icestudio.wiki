@@ -53,6 +53,8 @@ Here you can find the **release notes** for the different versions of Icestudio
   * Angular-route
   * Angular-gettext
   * Angular-ui-bootstrap
+  * jQuery
+  * jQuery-resize
   * Jointjs
   * Bootstrap
   * Select2
