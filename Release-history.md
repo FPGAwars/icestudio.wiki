@@ -47,6 +47,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Latests changes
 
 * grunt-usemin package removed
+* grunt-ugly package removed
+
 
 ## Version 0.6.1w202107230607
 
