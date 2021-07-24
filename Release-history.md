@@ -49,6 +49,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Latests changes
 
 * Package migrated from bower to npm:
+  * Angular
   * Angular-ui-bootstrap
   * Jointjs
   * Bootstrap
