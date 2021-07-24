@@ -46,6 +46,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+
+
+## Version 0.6.1w202107241107
+
 * Samples folder moved to the icestudio-wiki repo
 * Packages removed:
   * grunt-usemin
