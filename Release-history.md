@@ -64,6 +64,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   * Snapsvg
   * Ace-builds
   * lodash
+* Bower removed. All the packages are installed only from npm
 
 ## Version 0.6.1w202107241107
 
