@@ -62,6 +62,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   * Alertify
   * Svg-pan-zoom
   * Snapsvg
+  * Ace-builds
 
 ## Version 0.6.1w202107241107
 
