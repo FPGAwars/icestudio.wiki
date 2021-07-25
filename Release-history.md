@@ -154,7 +154,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.6.0/icestudio-version-notes.png)
 
-It includes all the features a bug fixed developed during the **wip** cycle
+It includes all the features and bug fixes developed during the **wip** cycle
 
 ### Summary of changes since 0.5 stable release:
 
