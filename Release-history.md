@@ -63,6 +63,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   * Svg-pan-zoom
   * Snapsvg
   * Ace-builds
+  * lodash
 
 ## Version 0.6.1w202107241107
 
