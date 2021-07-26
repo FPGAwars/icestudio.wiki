@@ -49,7 +49,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## Version 0.6.1w202107260407
+
 * **Apio** bumped to version **0.7.6**. It fixes some errors messages when building, verifying and uploading
+* Bug fixed: Moving blocks (Reported by [Joaquim](https://github.com/jojo535275), Fixed by [Carlos Venegas](https://github.com/cavearr)
 
 ## Version 0.6.1w202107250907
 
