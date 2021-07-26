@@ -49,6 +49,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* **Apio** bumped to version **0.7.6**. It fixes some errors messages when building, verifying and uploading
+
 ## Version 0.6.1w202107250907
 
 * Packages migrated from bower to npm:
