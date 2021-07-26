@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | |
+| [0.6.1w202107260407](#version-061w202107260407) | Apio version 0.7.6. Bug fixed |
 | [0.6.1w202107250907](#version-061w202107250907) | Bower removed. All packages installed from NPM |
 | [0.6.1w202107241107](#version-061w202107241107) | Some grunt packages removed. Cleanning.|
 | [0.6.1w202107230607](#version-061w202107230607) | Grunt packages upgraded. Cleanning. |
