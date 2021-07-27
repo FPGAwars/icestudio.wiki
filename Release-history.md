@@ -50,6 +50,64 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## Version 0.7-rc1 (Stable)
+
+It includes all the features and bug fixes developed during the **wip** cycle  
+The main effort of this release has been on clenning up, refactoring, adding comments and upgrading packages
+
+### Summary of changes since 0.6 stable release:
+
+* **Apio** bumped to version **0.7.6**. Installed by default (stable toolchain)
+* Apio system package has been replaced by oss-cad-suite (0.0.3)
+* Only **stable version** of the **apio packages** are installed:
+
+| Apio package  | Version    |
+|-------------- |---------   |
+| oss-cad-suite | 0.0.3      |
+| ecp5          | 2019.12.12 |
+| yosys         | 2019.12.11 |
+| ice40         | 2019.12.11 |
+| verilator     | 1.0.0      |
+| iverilog      | 1.1.1      | 
+| dfu           | 2020.11.24 |
+| fujprog       | 2020.10.6  |
+| icesprog      | 1.0.0      |   
+| scons         | 3.0.1      |    
+
+* Ace editor updated (1.4.12)
+* Colorlight boards fully supported (Thanks to [Fernando Mosquera](https://github.com/benitoss) (@benitoss)) 
+* Updated FPGA resources display. Thanks to [Joaquim](https://github.com/jojo535275) (@jojo535275)
+* Support for 32-bits platform removed
+* Icestudio Packages only generated for the following platforms (64-bits):
+  * Linux 64-bits
+  * MAC 64-bits
+  * Window 64-bits
+* gruntfile: reviewed and comments added
+* Grunt: Packages removed:
+  * grunt-usemin
+  * grunt-ugly
+  * grunt-wiredep
+  * grunt-terser
+* Packages upgraded:
+  * grunt-contrib-clean upgraded  (1.0.0 ➡️ 2.0.0)
+  * grunt upgraded (1.0.4  ➡️ 1.4.1)
+  * grunt-angular-gettext (2.5.0 ➡️ 2.5.3)
+  * grunt-cli (1.2.0 ➡️ 1.4.3)
+  * grunt-contrib-compress (1.6.0 ➡️ 2.0.0)
+  * grunt-contrib-jshint (1.1.0 ➡️ 3.0.0)
+  * grunt-contrib-uglify (➡️ 5.0.1)
+  * grunt-contrib-watch (1.0.0 ➡️ 1.1.0)
+  * grunt-exec (1.0.0 ➡️ 3.0.0) 
+  * grunt-zip (0.17.1  ➡️ 0.18.2)
+  * load-grunt-tasks (3.5.0 ➡️ 5.1.0)
+  * npm-platform-dependencies (0.0.12 ➡️ 0.1.0)
+* Cleaning (Removed unused grunt custom tasks)
+* Build tested with Node 12.13 (updated in the github action)
+* Packages migrated from bower to npm
+* Bower removed. All the packages are installed only from npm
+* Many Bug Fixed
+
+
 ## Version 0.6.1w202107260407
 
 * **Apio** bumped to version **0.7.6**. It fixes some errors messages when building, verifying and uploading
