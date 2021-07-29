@@ -51,6 +51,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## Version 0.7.1w202107291007
+
+* Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1
+* Bug fixed: invalid SVG standard
+
 ## Version 0.7 (Stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.7.0/icestudio-version-notes.png)  
