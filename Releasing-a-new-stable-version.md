@@ -2,11 +2,27 @@
 
 # Introduction
 
-TODO
+The development of icestudio is done in the **develop branch** of the repository. The version in development is called **WIP** (Work in Progress). During the **WIP cycle**, new features and improvements are added. It is not a stable version, in the sense that sometimes it is broken, until a fix is applied
+
+After sometime, the development is frozen and **the release cycle** starts. During this cycle no new fetures are introduced, but only **fixing critical bugs** reported by the community. Once it is stabilized, the stable release is launch and a new WIP cycle begins
 
 # Releasing a new stable version
 
-TODO
+The current fronzen versions are called **Release candidates** (rc). They are published in the release github page so that all the users can test them and report bugs. A typical release cycle will be  wip -> rc1 -> rc2 -> ... -> final stable
+
+### Steps to release a new stable version
+
+1. **Merge the develop branch** into the **master branch**
+2. Write the new version (Ex. *0.7.0-rc1*, *0.7.0-rc2*, *0.7.0*...) in the following files:
+  * `package.json`
+  * `package-lock.json`
+  * `app/package.json`
+  * `app/package-lock.json`
+3. Flag that the version is in the stable cycle: Set the `WIP` constant to `false` in the `gruntfile.js`
+4. Change the message shown on the version windows in the file: `app/views/version.html`
+5. Generate the executables files for all the platforms:
+6. Spend time **testing** this new rc version. If there are bugs, fix them and repeat from step 5
+7. If no bugs, generate the final stable version (without the rc letter in the version) 
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
