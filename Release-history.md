@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | |
+| [0.7 (Stable)]() | |
 | [0.6.1w202107260407](#version-061w202107260407) | Apio version 0.7.6. Bug fixed |
 | [0.6.1w202107250907](#version-061w202107250907) | Bower removed. All packages installed from NPM |
 | [0.6.1w202107241107](#version-061w202107241107) | Some grunt packages removed. Cleanning.|
@@ -50,7 +51,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-## Version 0.7-rc1 (Stable)
+## Version 0.7 (Stable)
 
 It includes all the features and bug fixes developed during the **wip** cycle  
 The main effort of this release has been on clenning up, refactoring, adding comments and upgrading packages
