@@ -24,8 +24,11 @@ The current fronzen versions are called **Release candidates** (rc). They are pu
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Release-stable/github-action-01.png)  
 
+
 6. Spend time **testing** this new rc version. If there are bugs, fix them and repeat from step 4
 7. If no bugs, generate the **final stable version** (without the rc letter in the version) 
+8. Done!
+
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
