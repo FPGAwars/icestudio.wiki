@@ -20,7 +20,10 @@ The current fronzen versions are called **Release candidates** (rc). They are pu
   * `package-lock.json`
   * `app/package.json`
   * `app/package-lock.json`
-5. **Generate the executables** for all the platforms:
+5. **Generate the executables** for all the platforms: Got to Github actions, select `Stable Release`, click on Run workflow menú, select stable release and click on the `Run workflow` green button
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Release-stable/github-action-01.png)  
+
 6. Spend time **testing** this new rc version. If there are bugs, fix them and repeat from step 4
 7. If no bugs, generate the **final stable version** (without the rc letter in the version) 
 
