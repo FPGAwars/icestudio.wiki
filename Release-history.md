@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.7.1w202108010208](#version-071w202108010208) | NWjs 0.54.1 stabilization. Bugs Fixed |
 | [0.7.1w202107291007](#version-071w202107291007) | Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1 |
 | [0.7 (Stable)](#version-07-stable) | Documentation. Packages upgraded. It includes all the features from the development versions since the last 0.6 stable release  |  |  
 | [0.6.1w202107260407](#version-061w202107260407) | Apio version 0.7.6. Bug fixed |
@@ -52,7 +53,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-## Version 0.7.1w202108010208
+## Version 0.7.1w202108020408
 
 * Stabilization of NWjs 0.54.1
 * Many Bug fixed
