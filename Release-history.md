@@ -53,6 +53,12 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## Version 0.7.1w202108080208
+
+* Select components on click: Just click on a component to select one or shift+click for multiple selection (Thanks to [tschundler](https://github.com/tschundler))
+* Version notes window: "Don't display" checkbox is toogled by clicking on the label (Thanks to [tschundler](https://github.com/tschundler))
+* FleaFPGA-Ohm board added (thanks to [Fernando Mosquera](https://github.com/benitoss) (@benitoss))
+
 ## Version 0.7.1w202108020408
 
 * Stabilization of NWjs 0.54.1
