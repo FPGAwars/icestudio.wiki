@@ -54,6 +54,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Remove check fo new stable version
+* Improve dom searching with cache in render system
+* Improve block placement performance 
+
 ## Version 0.7.1w202108080208
 
 * Select components on click: Just click on a component to select one or shift+click for multiple selection (Thanks to [tschundler](https://github.com/tschundler))
