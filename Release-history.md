@@ -54,7 +54,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-* Remove check fo new stable version
+* Remove check for new stable version
 * Improve dom searching with cache in render system
 * Improve block placement performance 
 
