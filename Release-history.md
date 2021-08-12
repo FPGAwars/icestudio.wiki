@@ -61,6 +61,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Optimizations: Large designs are rendered faster on the screen
   * Improve dom searching with cache in render system
   * Improve block placement performance 
+* Bug fixed: Block selection
 
 ## Version 0.7.1w202108080208
 
