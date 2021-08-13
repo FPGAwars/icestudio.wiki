@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.7.1w202108130708](#071w202108130708) | Bug Fixed. Turkish translation added |
 | [0.7.1w202108110608](#version-071w202108110608) | Optimizations: Large designs are rendered faster on the screen |  
 | [0.7.1w202108080208](#version-071w202108080208) | Click to select a component. FleaFPGA-Ohm board added  |
 | [0.7.1w202108020408](#version-071w202108020408) | NWjs 0.54.1 stabilization. Bugs Fixed |
