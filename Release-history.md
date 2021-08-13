@@ -55,6 +55,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+
+## 0.7.1w202108130708
+
 * CZech tranlation updated. Thanks to **nerakino**
 * Remove timeouts needed in 32bit versions and old chrome engines
 * Turkish translation added, thanks to [Ümit Solmaz](https://github.com/usnotv) (@usnotv)
