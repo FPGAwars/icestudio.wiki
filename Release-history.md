@@ -84,6 +84,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.7.0/icestudio-version-notes.png)  
 
+* **Date**: 2021-July-29th
+
 It includes all the features and bug fixes developed during the **wip** cycle  
 The main effort of this release has been on clenning up, refactoring, adding comments and upgrading packages
 
