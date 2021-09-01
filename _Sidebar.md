@@ -7,7 +7,7 @@
 ## Collections
 
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
-* [IceWires](https://github.com/FPGAwars/iceWires): Wires and Buses
+* [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
