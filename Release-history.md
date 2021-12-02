@@ -15,7 +15,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.7.1w202108110608](#version-071w202108110608) | Optimizations: Large designs are rendered faster on the screen |  
 | [0.7.1w202108080208](#version-071w202108080208) | Click to select a component. FleaFPGA-Ohm board added  |
 | [0.7.1w202108020408](#version-071w202108020408) | NWjs 0.54.1 stabilization. Bugs Fixed |
-| [0.7.1w202107291007](#version-071w202107291007) | Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1 |
+| [0.7.1w202107291007](#version-071w202107291007) | Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1. Node upgrade: 11.6.0 ➡️ 16.4.0 |
 | [0.7 (Stable)](#version-07-stable) | Documentation. Packages upgraded. It includes all the features from the development versions since the last 0.6 stable release  |  |  
 | [0.6.1w202107260407](#version-061w202107260407) | Apio version 0.7.6. Bug fixed |
 | [0.6.1w202107250907](#version-061w202107250907) | Bower removed. All packages installed from NPM |
@@ -65,7 +65,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * **Date**: 2021-Dec-2nd
 
 It includes all the features and bug fixes developed during the **wip** cycle  
-The main effort of this release has been on updating NWjs, clenning up and refactoring
+The main effort of this release has been on updating NWjs and Node, clenning up and refactoring
 
 ### Summary of changes since 0.7 stable release:
 
@@ -118,7 +118,7 @@ The main effort of this release has been on updating NWjs, clenning up and refac
 ## Version 0.7.1w202107291007
 
 * Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1
-* Node Version: v16.4.0
+* Node upgrade!: Node upgrade: 11.6.0 ➡️ 16.4.0
 * Bug fixed: invalid SVG standard
 
 ## Version 0.7 (Stable)
