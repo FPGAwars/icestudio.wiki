@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.7.1w202111300411]() | |
 | [0.7.1w202109100309](#071w202109100309) | Bugs Fixed. Aarch64 architecture added |
 | [0.7.1w202108130708](#071w202108130708) | Bug Fixed. Turkish translation added |
 | [0.7.1w202108110608](#version-071w202108110608) | Optimizations: Large designs are rendered faster on the screen |  
