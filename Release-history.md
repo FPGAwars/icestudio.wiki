@@ -62,14 +62,38 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![]()  
 
-* **Date**: 2021-Dec-2nd
+* **Date**: 2021-Dec-x
 
 It includes all the features and bug fixes developed during the **wip** cycle  
 The main effort of this release has been on updating NWjs and Node, clenning up and refactoring
 
 ### Summary of changes since 0.7 stable release:
 
-* TODO
+* Big NWjs upgrade!: 0.35.5 ➡️ **0.54.1** ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
+* Big Node upgrade!: Node upgrade: 11.6.0 ➡️ **16.4.0** ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
+* Aarch64 architecture added ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
+* Select components on click: Just click on a component to select one or shift+click for multiple selection ([tschundler](https://github.com/tschundler)) (@tschundler)
+* Version notes window: "Don't display" checkbox is toogled by clicking on the label ( [tschundler](https://github.com/tschundler)) (@tschundler)
+* FleaFPGA-Ohm board added ([Fernando Mosquera](https://github.com/benitoss)) (@benitoss)
+* Remove check for new stable version
+* Optimizations: Large designs are rendered faster on the screen
+  * Improve dom searching with cache in render system
+  * Improve block placement performance 
+* Bug fixed: Block selection
+* CZech translation updated
+* Remove timeouts needed in 32bit versions and old chrome engines
+* Turkish translation added ([Ümit Solmaz](https://github.com/usnotv)) (@usnotv)
+* Initial Support for iCESugar-nano board based on LP1K ([TinLethax](https://github.com/TiNredmc)) (@TiNredmc)
+* iCEBreaker-bitsy1: ([seanybaggins](https://github.com/seanybaggins))(@seanybaggins )
+  * Regenerated pinout.json with generate.py 
+  * Created v0 and v1 pinouts.
+  * Initial draft: pin mappings for the version 1  
+* ECP5-Evaluation-Board added ([Fernando Mosquera](https://github.com/benitoss)) (@benitoss)
+* Update translation FR and ES ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
+* Full height collection manager and graphic mods on the lock mode ( "back" button and "read only" area) ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
+* Bug Fixed: "IO connections change upon loading". Issues  #533  and #499 ([Joaquim](https://github.com/jojo535275))(@jojo535275)
+* Collection manager appearance changed ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
+* Change ace-editor theme to monokai in dark mode ([mslider](https://github.com/mSlider)) (@mSlider )
 
 ## 0.7.1w202111300411
 
