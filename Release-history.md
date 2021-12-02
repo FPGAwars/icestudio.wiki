@@ -91,9 +91,13 @@ The main effort of this release has been on updating NWjs and Node, clenning up 
 * ECP5-Evaluation-Board added ([Fernando Mosquera](https://github.com/benitoss)) (@benitoss)
 * Update translation FR and ES ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
 * Full height collection manager and graphic mods on the lock mode ( "back" button and "read only" area) ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
+* Change ace-editor theme to monokai in dark mode ([mslider](https://github.com/mSlider)) (@mSlider )
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.0/dark-theme-monokai.png)
+
 * Bug Fixed: "IO connections change upon loading". Issues  #533  and #499 ([Joaquim](https://github.com/jojo535275))(@jojo535275)
 * Collection manager appearance changed ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
-* Change ace-editor theme to monokai in dark mode ([mslider](https://github.com/mSlider)) (@mSlider )
+
 
 ## 0.7.1w202111300411
 
@@ -112,6 +116,7 @@ The main effort of this release has been on updating NWjs and Node, clenning up 
 * Bug Fixed: "IO connections change upon loading". Issues  #533  and #499 ([Joaquim](https://github.com/jojo535275))
 * Collection manager appearance changed ([Joaquim](https://github.com/jojo535275))
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.0/dark-theme-monokai.png)
 
 ## 0.7.1w202108130708
 
