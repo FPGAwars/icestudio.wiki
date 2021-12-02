@@ -60,7 +60,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Version 0.8 (Stable)
 
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.7.0/icestudio-version-notes.png)  
+![]()  
 
 * **Date**: 2021-Dec-2nd
 
