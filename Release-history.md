@@ -98,10 +98,11 @@ The main effort of this release has been on updating NWjs and Node, clenning up 
 * Bug Fixed: "IO connections change upon loading". Issues  #533  and #499 ([Joaquim](https://github.com/jojo535275))(@jojo535275)
 * Collection manager appearance changed ([Joaquim](https://github.com/jojo535275)) (@jojo535275)
 
-
 ## 0.7.1w202111300411
 
 * Dark mode monokai mod ([mslider](https://github.com/mSlider)). Change ace-editor theme to "theme-monokai" when select "dark" in icestudio and  default to "theme-chrome" when select "light"
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.0/dark-theme-monokai.png)
 
 ## 0.7.1w202109100309
 * Initial Support for iCESugar-nano board based on LP1K ([TinLethax](https://github.com/TiNredmc))
