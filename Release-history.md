@@ -58,6 +58,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.7.1w202111300411
+
 * Dark mode monokai mod ([mslider](https://github.com/mSlider)). Change ace-editor theme to "theme-monokai" when select "dark" in icestudio and  default to "theme-chrome" when select "light"
 
 ## 0.7.1w202109100309
