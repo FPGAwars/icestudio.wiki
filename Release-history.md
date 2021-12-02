@@ -57,6 +57,21 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Latests changes
 
 
+
+## 0.7.1w202109100309
+* Initial Support for iCESugar-nano board based on LP1K ([TinLethax](https://github.com/TiNredmc))
+* iCEBreaker-bitsy1: ([seanybaggins](https://github.com/seanybaggins))
+  * Regenerated pinout.json with generate.py 
+  * Created v0 and v1 pinouts.
+  * Initial draft: pin mappings for the version 1  
+* ECP5-Evaluation-Board added ([Fernando Mosquera](https://github.com/benitoss))
+* Update translation FR and ES ([Joaquim](https://github.com/jojo535275))
+* Full height collection manager and graphic mods on the lock mode ( "back" button and "read only" area) ([Joaquim](https://github.com/jojo535275))
+* Aarch64 architecture added ([Carlos Venegas](https://github.com/cavearr))
+* Bug Fixed: "IO connections change upon loading". Issues  #533  and #499 ([Joaquim](https://github.com/jojo535275))
+* Collection manager appearance changed ([Joaquim](https://github.com/jojo535275))
+
+
 ## 0.7.1w202108130708
 
 * CZech tranlation updated. Thanks to **nerakino**
