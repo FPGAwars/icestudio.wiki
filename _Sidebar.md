@@ -15,6 +15,7 @@
 * [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
+* [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
