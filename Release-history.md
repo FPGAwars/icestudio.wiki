@@ -69,6 +69,20 @@ The main effort of this release has been on updating NWjs and Node, clenning up 
 
 * **Python 3.7** or higher is needed
 * **Apio 0.7.6**
+* **Apio packages** used:
+
+| Apio package  | Version    |
+|-------------- |---------   |
+| oss-cad-suite | 0.0.3      |
+| ecp5          | 2019.12.12 |
+| yosys         | 2019.12.11 |
+| ice40         | 2019.12.11 |
+| verilator     | 1.0.0      |
+| iverilog      | 1.1.1      | 
+| dfu           | 2020.11.24 |
+| fujprog       | 2020.10.6  |
+| icesprog      | 1.0.0      |   
+| scons         | 3.0.1      | 
 
 ### Summary of changes since 0.7 stable release:
 
