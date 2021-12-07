@@ -11,6 +11,7 @@
 
 ### Development
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses  
+* IceIO: FPGA IO-pins
 * [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
