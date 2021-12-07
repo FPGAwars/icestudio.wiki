@@ -19,6 +19,8 @@
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
 * [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
 * [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
+* [IcePLL](https://github.com/FPGAwars/icePLL): PLLs  
+* [IceLEDOscope](https://github.com/FPGAwars/iceLedoscope): Measuring signals  
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
