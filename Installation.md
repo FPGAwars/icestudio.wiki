@@ -22,6 +22,8 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 * [Python 3.7 or higher](https://www.python.org/). Python interpreter. It is very likely that you already have it installed
 * [Python venv module](https://docs.python.org/3/library/venv.html). Python virtual environment. On some platforms it is installed when intalling the python interpreter
 
+**NOTE for OpenSuse 15.3 users**: This distribution installs python 3.6, which is not compatible with Icestudio. You need to install python 3.7 or higher
+
 # Installation on Linux
 
 ## Ubuntu 20.04
