@@ -12,6 +12,7 @@
 ### Development
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses  
 * [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
+* [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
