@@ -21,6 +21,9 @@
 * [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
 * [IcePLL](https://github.com/FPGAwars/icePLL): PLLs  
 * [IceLEDOscope](https://github.com/FPGAwars/iceLedoscope): Measuring signals  
+* [IceLEDs](https://github.com/FPGAwars/iceLeds): Displaying on LEDs  
+* [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
+* [IceHearts](https://github.com/FPGAwars/iceHeart): Timming signal generation  
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
