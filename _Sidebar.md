@@ -16,6 +16,7 @@
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
+* [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
 * [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
 * [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
 
