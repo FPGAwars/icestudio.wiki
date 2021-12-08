@@ -28,9 +28,14 @@ Icestudio generates **Verilog files** from your **visual circuits**, build the *
 
 ## Collections
 
-The **Collections** contain **blocks** and **examples**. They can be created, added or removed. By default, there is only one collection available when Icestudio is first installed: The **default collection**. It contains **basic examples** and basic components like logic gates, multiplexers and so on 
+The **collections** are a groups of folders containing **blocks**, **examples**, **translations** and **images** compressed into a **.ZIP file**. You can learn more about their organization on this wiki section: [Organization of the collections](#organization-of-the-collection)  
+
+The **Collections** can be created, added or removed anytime. By default, there is only one collection available when Icestudio is first installed: The **default collection**. It contains **basic examples** and basic components like logic gates, multiplexers and so on 
 
 There are much more **collections available** that you can **install** easilly. The **stable collections** have been translated into English and the documentation is available on the wiki. The **development collections** are a **work in progress** and their blocks can be completely redesign
+
+* [Follow these instructions for installing the collections](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio)
+
 
 ### Stable  
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
