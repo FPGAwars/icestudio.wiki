@@ -32,13 +32,14 @@ The **collections** are a groups of folders containing **blocks**, **examples**,
 
 The **Collections** can be created, added or removed anytime. By default, there is only one collection available when Icestudio is first installed: The **default collection**. It contains **basic examples** and basic components like logic gates, multiplexers and so on 
 
-There are much more **collections available** that you can **install** easilly. The **stable collections** have been translated into English and the documentation is available on the wiki. The **development collections** are a **work in progress** and their blocks can be completely redesign
+There are much more **collections available** that you can **install** easilly. The **stable collections** have been translated into English and the documentation is available on the wiki. The **development collections** are a **work in progress** and their blocks can be completelly redesigned
 
 * [Follow these instructions for installing the collections](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio)
 
+You can find **more information** on the collections on the following links. The **IceK** collection is the one used as a **reference**. Contains many examples for different board as well as detailed instrucctions on how to install it, translate it or contributing to it. Check its documentation for learning more
 
 ### Stable  
-* [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
+* [IceK](https://github.com/FPGAwars/iceK/wiki): Constants (**START HERE!**)
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses  
 
 ### Development
