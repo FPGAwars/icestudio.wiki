@@ -28,7 +28,33 @@ Icestudio generates **Verilog files** from your **visual circuits**, build the *
 
 ## Collections
 
+### Stable  
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
+* [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses  
+
+### Development
+
+* [IceIO](https://github.com/FPGAwars/iceIO): FPGA IO-pins
+* [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
+* [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
+* [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
+* [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
+* [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
+* [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
+* [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
+* [IcePLL](https://github.com/FPGAwars/icePLL): PLLs  
+* [IceLEDOscope](https://github.com/FPGAwars/iceLedoscope): Measuring signals  
+* [IceLEDs](https://github.com/FPGAwars/iceLeds): Displaying on LEDs  
+* [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
+* [IceHearts](https://github.com/FPGAwars/iceHeart): Timming signal generation  
+* [IceInputs](https://github.com/FPGAwars/iceInputs): 1-bit inputs  
+* [IceRok](https://github.com/FPGAwars/iceRok)  
+* [IceMachines](https://github.com/FPGAwars/iceMachines)  
+* [IceSerial](https://github.com/FPGAwars/iceMachines)  
+* [IceMem](https://github.com/FPGAwars/iceMem)  
+* [IceMeasure](https://github.com/FPGAwars/iceMeasure)  
+* IceInterface: Serial, SPI, I2C...
+
 
 ## Developers  
 
