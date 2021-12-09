@@ -59,6 +59,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Github actions. Linux build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
+
 ## Version 0.8 (Stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.0/icestudio-version-notes.png)  
