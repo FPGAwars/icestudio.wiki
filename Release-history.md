@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.8.1w202112090112](#081w202112090112) | Github actions. Build node bumped to 16.4.0. Virtual machine upgraded to Ubuntu 20.04 for Linux and ARM (but not for windows) |
 | [✅️0.8 (Stable)](#version-08-stable) | Big Node and NWjs upgrade. It includes all the features from the development versions since the last 0.7 stable release |
 | [0.7.1w202111300411](#071w202111300411) | Dark mode monokai mod |
 | [0.7.1w202109100309](#071w202109100309) | Bugs Fixed. Aarch64 architecture added |
