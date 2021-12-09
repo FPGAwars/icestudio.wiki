@@ -34,25 +34,25 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.5.1n200403](#version-051n200403) | Nextpnr, ECP5 FPGA family, Initial plugin system  |
 | [0.5.1n200331](#version-051n200331) | Embedded serial terminal |
 | [0.5.1](#version-051)     | Bug Fixes, optimizations  |
-| [0.5.0](#version-050)     | **Fast & Furious**: New important features |
-| [0.4.0](#version-040) | Support for UP5K boards. Bugfixes |
-| [0.3.3](#version-033) | Apio 0.3.6. Improvements |
+| [✅️0.5.0](#version-050)     | **Fast & Furious**: New important features |
+| [✅️0.4.0](#version-040) | Support for UP5K boards. Bugfixes |
+| [✅️0.3.3](#version-033) | Apio 0.3.6. Improvements |
 | [0.3.3-rc](#version-033-rc) | External collections. Translations |
 | [0.3.3-beta](#version-033-beta) | New File formata version 1.2. Apio 0.3.3. Memory blocks |
-| [0.3.2](#version-032) | Bug fixed. Translations updated |
+| [✅️0.3.2](#version-032) | Bug fixed. Translations updated |
 | [0.3.2-beta](#version-032-beta) | New boards: TinyFPGA, Blackice |
-| [0.3.1](#version-031) | FPGA resources option. New boards added |
+| [✅️0.3.1](#version-031) | FPGA resources option. New boards added |
 | [0.3.1-rc](#version-031-rc) | Improvements |
-| [0.3.0](#version-030) | Update apio to 0.2.4. Improve upload speed |
+| [✅️0.3.0](#version-030) | Update apio to 0.2.4. Improve upload speed |
 | [0.3.0-rc](#version-030-rc) | Verilog error detection |
 | [0.3.0-beta3](#version-030-beta3) | Windows installer, Board rules |  
 | [0.3.0-beta2](#version-030-beta2) | New project format. 1.1. Multiple windows |
 | [0.3.0-beta](#version-030-beta) | New project format 1.0 |
-| [0.2.3](#version-023) | Bug fixed. Translations |
+| [✅️0.2.3](#version-023) | Bug fixed. Translations |
 | [0.2.3-beta](#version-023-beta) | Add travis CI. Tri-state blocks | 
 | [0.2.2](#version-022) | Apio version 0.2.0. Improved verilog generation |  
 | [0.2.1](#version-021) | Translations. More supported boards |
-| [0.2.0](#version-020)     | More logic gates. DMG packaging for mac |
+| [✅️0.2.0](#version-020)     | More logic gates. DMG packaging for mac |
 | [0.2.0-beta2](#version-020-beta2) | Improvements |
 | [0.2.0-beta1](https://github.com/FPGAwars/icestudio/wiki/Release-history#version-020-beta1)  | Refactoring |
 | [0.1.0](#version-010) | Prototype release   |
