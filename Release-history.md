@@ -60,12 +60,12 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Version 0.8 (Stable)
 
-![]()  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.0/icestudio-version-notes.png)  
 
-* **Date**: 2021-Dec-x
+* **Date**: 2021-Dec-9
 
 It includes all the features and bug fixes developed during the **wip** cycle  
-The main effort of this release has been on updating NWjs and Node, clenning up and refactoring
+The main effort of this release has been on **updating NWjs** and **Node**, clenning up and refactoring
 
 * **Python 3.7** or higher is needed
 * **Apio 0.7.6**
