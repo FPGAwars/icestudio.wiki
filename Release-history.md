@@ -85,6 +85,13 @@ The main effort of this release has been on **updating NWjs** and **Node**, clen
 | icesprog      | 1.0.0      |   
 | scons         | 3.0.1      | 
 
+Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/SQn8DC3aOmw/m/JR9V7lI6BgAJ)):
+
+* Fernando Peral: Tested on OpenSuse 15.3. Alhambra II board
+* Alexander Lang: Tested on Win 10 and Linux Mint. ULX3S and alhambra II boards
+* [Joaquim](https://github.com/jojo535275): Win 10 and Ubuntu Linux (Virtual machine)
+* [Carlos Venegas](https://github.com/cavearr): Ubuntu 20.04, Ubuntu 21.10, Arch linux, Windows 10 Pro, MacOSX BigSur (Intel), ARM
+
 ### Summary of changes since 0.7 stable release:
 
 * Big NWjs upgrade!: 0.35.5 ➡️ **0.54.1** ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
