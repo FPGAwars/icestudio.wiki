@@ -59,7 +59,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-* Github actions. Linux build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
+* Github actions:
+  * Linux build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
+  * Arm build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
 
 ## Version 0.8 (Stable)
 
