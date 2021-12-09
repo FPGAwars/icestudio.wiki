@@ -9,7 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
-| [0.8 (Stable)](#version-08-stable) | Big Node and NWjs upgrade. It includes all the features from the development versions since the last 0.7 stable release |
+| [✅️0.8 (Stable)](#version-08-stable) | Big Node and NWjs upgrade. It includes all the features from the development versions since the last 0.7 stable release |
 | [0.7.1w202111300411](#071w202111300411) | Dark mode monokai mod |
 | [0.7.1w202109100309](#071w202109100309) | Bugs Fixed. Aarch64 architecture added |
 | [0.7.1w202108130708](#071w202108130708) | Bug Fixed. Turkish translation added |
@@ -17,7 +17,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.7.1w202108080208](#version-071w202108080208) | Click to select a component. FleaFPGA-Ohm board added  |
 | [0.7.1w202108020408](#version-071w202108020408) | NWjs 0.54.1 stabilization. Bugs Fixed |
 | [0.7.1w202107291007](#version-071w202107291007) | Big NWjs upgrade!: 0.35.5 ➡️ 0.54.1. Node upgrade: 11.6.0 ➡️ 16.4.0 |
-| [0.7 (Stable)](#version-07-stable) | Documentation. Packages upgraded. It includes all the features from the development versions since the last 0.6 stable release  |  |  
+| [✅️0.7 (Stable)](#version-07-stable) | Documentation. Packages upgraded. It includes all the features from the development versions since the last 0.6 stable release  |  |  
 | [0.6.1w202107260407](#version-061w202107260407) | Apio version 0.7.6. Bug fixed |
 | [0.6.1w202107250907](#version-061w202107250907) | Bower removed. All packages installed from NPM |
 | [0.6.1w202107241107](#version-061w202107241107) | Some grunt packages removed. Cleanning.|
@@ -26,7 +26,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.6.1w202107211007](#version-061w202107211007) | Apio version 0.7.5. Colorlight boards Supported |
 | [0.6.1w20210719](#version-061w202107190607) |FPGA resources display updated |
 | [0.6.1w20210715](#version-061w20210715) | Ace edit updated (1.4.12). Bug fixed |
-| [0.6 (Stable)](#version-06-stable)  | Toolchain installation improved. It includes all the features from the development versions since the last 0.5 stable release  | 
+| [✅️0.6 (Stable)](#version-06-stable)  | Toolchain installation improved. It includes all the features from the development versions since the last 0.5 stable release  | 
 | [0.5.1n210224](#version-051n210224) | Initial collection manager |
 | [0.5.1n210107](#version-051n210107) | ice-build folder, verilog generation improved, support for the icesugar board  |
 | [0.5.1n201009](#version-051n201009) |  iceRok plugin: Measure your circuits! Support for new boards: ULX3S, EDU-CIAA-FPGA, Alchitry Cu FPGA board|
