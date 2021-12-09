@@ -63,6 +63,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   * Linux build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
   * Arm build: Updated to Ubuntu-20.04. Build node version bumped to 16.4.0
   * Mac: Set virtual machine to macos-10.15. Build node version bumped to 16.4.0
+  * Windows: Build node version bumped to 16.4.0 (But the virtual machine is still Ubuntu-18.04)
 
 
 ## Version 0.8 (Stable)
