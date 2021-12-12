@@ -63,9 +63,12 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.8.1w202112120512
 
-TODO
+* Live reload when change between Themes (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+  - Now it is not necessary to re-launch icestudio when change between 'light' or 'dark' theme.
+  - Added "light.css" as close as the original and  fixed some color details.
+  - Added autocomplete="off" in forms.
 
-https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/theme-update.gif
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/theme-update.gif)
 
 ## 0.8.1w202112090112
 
