@@ -1,5 +1,9 @@
 ### [Home Page](https://github.com/FPGAwars/icestudio/wiki)  
 
+## Release history
+
+* [Changelog](https://github.com/FPGAwars/icestudio/wiki/Release-history)
+
 ## Getting started
 
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
