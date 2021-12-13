@@ -61,6 +61,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Support for ECP5-Mini boards ([Fernando Mosquera](https://github.com/benitoss))
+
 ## 0.8.1w202112120512
 
 * Live reload when change between Themes (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
