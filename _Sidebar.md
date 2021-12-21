@@ -9,10 +9,10 @@
 ### Stable
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses  
+* [IceIO](https://github.com/FPGAwars/iceIO/wiki): FPGA IO-pins
 
 ### Development
 
-* [IceIO](https://github.com/FPGAwars/iceIO/wiki): FPGA IO-pins
 * [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
