@@ -28,7 +28,7 @@
 * [IceInputs](https://github.com/FPGAwars/iceInputs): 1-bit inputs  
 * [IceRok](https://github.com/FPGAwars/iceRok)  
 * [IceMachines](https://github.com/FPGAwars/iceMachines)  
-* [IceSerial](https://github.com/FPGAwars/iceMachines)  
+* [IceSerial](https://github.com/FPGAwars/iceSerial)  
 * [IceMem](https://github.com/FPGAwars/iceMem)  
 * [IceMeasure](https://github.com/FPGAwars/iceMeasure)  
 * IceInterface: Serial, SPI, I2C...
