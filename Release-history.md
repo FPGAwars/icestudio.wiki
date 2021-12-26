@@ -67,6 +67,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   - "Ctr+F" -> Search for labels
   - Fix: Collection Manager block filtering permissive
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/label-search.gif)  
 
 
 ## 0.8.1w202112171112
