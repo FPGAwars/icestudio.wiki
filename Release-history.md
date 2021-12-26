@@ -61,7 +61,27 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.1w202112230812
+
+* Label Search implementation "first tests"  (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+  - "Ctr+F" -> Search for labels
+  - Fix: Collection Manager block filtering permissive
+
+
+
+## 0.8.1w202112171112
+* Reduce sensible area of open Plugin-Menu button (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+* icePlugin Manager:(Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+  - Updated styles for 'dark' and 'light' themes
+  - Live reload when changes between themes
+*Collection Manager: (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+  - fixed height 100% in manifest.json
+  - Updates styles for 'dark and 'light' themes
+  - Fixed panel height when the window shrink.
+  - Tweaked some colors
+  - Fixed close-panel button to match icePluginManger's style
 * Support for ECP5-Mini boards ([Fernando Mosquera](https://github.com/benitoss))
+* Fixed: Suppor for IceSugar Nano ([Fernando Mosquera](https://github.com/benitoss))
 
 ## 0.8.1w202112120512
 
