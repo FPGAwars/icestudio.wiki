@@ -63,6 +63,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
+* Bug fixed: Verilog coment generation corrected (missing */) ([@obijuan](https://github.com/Obijuan))
+* Code generation: Verilog comment headers not generated for the top entity ([@obijuan](https://github.com/Obijuan))
+
 ## 0.8.1w202112281212
 
 * Floating Basic menu when pressing Ctrl+Space
