@@ -63,6 +63,16 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.1w202112281212
+
+* Floating Basic menu when pressing Ctrl+Space
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/floating-basic-menu.gif)
+
+* Shortcut icons in the bottom bar for Verify, Build and Upload
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/shortcut-icons-2.gif)
+
 ## 0.8.1w202112230812
 
 * Label Search implementation "first tests"  (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
