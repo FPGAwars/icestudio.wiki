@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Comments           |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.8.1w202112281212](#081w202112281212) | Floating Basic menu. Icons for Verify, Build and Upload |
 | [0.8.1w202112230812](#081w202112230812) | Label Search implementation ("first tests") |
 | [0.8.1w202112171112](#081w202112171112) | Pluging and Collection manager updates |
 | [0.8.1w202112120512](#081w202112120512) | Live reload when change between Themes | 
@@ -68,11 +69,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 * APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
 * Bug fixed: Verilog coment generation corrected (missing */) ([@obijuan](https://github.com/Obijuan))
 * Code generation: Verilog comment headers not generated for the top entity ([@obijuan](https://github.com/Obijuan))
-* Floating Basic menu when pressing Ctrl+Space
+* Floating Basic menu when pressing Ctrl+Space: ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/floating-basic-menu.gif)
 
-* Shortcut icons in the bottom bar for Verify, Build and Upload
+* Shortcut icons in the bottom bar for Verify, Build and Upload ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/shortcut-icons-2.gif)
 
