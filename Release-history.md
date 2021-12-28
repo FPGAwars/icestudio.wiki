@@ -64,6 +64,15 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Change "Search popup" to "Label Finder" [@mslider](https://github.com/mSlider)
+* Improvement on the Label Finder: [@mslider](https://github.com/mSlider)
+  - Filter: only labels
+  - Added memory "lists" for future advanced functions (change color/name)
+  - Added number of matched labels
+  - Added "next" and "prev" buttons for navigate through matched labels
+  - Fixed "highlight" styles
+  - Fix to "Toolbox" font color in light theme
+
 ## 0.8.1w202112281212
 
 * APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
