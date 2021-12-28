@@ -6,7 +6,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Index
 
-| Version                   | Comments           |
+| Version                   | Sumary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
 | [0.8.1w202112281212](#081w202112281212) | Floating Basic menu. Icons for Verify, Build and Upload |
