@@ -75,6 +75,8 @@ Here you can find the **release notes** for the different versions of Icestudio
   - Fixed "highlight" styles
   - Fix to "Toolbox" font color in light theme
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/labelFinder_V1.gif)
+
 ## 0.8.1w202112281212
 
 * APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
