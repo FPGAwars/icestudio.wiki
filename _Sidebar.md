@@ -15,6 +15,7 @@
 
 * [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
+* [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
