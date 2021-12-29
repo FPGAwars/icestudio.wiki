@@ -64,6 +64,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+*  Fix Light and Dark Themes for "Toolbox"
+  - Moved and fixed colors from menu.css to dark.css and light.css
 * Change "Search popup" to "Label Finder" ([@mslider](https://github.com/mSlider))
 * Improvement on the Label Finder: ([@mslider](https://github.com/mSlider))
   - Filter: only labels
