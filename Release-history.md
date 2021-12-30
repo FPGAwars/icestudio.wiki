@@ -64,6 +64,17 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.1w202112300112
+
+* "Label-Finder" Fixes ([@mslider](https://github.com/mSlider))  
+  - Corrected "double indexing" when mixed blocks in the project
+  - Added 'greyedout' non-matching labels
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/label-finder-V2-1.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/label-finder-V2-2.png)  
+
+- Improved 'highlight' selection for both themes
+* Add blkid attribute to html nodes to permit match between elements ([@cavearr](https://github.com/cavearr))
 * Fix Light and Dark Themes for "Toolbox"  ([@mslider](https://github.com/mSlider))  
   - Moved and fixed colors from menu.css to dark.css and light.css
 * Change "Search popup" to "Label Finder" ([@mslider](https://github.com/mSlider))  
