@@ -65,6 +65,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Addition of a cross closing button on the "floating toolbox" ([@jojo535275](https://github.com/jojo535275)) 
+* Addition of tooltips to direct access icons ([@jojo535275](https://github.com/jojo535275)) 
+
 ## 0.8.1w202112300112
 
 * "Label-Finder" Fixes ([@mslider](https://github.com/mSlider))  
