@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.8.1w202112300112](#081w202112300112) |  |
 | [0.8.1w202112281212](#081w202112281212) | Floating Basic menu. Icons for Verify, Build and Upload |
 | [0.8.1w202112230812](#081w202112230812) | Label Search implementation ("first tests") |
 | [0.8.1w202112171112](#081w202112171112) | Pluging and Collection manager updates |
