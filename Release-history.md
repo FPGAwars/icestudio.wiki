@@ -65,6 +65,16 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Label Finder Upgrade: ([@mslider](https://github.com/mSlider))
+  - Added Preferences->Label Finder menu option (thanks to Jo)
+  - Added left/right keys shortcuts for faster navigation between matching labels
+  - Added match options: "Exact"-> " and "Case Sensitive"-> Aa
+  - Retractable advanced layout for replace functions 
+  - Now can replace "name" and "color" of matching labels
+  - The changes are permanent if save the file 
+* mods & fixes: ([@mslider](https://github.com/mSlider))
+  - Add title to Toolbox Basic
+  - Make toolbox Dragabble from title bar
 * Addition of a cross closing button on the "floating toolbox" ([@jojo535275](https://github.com/jojo535275)) 
 * Addition of tooltips to direct access icons ([@jojo535275](https://github.com/jojo535275)) 
 
