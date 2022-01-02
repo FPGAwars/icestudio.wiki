@@ -65,6 +65,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.1w202201020301
+
 * Label Finder Upgrade: ([@mslider](https://github.com/mSlider))
   - Added Preferences->Label Finder menu option (thanks to Jo)  
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/label-finder-menu.png)
