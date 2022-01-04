@@ -66,6 +66,17 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.1w202201030601
+
+* Apio latest stable version wired to 0.8.0 (For testing purposes) ([@obijuan](https://github.com/Obijuan))
+* Label Finder Fixes and upgrades: ([@mslider](https://github.com/mSlider))
+  - Change only the part of the name that matches when replace.
+  - Padding "search field" to not overlap with "found counter"
+  - Change "Replace both" for "Replace All" only for "names"
+  - Change "Replace Color" to "Change Color" to make this function independent
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/labelFinder_V2.1.gif)
+
 ## 0.8.1w202201020301
 
 * Label Finder Upgrade: ([@mslider](https://github.com/mSlider))
