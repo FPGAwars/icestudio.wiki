@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.8.1w202201030601](#081w202201030601) | Label finder fixes and improvement. Latest apio stable wired to 0.8.0 |
 | [0.8.1w202201020301](#081w202201020301) | More advanced Label Finder |
 | [0.8.1w202112300112](#081w202112300112) | Improvement on the Label Finder   |
 | [0.8.1w202112281212](#081w202112281212) | Floating Basic menu. Icons for Verify, Build and Upload |
