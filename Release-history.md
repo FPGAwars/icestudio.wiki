@@ -78,7 +78,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   - Apio oss-cad-suite package version bumped to 0.0.7
   - Apio version 0.8.0 is now the default toolchain
   - Clean: unused functions removed
-* Wip version changed to 0.8.2 
+* ➡️Wip version changed to 0.8.2 
 
 ## 0.8.1w202201070601
 
