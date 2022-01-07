@@ -69,6 +69,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Checks for python 3.5 and 3.6 removed. Python version needed should be >= 3.7
+
 ## 0.8.2w202201070601
 
 * Upgrade windows python executable to 3.9.9 version ([Carlos Venegas](https://github.com/cavearr))
