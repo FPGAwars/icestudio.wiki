@@ -79,7 +79,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   - Fix in color selection boxes
   - Fix Undo/Redo label colors functions
   - Change InputLabel <=> OutputLabel in Toolbox to match actual Basic system convention
-  - Auto-find when option "case sensitive" or "exact word" is toggled (Jo request)
+  - Auto-find when option "case sensitive" or "exact word" is toggled 
   - Fix Label-Finder for Buses
   - Fix filter for bad names in "search" and "new name" inputs
   - Added padding-right in "new name" field
