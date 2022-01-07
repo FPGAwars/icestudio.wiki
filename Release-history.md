@@ -67,7 +67,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-## 0.8.1w
+## 0.8.1w202201070601
 
 * Toolbox:
 - Change Shortcut key for open/close Toolbox -> Ctr+T (t = 84) (in macOS "meta+space" shortcut is used for a system search function)
