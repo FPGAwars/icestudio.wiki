@@ -73,8 +73,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.8.2w202201070601
 
-* Upgrade windows python executable to 3.9.9 version ([Carlos Venegas](https://github.com/cavearr))
-* Remove python 3.10 support for broken pip package in ubuntu 20.10 ([Carlos Venegas](https://github.com/cavearr))
+* Upgrade windows python executable to 3.9.9 version ([@cavearr](https://github.com/cavearr))
+* Remove python 3.10 support for broken pip package in ubuntu 20.10 ([@cavearr](https://github.com/cavearr))
 * Apio toolchain updated: ([@obijuan](https://github.com/Obijuan))
   - apio iverilog package no longer installed (oss-cad-suite is used instead)
   - apio packages ice40 and yosys no longer installed (oss-cad-suite is instead)
