@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
+| [0.8.1w202201070601](#081w202201070601) | Label finder: |
 | [0.8.1w202201030601](#081w202201030601) | Label finder fixes and improvement. Latest apio stable wired to 0.8.0 |
 | [0.8.1w202201020301](#081w202201020301) | More advanced Label Finder |
 | [0.8.1w202112300112](#081w202112300112) | Improvement on the Label Finder   |
@@ -69,20 +70,19 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.8.1w202201070601
 
-* Toolbox:
-- Change Shortcut key for open/close Toolbox -> Ctr+T (t = 84) (in macOS "meta+space" shortcut is used for a system search function)
-- Added Toolbox shortcut to "Edit" menu (Jo suggestion)
-
-* Label-Finder upgrade v2.2
-- Added Undo/Redo functions to label-Finder
-- Added "Tab key" shortcut to show/hide replace "Label Finder" tab
-- Fix in color selection boxes
-- Fix Undo/Redo label colors functions
-- Change InputLabel <=> OutputLabel in Toolbox to match actual Basic system convention
-- Auto-find when option "case sensitive" or "exact word" is toggled (Jo request)
-- Fix Label-Finder for Buses
-- Fix filter for bad names in "search" and "new name" inputs
-- Added padding-right in "new name" field
+* Toolbox:  ([@mslider](https://github.com/mSlider))
+  - Change Shortcut key for open/close Toolbox -> Ctr+T (t = 84) (in macOS "meta+space" shortcut is used for a system search function)
+  - Added Toolbox shortcut to "Edit" menu 
+* Label-Finder upgrade v2.2  ([@mslider](https://github.com/mSlider))
+  - Added Undo/Redo functions to label-Finder
+  - Added "Tab key" shortcut to show/hide replace "Label Finder" tab
+  - Fix in color selection boxes
+  - Fix Undo/Redo label colors functions
+  - Change InputLabel <=> OutputLabel in Toolbox to match actual Basic system convention
+  - Auto-find when option "case sensitive" or "exact word" is toggled (Jo request)
+  - Fix Label-Finder for Buses
+  - Fix filter for bad names in "search" and "new name" inputs
+  - Added padding-right in "new name" field
 
 ## 0.8.1w202201030601
 
