@@ -71,7 +71,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.8.2w202201070601
 
-* Apio toolchains updated:
+* Apio toolchain updated:
   - apio iverilog package no longer installed (oss-cad-suite is used instead)
   - apio packages ice40 and yosys no longer installed (oss-cad-suite is instead)
   - scons apio package is no longer installed. Pip scons 4.20 is used instead
