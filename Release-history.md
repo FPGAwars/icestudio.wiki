@@ -69,7 +69,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-* Checks for python 3.5 and 3.6 removed. Python version needed should be >= 3.7
+* Collection manager is automatically launched when icestudio is started ([@cavearr](https://github.com/cavearr))
+* Added cache for collection manager database ([@cavearr](https://github.com/cavearr))
+* Modify the about section with the very important people ;) ([@cavearr](https://github.com/cavearr))
+* Checks for python 3.5 and 3.6 removed. Python version needed should be >= 3.7  ([@obijuan](https://github.com/Obijuan))
 
 ## 0.8.2w202201070601
 
