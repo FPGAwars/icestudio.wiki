@@ -69,9 +69,22 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+
+## 0.8.2w202201090701
+* Label Finder: ([@mslider](https://github.com/mSlider))
+  - Reworked custom "color-dropdown" to add coloured badges next to the color's names
+  - Added new color -> "LightGray"
+  - Fix Light Theme css  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/label-finder-v2.3.jpg)
+* The collection manager panel is refreshed When the menu->collections->reload option is clicked ([@cavearr](https://github.com/cavearr))
+* Top bar blocks menu removed (Use the Toolbox instead: Ctrl+T) ([@cavearr](https://github.com/cavearr))
 * Collection manager is automatically launched when icestudio is started ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/colection-manager.png)
 * Added cache for collection manager database ([@cavearr](https://github.com/cavearr))
 * Modify the about section with the very important people ;) ([@cavearr](https://github.com/cavearr))
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/about.png)
+
 * Checks for python 3.5 and 3.6 removed. Python version needed should be >= 3.7  ([@obijuan](https://github.com/Obijuan))
 
 ## 0.8.2w202201070601
