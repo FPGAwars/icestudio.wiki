@@ -9,7 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
-| [082w202201090701](#082w202201090701) | Collection manager automatically launched. Label finder improvements |
+| [0.8.2w202201090701](#082w202201090701) | Collection manager automatically launched. Label finder improvements |
 | [➡️0.8.2w202201070601](#082w202201070601) | Apio bumped to 0.8.0. Scons 4.20. Apio oss-cad-suite: 0.0.7|
 | [0.8.1w202201070601](#081w202201070601) | Label finder: More improvements. Undo/Redo added |
 | [0.8.1w202201030601](#081w202201030601) | Label finder fixes and improvement. Latest apio stable wired to 0.8.0 |
