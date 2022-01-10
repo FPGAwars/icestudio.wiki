@@ -72,7 +72,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * Translations FR & ES for label finder and menu edit ([@jojo535275](https://github.com/jojo535275)) 
 * Fix bad render on load design in windows ([@cavearr](https://github.com/cavearr))
-* Label-Forms: "color-dropdown" upgrade ([@mslider](https://github.com/mSlider))
+* Label-Forms: "color-dropdown" upgrade ([@mslider](https://github.com/mSlider))  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/Labels-dropdown.png)
 
 ## 0.8.2w202201090701
 * Label Finder: ([@mslider](https://github.com/mSlider))
