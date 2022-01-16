@@ -41,6 +41,7 @@
 * [Installing the Drivers from outside icestudio](https://github.com/FPGAwars/icestudio/wiki/Installing-the-Drivers-from-outside-icestudio)  
 * [Icestudio development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version) 
 * [Releasing a new stable version](https://github.com/FPGAwars/icestudio/wiki/Releasing-a-new-stable-version)  
+* [Icestudio Files](https://github.com/FPGAwars/icestudio/wiki/Icestudio-files)  
 
 ## HELP
 
