@@ -70,6 +70,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.2w202201110401
+* Update chinese translation ([@TheSnowfield](https://github.com/TheSnowfield)) 
 * Translations FR & ES for label finder and menu edit ([@jojo535275](https://github.com/jojo535275)) 
 * Fix bad render on load design in windows ([@cavearr](https://github.com/cavearr))
 * Label-Forms: "color-dropdown" upgrade ([@mslider](https://github.com/mSlider))  
