@@ -71,6 +71,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## 0.8.2w202201171101
+
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
 * Reverted: Apio latest stable WIRED to 0.8.0 ([@obijuan](https://github.com/Obijuan))
 * Plugin example updated ([@obijuan](https://github.com/Obijuan))
