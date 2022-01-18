@@ -71,6 +71,14 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Spanish translation updated ([@obijuan](https://github.com/Obijuan))
+* Reverted: Apio latest stable WIRED to 0.8.0 ([@obijuan](https://github.com/Obijuan))
+* Plugin example updated ([@obijuan](https://github.com/Obijuan))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/example-plugin.png)
+* Old icestudio logo icons replaced by the new one ([@obijuan](https://github.com/Obijuan))
+* Timeouts adjusted ([@cavearr](https://github.com/cavearr))
+* Bug fixed: No notification error shown when checking for the toolchain the first time ([@obijuan](https://github.com/Obijuan))
+
 ## 0.8.2w202201110401
 * Update chinese translation ([@TheSnowfield](https://github.com/TheSnowfield)) 
 * Translations FR & ES for label finder and menu edit ([@jojo535275](https://github.com/jojo535275)) 
