@@ -105,6 +105,8 @@ TODO
 
 * Live reload when change between Themes (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
 
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/theme-change.gif)
+
 ## 0.8.2w202201171101
 
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
