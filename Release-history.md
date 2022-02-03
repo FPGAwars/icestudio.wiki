@@ -72,6 +72,37 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+## Version 0.9-rc1 (Stable)
+
+![]()  
+
+* **Date**: 2022-Feb-03
+
+
+### Summary
+
+* It includes all the features and bug fixes developed during the **wip** cycle  
+* The Toolchains has been updated. Now only the OSS-CAD-Suite package is used  
+* The Basic top menu has been moved to Edit/Toolbox. Now it is a moveble panel that can be located anyware  
+* New Label Finder panel for searching for labels and chaging their names and colors  
+* The Collection manager is shown on the right by default   
+* **External dependencies**
+  * **Python** >= **3.7** <= **3.9** (Python 3.10 is not still fully supported)
+  * **Apio 0.8.0**
+  * **Apio packages** used:
+
+| Apio package  | Version    |
+|-------------- |---------   |
+| oss-cad-suite | 0.0.3      |
+
+Thanks to all the people involve in Testing this version for releasing it as stable [FPGAwars thread]
+
+TODO
+
+### Summary of changes since 0.8 stable release:
+
+TODO
+
 ## 0.8.2w202201171101
 
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
