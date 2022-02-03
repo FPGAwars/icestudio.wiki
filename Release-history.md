@@ -105,8 +105,8 @@ TODO
 
 * New Label Search panel available in the **Edit/Label Finder** menu ([mslider](https://github.com/mSlider)) (@mSlider)
   - Shortcut: Ctrl-F
-  - Find labels and change their colors and names
- (Todo: Gif)
+  - Find labels and change their colors and names  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/Label-finder.gif)
 * Collection Manager: Style updated: ([mslider](https://github.com/mSlider)) (@mSlider)
 * Support for ECP5-Mini boards ([Fernando Mosquera](https://github.com/benitoss))
 * Fixed: Support for IceSugar Nano ([Fernando Mosquera](https://github.com/benitoss))
