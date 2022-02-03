@@ -103,6 +103,8 @@ TODO
 
 TODO
 
+* Live reload when change between Themes (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+
 ## 0.8.2w202201171101
 
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
