@@ -103,6 +103,11 @@ TODO
 
 TODO
 
+* APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
+* Bug fixed: Verilog coment generation corrected (missing */) ([@obijuan](https://github.com/Obijuan))
+* Code generation: Verilog comment headers not generated for the top entity ([@obijuan](https://github.com/Obijuan))
+* Shortcut icons in the bottom bar for Verify, Build and Upload ([Carlos Venegas](https://github.com/cavearr)) (@cavearr)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.1wip/shortcut-icons-2.gif)
 * New Label Search panel available in the **Edit/Label Finder** menu ([mslider](https://github.com/mSlider)) (@mSlider)
   - Shortcut: Ctrl-F
   - Find labels and change their colors and names  
