@@ -103,6 +103,13 @@ TODO
 
 TODO
 
+* New Label Search panel available in the **Edit/Label Finder** menu ([mslider](https://github.com/mSlider)) (@mSlider)
+  - Shortcut: Ctrl-F
+  - Find labels and change their colors and names
+ (Todo: Gif)
+* Collection Manager: Style updated: ([mslider](https://github.com/mSlider)) (@mSlider)
+* Support for ECP5-Mini boards ([Fernando Mosquera](https://github.com/benitoss))
+* Fixed: Support for IceSugar Nano ([Fernando Mosquera](https://github.com/benitoss))
 * Live reload when change between Themes (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/theme-change.gif)
@@ -250,7 +257,7 @@ TODO
 * icePlugin Manager:(Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
   - Updated styles for 'dark' and 'light' themes
   - Live reload when changes between themes
-*Collection Manager: (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
+* Collection Manager: (Thanks to [mslider](https://github.com/mSlider)) (@mSlider)
   - fixed height 100% in manifest.json
   - Updates styles for 'dark and 'light' themes
   - Fixed panel height when the window shrink.
