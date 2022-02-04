@@ -103,6 +103,20 @@ TODO
 
 TODO
 
+* Collection manager is automatically launched when icestudio is started ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/colection-manager.png)
+* Added cache for collection manager database ([@cavearr](https://github.com/cavearr))
+* Modify the about section with the very important people ;) ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/about.png)
+* Upgrade windows python executable to 3.9.9 version ([@cavearr](https://github.com/cavearr))
+* Remove python 3.10 support for broken pip package in ubuntu 20.10 ([@cavearr](https://github.com/cavearr))
+* Apio toolchain updated: ([@obijuan](https://github.com/Obijuan))
+  - apio iverilog package no longer installed (oss-cad-suite is used instead)
+  - apio packages ice40 and yosys no longer installed (oss-cad-suite is instead)
+  - scons apio package is no longer installed. Pip scons 4.20 is used instead
+  - Apio oss-cad-suite package version bumped to 0.0.7
+  - Apio version 0.8.0 is now the default toolchain
+  - Clean: unused functions removed
 * **Basic Menu** moved to **Edit/Toolbox**:  ([@mslider](https://github.com/mSlider))
   - Shortcut: Ctrl+T
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/Toolbox-01.png)  
