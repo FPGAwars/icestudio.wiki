@@ -101,13 +101,21 @@ TODO
 
 ### Summary of changes since 0.8 stable release:
 
-TODO
-
+* Spanish translation updated ([@obijuan](https://github.com/Obijuan))
+* Plugin example updated ([@obijuan](https://github.com/Obijuan))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/example-plugin.png)
+* Old icestudio logo icons replaced by the new one ([@obijuan](https://github.com/Obijuan))
+* Timeouts adjusted ([@cavearr](https://github.com/cavearr))
+* Bug fixed: No notification error shown when checking for the toolchain the first time ([@obijuan](https://github.com/Obijuan))
+* Update chinese translation ([@TheSnowfield](https://github.com/TheSnowfield)) 
+* Translations FR & ES for label finder and menu edit ([@jojo535275](https://github.com/jojo535275)) 
+* Fix bad render on load design in windows ([@cavearr](https://github.com/cavearr))
 * Collection manager is automatically launched when icestudio is started ([@cavearr](https://github.com/cavearr))
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/colection-manager.png)
 * Added cache for collection manager database ([@cavearr](https://github.com/cavearr))
 * Modify the about section with the very important people ;) ([@cavearr](https://github.com/cavearr))
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/about.png)
+* Checks for python 3.5 and 3.6 removed. Python version needed should be >= 3.7  ([@obijuan](https://github.com/Obijuan))
 * Upgrade windows python executable to 3.9.9 version ([@cavearr](https://github.com/cavearr))
 * Remove python 3.10 support for broken pip package in ubuntu 20.10 ([@cavearr](https://github.com/cavearr))
 * Apio toolchain updated: ([@obijuan](https://github.com/Obijuan))
