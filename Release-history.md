@@ -103,6 +103,12 @@ TODO
 
 TODO
 
+* **Basic Menu** moved to **Edit/Toolbox**:  ([@mslider](https://github.com/mSlider))
+  - Shortcut: Ctrl+T
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/Toolbox-01.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/Toolbox-02.gif)  
+* Addition of a cross closing button on the "floating toolbox" ([@jojo535275](https://github.com/jojo535275)) 
+* Addition of tooltips to direct access icons ([@jojo535275](https://github.com/jojo535275)) 
 * APIO_CMD: changed. External scons is executed when the development toolchain is installed ([@obijuan](https://github.com/Obijuan))
 * Bug fixed: Verilog coment generation corrected (missing */) ([@obijuan](https://github.com/Obijuan))
 * Code generation: Verilog comment headers not generated for the top entity ([@obijuan](https://github.com/Obijuan))
