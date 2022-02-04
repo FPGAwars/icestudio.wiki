@@ -89,7 +89,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * **External dependencies**
   * **3.7** >= **Python** <= **3.9** (Python 3.10 is not still fully supported)
   * **Apio 0.8.0**
-  * **Apio packages** used: [OSS-cad-Suite](https://github.com/FPGAwars/tools-oss-cad-suite/wiki) 0.0.7
+  * **Apio packages** used: [OSS-cad-Suite](https://github.com/FPGAwars/tools-oss-cad-suite/wiki) 0.0.7 (From [YosysHQ/OSS-CAD-SUITE](https://github.com/YosysHQ/oss-cad-suite-build): build 2021-06-27)
 
 Thanks to all the people involve in Testing this version for releasing it as stable [FPGAwars thread]
 
