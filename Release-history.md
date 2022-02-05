@@ -82,10 +82,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 ### Summary
 
 * It includes all the features and bug fixes developed during the **wip** cycle  
-* The Toolchains has been updated. Now only the OSS-CAD-Suite package is used  
-* The Basic top menu has been moved to Edit/Toolbox. Now it is a moveble panel that can be located anyware  
-* New Label Finder panel for searching for labels and chaging their names and colors  
-* The Collection manager is shown on the right by default   
+* The **Toolchain** has been updated. Now only the **OSS-CAD-Suite package** (via apio) is used  
+* The **Basic** top menu has been moved to **Edit/Toolbox**. Now it is a moveble panel that can be located anyware  
+* New **Label Finder** panel for searching for labels and chaging their names and colors  
+* The **Collection manager** is shown on the right by default   
 * **External dependencies**
   * **3.7** >= **Python** <= **3.9** (Python 3.10 is not still fully supported)
   * **Apio 0.8.0**
