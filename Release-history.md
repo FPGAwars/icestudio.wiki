@@ -73,6 +73,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
+* Tools used for development:
+  * **Node**: v16.4.2
+  * **npm**: 8.4.1
+* (0.9.1w202202101002): angular-gettext upgraded ➡️ 2.4.2
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
 ## Version 0.9 (Stable)
