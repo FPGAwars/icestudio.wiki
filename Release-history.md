@@ -77,10 +77,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Version 0.9 (Stable)
 
-![]()  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/stable-version-screenshot.png)  
 
 * **Date**: 2022-Feb-10
-
 
 ### Summary
 
