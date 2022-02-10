@@ -9,7 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) |  |
-| [✅️0.9 (Stable)](#version-09-stable) |   |
+| [✅️0.9 (Stable)](#version-09-stable) | Toolchain: apio 0.8, OSS-cad-suite 0.0.7, Basic Toolbox, Label Finder panel, Collection manager displayed by default  |
 | [0.8.2w202201171101](#082w202201171101) | Plugin example updated. Bug fixed |
 | [0.8.2w202201110401](#082w202201110401) | Label-Forms: "color-dropdown" upgrade. Chinese translation updated |
 | [0.8.2w202201090701](#082w202201090701) | Collection manager automatically launched. Label finder improvements |
