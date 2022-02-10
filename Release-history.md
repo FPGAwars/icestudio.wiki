@@ -9,7 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) |
-| [0.9.1w202202101202](#091w202202101202) | Upgrades. **Node**: 16.4.0 ➡️ 16.10.0, **NW**: 0.54.1 ➡️ 0.58.0, grunt-contrib-jshint 3.0.0 ➡️ 3.1.1, angular-gettext: ➡️ 2.4.2 |
+| [0.9.1w202202101202](#091w202202101202) | Upgrades. **Node**: 16.4.0 ➡️ 16.10.0, **NW**: 0.54.1 ➡️ 0.58.0, grunt-contrib-jshint: 3.0.0 ➡️ 3.1.1, angular-gettext: ➡️ 2.4.2 |
 | [✅️0.9 (Stable)](#version-09-stable) | Toolchain: apio 0.8, OSS-cad-suite 0.0.7, Basic Toolbox, Label Finder panel, Collection manager displayed by default  |
 | [0.8.2w202201171101](#082w202201171101) | Plugin example updated. Bug fixed |
 | [0.8.2w202201110401](#082w202201110401) | Label-Forms: "color-dropdown" upgrade. Chinese translation updated |
