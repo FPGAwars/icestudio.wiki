@@ -72,11 +72,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-## Version 0.9-rc1 (Stable)
+## Version 0.9 (Stable)
 
 ![]()  
 
-* **Date**: 2022-Feb-03
+* **Date**: 2022-Feb-10
 
 
 ### Summary
@@ -91,9 +91,20 @@ Here you can find the **release notes** for the different versions of Icestudio
   * **Apio 0.8.0**
   * **Apio packages** used: [OSS-cad-Suite](https://github.com/FPGAwars/tools-oss-cad-suite/wiki) 0.0.7 (From [YosysHQ/OSS-CAD-SUITE](https://github.com/YosysHQ/oss-cad-suite-build): build 2021-06-27)
 
-Thanks to all the people involve in Testing this version for releasing it as stable [FPGAwars thread]
+Thanks to all the people involve in Testing this version for releasing it as stable [FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/nJD6iFSCX6w/m/9KrYsnRqAwAJ)
 
-TODO
+* Diego (vascodh): Tested on Win 10
+* Demócrito: Tested on Win 10
+* [Joaquim](https://github.com/jojo535275): Tested on Win 10
+* mslider: Tested on Win10 and macOS Sierra 10.12.6
+* [Carlos Venegas](https://github.com/cavearr): 
+  * Linux Ubuntu 21.04
+  * Ubuntu 21.10
+  * Linux Arch
+  * Window 10
+  * Mac OSX Monterey in CPU M1
+* Alejandro Mejia: Tested on MACOS Monterrey with M1 chip
+
 
 ### Summary of changes since 0.8 stable release:
 
