@@ -73,11 +73,18 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Latests changes
 
-* Tools used for development:
-  * **Node**: v16.4.2
-  * **npm**: 8.4.1
-* (0.9.1w202202101002): angular-gettext upgraded ➡️ 2.4.2
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
+
+### 0.9.1w202202101202
+
+* Tools used for development:
+  * **Node**: v16.10.0
+  * **npm**: 8.4.1
+* NW upgraded: 0.54.1 ➡️ 0.58.0 (10-25-2021)  ([@obijuan](https://github.com/Obijuan))
+* grunt-contrib-jshint upgraded: 3.0.0 ➡️ 3.1.1 ([@obijuan](https://github.com/Obijuan))
+* Github actions: Node updated: 16.4.0 ➡️ 16.10.0 ([@obijuan](https://github.com/Obijuan))
+* angular-gettext upgraded ➡️ 2.4.2 ([@obijuan](https://github.com/Obijuan))
+
 
 ## Version 0.9 (Stable)
 
