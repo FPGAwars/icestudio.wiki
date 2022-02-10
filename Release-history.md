@@ -111,6 +111,10 @@ Thanks to all the people involve in Testing this version for releasing it as sta
 
 ### Summary of changes since 0.8 stable release:
 
+* Icestudio Icons updated to the new style:  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/icestudio-logo-label.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/icon.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0/file_icons.jpg)  
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
 * Plugin example updated ([@obijuan](https://github.com/Obijuan))
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.8.2wip/example-plugin.png)
