@@ -15,6 +15,7 @@
 ### Development
 
 * [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
+* [IceCoders](https://github.com/FPGAwars/iceCoders): Encoders and decoders  
 * [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
