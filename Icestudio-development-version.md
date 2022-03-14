@@ -122,9 +122,11 @@ TODO
 
 This is the list of **NPM commands** implemented. They all are implemented by calling the corresponding **grunt task**
 
-| Target | Command     | Grunt task  | Description |
-|--------|-------------|-------------|-------------|
-| start  | `npm start` | serve       | Start icestudio (in developer mode) |
+| Target       | Command                | Grunt task  | Grunt argument     | Description |
+|--------------|------------------------|-------------|--------------------|-------------|
+| start        | `npm start`            | serve       |                    | Start icestudio (in developer mode) |  
+| buildLinux64 | `npm run buildLinux64` | dist        | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
+
 
 
 
