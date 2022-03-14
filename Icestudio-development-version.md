@@ -7,6 +7,7 @@
    * [Windows](#windows-10)  
    * [MACOS](#mac)  
  * [NPM targets](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version#npm-targets)  
+   * [jshit: Checking .js files](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version#jshint-checking-js-files)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
