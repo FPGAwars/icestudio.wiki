@@ -125,6 +125,7 @@ This is the list of **NPM commands** implemented. They all are implemented by ca
 | Target       | Command                | Grunt task  | Grunt argument     | Description |
 |--------------|------------------------|-------------|--------------------|-------------|
 | start        | `npm start`            | serve       |                    | Start icestudio (in developer mode) |  
+| jshint       | `npm run jshint`       | jshint      |                    | Check all the javascript (.js) files |  
 | buildLinux64 | `npm run buildLinux64` | dist        | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
 
 
