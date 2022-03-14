@@ -117,5 +117,15 @@ npm start
 
 TODO
 
+# NPM targets
+
+This is the list of **NPM commands** implemented. They all are implemented by calling the corresponding **grunt task**
+
+| Target | Command     | Grunt task  | Description |
+|--------|-------------|-------------|-------------|
+| start  | `npm start` | serve       | Start icestudio (in developer mode) |
+
+
+
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
