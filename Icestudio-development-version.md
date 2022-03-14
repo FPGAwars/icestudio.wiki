@@ -128,7 +128,26 @@ This is the list of **NPM commands** implemented. They all are implemented by ca
 | jshint       | `npm run jshint`       | jshint      |                    | Check all the javascript (.js) files |  
 | buildLinux64 | `npm run buildLinux64` | dist        | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
 
+## jshint: Checking js files
 
+The `npm run jshint` command should be executed **before any commit** to the **develop branch**. It gurantees that the javascript files have **no errors** and **code style** is **correct**
+
+Here you can see the typical output:
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run jshint
+
+> icestudio@0.9.1w jshint
+> grunt jshint
+
+Executing Gruntfile.js...
+Icestudio package name: icestudio-0.9.1w202203141003
+Running "jshint:all" (jshint) task
+>> 28 files lint free.
+
+Done.
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$
+```
 
 
 ----------
