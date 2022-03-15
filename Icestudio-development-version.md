@@ -141,7 +141,7 @@ The top level `npm install` install all the packages describe in the `icestudio/
 
 ## Postinstall
 
-The `postinstall` target is executed automatically after the command `npm install` in the root icestudio repo folder. It performs the following actions:
+The `postinstall` target is executed automatically after the command `npm install` in the Icestudio root repo folder. It performs the following actions:
 
 * **Download** the [Icestudio default collection](https://github.com/FPGAwars/collection-default) and install it under `icestudio/app/resources/collection`
 * **Install the Platform dependencies**. The tool `npmpd` from the [npm-platform-dependencies](https://www.npmjs.com/package/npm-platform-dependencies) package is installed. It installs all the packages needed for a specific platform (For example the package [grunt-appdmg](https://www.npmjs.com/package/grunt-appdmg) for MAC)
