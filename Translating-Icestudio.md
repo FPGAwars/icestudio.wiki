@@ -13,3 +13,4 @@ npm run gettext
 
 It will update the file template file: ```app/resources/locale/template.pot```. It contains all the English texts ready for being imported into the [poedit](https://poedit.net/) and translated into your language
 
+TODO
