@@ -136,7 +136,11 @@ This is the list of **NPM commands** implemented. They all are implemented by ca
 
 Once you start from a fresh cloned Icestudio repo, you need to install the dependencies by running the `npm install` command. After the installation, the `postinstall` script is executed
 
+The top level `npm install` install all the packages describe in the `icestudio/package.json` file. The main package is [Grunt](https://www.npmjs.com/package/grunt). It is used for automating purposes. It is not part of the final Icestudio distribution package. After the installation, the `postinstall` target is executed, where the rest of icestudio dependencies are installed. The Icestudio application is located in the folder **app** (see the next section)
+
 ## Postinstall
+
+TODO
 
 ## jshint: Checking js files
 
