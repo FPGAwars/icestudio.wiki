@@ -22,7 +22,7 @@ Follow these steps:
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 11.6.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
+For running icestudio you need to install **node 16.10.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
 
 * **Install nvm**:
 
@@ -30,16 +30,16 @@ For running icestudio you need to install **node 11.6.0**. You can install it ve
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 * **Close** the terminal and **open** it again. Nvm will be now ready
-* **Install node 11.6.0**:
+* **Install node 16.10.0**:
 
 ```
-nvm install 11.6.0
+nvm install 16.10.0
 ```
 * Print the **node version** for **checking** that everything is ok:
 
 ```
 $ node -v
-v11.6.0
+v16.10.0
 ```
 
 ### Clone the icestudio repo
@@ -73,7 +73,7 @@ npm start
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 11.6.0**. In this link you will find the [node 11.6.0 installers for different operating systems](https://nodejs.org/download/release/v11.6.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
+For running icestudio you need to install **node 16.10.0**. In this link you will find the [node 11.6.0 installers for different operating systems](https://nodejs.org/download/release/v16.10.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
 
 Once installed, make sure it is the correct version. Open a **command line console** (cmd) and type `node --version`:
 
