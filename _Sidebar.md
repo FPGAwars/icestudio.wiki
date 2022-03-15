@@ -43,6 +43,7 @@
 * [Icestudio development version](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version) 
 * [Releasing a new stable version](https://github.com/FPGAwars/icestudio/wiki/Releasing-a-new-stable-version)  
 * [Icestudio Files](https://github.com/FPGAwars/icestudio/wiki/Icestudio-files)  
+* [Translating Icestudio](https://github.com/FPGAwars/icestudio/wiki/Translating-Icestudio)  
 
 ## HELP
 
