@@ -145,8 +145,8 @@ The `postinstall` target is executed automatically after the command `npm instal
 
 * **Download** the [Icestudio default collection](https://github.com/FPGAwars/collection-default) and install it under `icestudio/app/resources/collection`
 * **Install the Platform dependencies**. The tool `npmpd` from the [npm-platform-dependencies](https://www.npmjs.com/package/npm-platform-dependencies) package is installed. It installs all the packages needed for a specific platform (For example the package [grunt-appdmg](https://www.npmjs.com/package/grunt-appdmg) for MAC)
-
-TODO
+* **Enter** into the `icestudio/app` folder
+* **Install all the icestudio dependencies**. The command `npm install` is executed in the folder `icestudio/app`. The Icestudio dependencies can be found on the `icestudio/app/package.json` file
 
 ## jshint: Checking js files
 
