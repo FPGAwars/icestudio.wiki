@@ -8,6 +8,7 @@
    * [MACOS](#mac)  
  * [NPM targets](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version#npm-targets)  
    * [Install](#install)  
+   * [Postinstall](#postinstall)  
    * [jshit: Checking .js files](#jshint-checking-js-files)  
 
 # Introduction
