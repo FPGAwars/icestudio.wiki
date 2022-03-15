@@ -5,7 +5,7 @@ TODO
 
 * **Get the English texts** into the **template file**
 
-The first step is to get the latest English text to be translate. It is done by executing the following command:
+The first step is to get the latest English text to be translated. It is done by executing the following command:
 
 ```
 npm run gettext
