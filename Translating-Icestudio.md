@@ -25,9 +25,22 @@ Use the [POEDIT](https://poedit.net/) to open the .po file
 
 ## Update from the POT file
 
-Open TODO
+From the **POEDIT**, use the menu option `Catalog/Update from POT file...` for merging the updated .pot file into your translations
 
-TODO
+## Translate the English texts
+
+Using the POEDIT you can easily translate the English texts into your language. Once you are ready save the .po file. You can now emit a **pull request** with your translation
+
+#  Icestudio locale JSON files
+
+What happens with the .po files with the translations? Icestudio does not read the .po files directly. When the Icestudio executable file is created, the .po files are **compiled** into **.json files** (For example, the es_ES.po files is converted into es_ES.json files). These .json files are read by Icestudio during the start up (only the file corresponding to the current selected language)
+
+The compilation from .po to .json can be done by the developers using the command:
+
+```
+npm run compiletext
+```
+
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
