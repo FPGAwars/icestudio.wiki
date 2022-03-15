@@ -128,8 +128,8 @@ This is the list of **NPM commands** implemented. They all are implemented by ca
 | Target       | Command                | Grunt task  | Grunt argument     | Description |
 |--------------|------------------------|-------------|--------------------|-------------|
 | install       | `npm install`          | --          | --                 | Install the icestudio dependencies. The `postinstall` target is execute after the installation |
-| start        | `npm start`            | serve       | --                 | Start icestudio (in developer mode) |  
 | postinstall  | `npm run postinstall`  | --          | --                 | Download the default collection, install the platform dependencies and execute npm install on the Icestudio app folder |
+| start        | `npm start`            | serve       | --                 | Start icestudio (in developer mode) |  
 | jshint       | `npm run jshint`       | jshint      | --                 | Check all the javascript (.js) files |  
 | buildLinux64 | `npm run buildLinux64` | dist        | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
 
