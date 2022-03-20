@@ -156,6 +156,65 @@ The `postinstall` target is executed automatically after the command `npm instal
 * **Enter** into the `icestudio/app` folder
 * **Install all the icestudio dependencies**. The command `npm install` is executed in the folder `icestudio/app`. The Icestudio dependencies can be found on the `icestudio/app/package.json` file
 
+## Start: Run Icestudio
+
+For launching icestudio in development mode, execute the following command: `npm start`
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm start
+
+> icestudio@0.9.1w start
+> grunt serve
+
+Executing Gruntfile.js...
+
+------------ INFORMATION FOR DEBUGING -------------------
+* Package name: icestudio-0.9.1w202203201003
+* NW Version: 0.58.0
+* APPIMAGE: dist/icestudio-0.9.1w202203201003-linux64.AppImage
+* DMGIMAGE: dist/icestudio-0.9.1w202203201003-osx64.dmg
+* Target platform: linux64
+* SubTASK for the DIST task:
+┌─────────┬─────────────────────┐
+│ (index) │       Values        │
+├─────────┼─────────────────────┤
+│    0    │      'jshint'       │
+│    1    │    'clean:dist'     │
+│    2    │ 'nggettext_compile' │
+│    3    │     'copy:dist'     │
+│    4    │    'json-minify'    │
+│    5    │       'nwjs'        │
+│    6    │ 'compress:linux64'  │
+│    7    │ 'appimage:linux64'  │
+│    8    │     'clean:tmp'     │
+└─────────┴─────────────────────┘
+
+Running "nggettext_compile:all" (nggettext_compile) task
+
+Running "watch:scripts" (watch) task
+Waiting...
+
+---------------------------------------------------------
+Running "exec:stopNW" (exec) task
+
+Running "exec:nw" (exec) task
+>> Error: unrecognized flag --no-untrusted-code-mitigations
+>> The remaining arguments were ignored: --allow_natives_syntax
+>> Try --help for options
+>> [13280:13365:0320/102817.096927:ERROR:chrome_browser_main_extra_parts_metrics.cc(230)] crbug.com/1216328: Checking Bluetooth availability started. Please report if there is no report that this ends.
+>> [13280:13365:0320/102817.096965:ERROR:chrome_browser_main_extra_parts_metrics.cc(233)] crbug.com/1216328: Checking Bluetooth availability ended.
+>> [13280:13365:0320/102817.096974:ERROR:chrome_browser_main_extra_parts_metrics.cc(236)] crbug.com/1216328: Checking default browser status started. Please report if there is no report that this ends.
+>> [13280:13365:0320/102817.153762:ERROR:chrome_browser_main_extra_parts_metrics.cc(240)] crbug.com/1216328: Checking default browser status ended.
+>> [13312:13321:0320/102913.143649:ERROR:cert_verify_proc_builtin.cc(600)] No net_fetcher for performing AIA chasing.
+>> [13312:13582:0320/102913.144868:ERROR:cert_verify_proc_builtin.cc(600)] No net_fetcher for performing AIA chasing.
+```
+You will see many debug information on the console and then the ICestudio start window will show up
+
+There are **two grunt task** executed before starting Icestudio:
+
+* **nggettext_compile**: It compiles all the .po files into JSON. These json files are read by Icestudio
+* **watch**: When any src file is modified, Icestudio is launched again automatically (you do not need to start manually on every change)
+
 ## jshint: Checking js files
 
 The `npm run jshint` command should be executed **before any commit** to the **develop branch**. It gurantees that the javascript files have **no errors** and **code style** is **correct**
