@@ -336,12 +336,92 @@ The corresponding JSON file is loaded by Icestudio during the start-up
 
 The **build targets** create the final **Icestudio package/executable** for the users of the diffent platforms. There are four targets:
 
-* buildLinux64: For Linux 64-bits	
-* buildAarch64: For ARM-linux 64-bits 	
-* buildWindows: For Windows 64-bits
-* buildOSX: For MAX-64bits
+* **buildLinux64**: For Linux 64-bits	
+* **buildAarch64**: For ARM-linux 64-bits 	
+* **buildWindows**: For Windows 64-bits
+* **buildOSX**: For MAX-64bits
 
-They are created with the [nw-builder](https://www.npmjs.com/package/nw-builder) package
+The binaries for the Linux, windows and MAC are created with the [nw-builder](https://www.npmjs.com/package/nw-builder) package. The package for ARM is created differently, first building for Linux and then adding manually the **NWjs binaries** for ARM. 
+
+When the corresponding target is executed, the icestudio binaries for that platform are built and stored in the `dist` folder
+
+### Example: building the Linux package
+
+For generating the **Icestudio package** for **Linux** execute this command: `npm run buildLinux64`
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run buildLinux64
+
+> icestudio@0.9.1w buildLinux64
+> grunt dist --platform=linux64
+
+Executing Gruntfile.js...
+
+------------ INFORMATION FOR DEBUGING -------------------
+* Package name: icestudio-0.9.1w202203201203
+* NW Version: 0.58.0
+* APPIMAGE: dist/icestudio-0.9.1w202203201203-linux64.AppImage
+* DMGIMAGE: dist/icestudio-0.9.1w202203201203-osx64.dmg
+* Target platform: linux64
+* SubTASK for the DIST task:
+┌─────────┬─────────────────────┐
+│ (index) │       Values        │
+├─────────┼─────────────────────┤
+│    0    │      'jshint'       │
+│    1    │    'clean:dist'     │
+│    2    │ 'nggettext_compile' │
+│    3    │     'copy:dist'     │
+│    4    │    'json-minify'    │
+│    5    │       'nwjs'        │
+│    6    │ 'compress:linux64'  │
+│    7    │ 'appimage:linux64'  │
+│    8    │     'clean:tmp'     │
+└─────────┴─────────────────────┘
+---------------------------------------------------------
+Running "jshint:all" (jshint) task
+>> 28 files lint free.
+
+Running "clean:dist" (clean) task
+>> 1 path cleaned.
+
+Running "nggettext_compile:all" (nggettext_compile) task
+
+Running "copy:dist" (copy) task
+Created 971 directories, copied 11955 files
+
+Running "json-minify:json" (json-minify) task
+
+Total compressed: 188 files
+>> 521.88 KiB - 7% = 485.226 KiB
+
+Running "json-minify:ice" (json-minify) task
+
+Total compressed: 0 files
+>> 0 KiB - 0% = 0 KiB
+
+Running "nwjs:src" (nwjs) task
+Using v0.58.0 (sdk)
+Create cache folder in /home/obijuan/Develop/FPGAwars/icestudio/cache/0.58.0-sdk
+Using cache for: linux64
+Create release folder in /home/obijuan/Develop/FPGAwars/icestudio/dist/icestudio/linux64
+>> NW.js app created.
+
+Running "compress:linux64" (compress) task
+>> Compressed 13075 files.
+
+Running "appimage:linux64" (appimage) task
+>> File "dist/icestudio-0.9.1w202203201203-linux64.AppImage" created.
+
+Running "clean:tmp" (clean) task
+>> 1 path cleaned.
+
+Done.
+```
+
+When all the tasks are finished, the package `icestudio-0.9.1w202203201203-linux64.AppImage` is ready in the `dist` folder
+
+### Grunt tasks
+
 
 ### TODO
 
