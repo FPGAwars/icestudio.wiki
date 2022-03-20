@@ -209,7 +209,7 @@ Running "exec:nw" (exec) task
 >> [13312:13321:0320/102913.143649:ERROR:cert_verify_proc_builtin.cc(600)] No net_fetcher for performing AIA chasing.
 >> [13312:13582:0320/102913.144868:ERROR:cert_verify_proc_builtin.cc(600)] No net_fetcher for performing AIA chasing.
 ```
-You will see many debug information on the console and then the ICestudio start window will show up
+You will see many **debug information** on the console and then the ICestudio start window will show up
 
 There are **two grunt task** executed before starting Icestudio:
 
