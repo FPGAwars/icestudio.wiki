@@ -17,6 +17,7 @@
    * [Compiletext](#compiletext)  
    * [Build{platform}](#buildplaform)  
      * [Example: Building the linux package](#example-building-the-linux-package)  
+     * [Grunt tasks](#grunt-tasks)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
