@@ -13,6 +13,7 @@
    * [Getcollection: Download and install the default collection](#getcollection-download-and-install-the-default-collection)
    * [Clean](#clean)  
    * [jshit: Checking .js files](#jshint-checking-js-files)  
+   * [Gettext](#gettext)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
