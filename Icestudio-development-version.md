@@ -9,6 +9,7 @@
  * [NPM targets](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version#npm-targets)  
    * [Install](#install)  
    * [Postinstall](#postinstall)  
+   * [Start: Run Icestudio](#start-run-icestudio)  
    * [jshit: Checking .js files](#jshint-checking-js-files)  
 
 # Introduction
