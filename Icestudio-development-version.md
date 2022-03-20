@@ -291,9 +291,24 @@ Running "jshint:all" (jshint) task
 Done.
 obijuan@Hoth:~/Develop/FPGAwars/icestudio$
 ```
-## TODO
+## Gettext
 
-* gettext 	
+This target **extracts** the **English texts** to be translated and stores them into the file `app/resources/locale/template.pot`
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run gettext
+
+> icestudio@0.9.1w gettext
+> grunt gettext
+
+Executing Gruntfile.js...
+[...]
+---------------------------------------------------------
+Running "nggettext_extract:pot" (nggettext_extract) task
+
+Done.
+```
+ 	
 * compiletext 	
 * buildLinux64 	
 * buildAarch64 	
