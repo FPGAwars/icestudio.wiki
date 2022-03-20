@@ -438,10 +438,10 @@ There are the **specific tasks**:
 
 * **linux64**:
   * **compress:linux64**:  Create the Icestudio zip package
-  * **appimage:linux64**", Create the Icestudio appimage package
+  * **appimage:linux64**, Create the Icestudio appimage package
 * **win64**: 
   * **compress:win64"**:  Create the Icestudio zip package
-  * **wget:python64"**:  Download the python package for windows
+  * **wget:python64**:  Download the python package for windows
   * **exec:nsis64**: Build the Windows installer
 * **osx64**:  
   * **exec:repairOSX**:  Execute a script for MAC
