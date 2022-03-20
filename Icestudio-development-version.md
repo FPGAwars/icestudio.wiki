@@ -452,7 +452,6 @@ There are the **specific tasks**:
   * **copy:aarch64**:  Copy the Linux build dir to ARM build dir
   * **shell:mergeAarch64**: Untar the NW binary files and merge them in the build dir",
   * **compress:Aarch64**: Build the final .zip file
-```
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
