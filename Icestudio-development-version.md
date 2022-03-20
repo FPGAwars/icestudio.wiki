@@ -424,59 +424,34 @@ When all the tasks are finished, the package `icestudio-0.9.1w202203201203-linux
 
 ### Grunt tasks
 
+For building the packages there are **tasks common** to all the platforms, and **taks specific to a platform**
 
-### TODO
+These are the **common taks**:
+* **jshint**: Check the js files
+* **clean:dist**: Delete the `dist` folder
+* **nggettext_compile**:  Extract English texts to the template file
+* **copy:dist**:  Copy the files to be included in the build package
+* **json-minify**: Minify JSON files
+* **nwjs**: Build the executable package
 
-```
-//-- Tasks to perform for the grunt dist task: Create the final packages
-  //-- Task common to ALL Platforms
-  let DIST_COMMON_TASKS = [
-    "jshint",     //-- Check the js files
-    "clean:dist", //-- Delete the DIST folder, with all the generated packages 
-    "nggettext_compile",  //-- Extract English texts to the template file
-    "copy:dist",    //-- Copy the files to be included in the build package
-    "json-minify",  //-- Minify JSON files
-    "nwjs",         //-- Build the executable package
+There are the **specific tasks**:
 
-    //-- The clean:tmp task is also a common task, but it is
-    //-- executed after the specific platform task
-    //-- So it is added later
-  ];
-
-  //-- Specific tasks to be executed depending on the target architecture
-  //-- They are exectuted after the COMMON tasks
-  const DIST_PLATFORM_TASKS = {
-
-    //-- TARGET_LINUX64
-    "linux64": [
-      "compress:linux64",  //-- Create the Icestudio zip package
-      "appimage:linux64",  //-- Create the Icestudio appimage package
-    ],
-
-    //-- TARGET_WIN64
-    "win64": [
-      "compress:win64",  //-- Create the Icestudio zip package
-      "wget:python64",   //-- Download the python package for windows
-      "exec:nsis64",     //-- Build the Windows installer
-    ],
-
-    //-- TARGET_OSX64
-    "osx64": [ 
-      "exec:repairOSX",  //-- Execute a script for MAC
-      "compress:osx64",  //-- Create the Icestudio .zip package
-      "appdmg"           //-- Build the Icestudio appmdg package
-    ],  
-
-
-    //-- TARGET_AARCH64
-    "aarch64": [
-      "wget:nwjsAarch64",  //-- Download the ARM NW dist Tarball
-      "copy:aarch64",      //-- Copy the Linux build dir to ARM build dir
-      "shell:mergeAarch64",
-      "compress:Aarch64"
-    ]
-  };
-
+* **linux64**:
+  * **compress:linux64**:  Create the Icestudio zip package
+  * **appimage:linux64**", Create the Icestudio appimage package
+* **win64**: 
+  * **compress:win64"**:  Create the Icestudio zip package
+  * **wget:python64"**:  Download the python package for windows
+  * **exec:nsis64**: Build the Windows installer
+* **osx64**:  
+  * **exec:repairOSX**:  Execute a script for MAC
+  * **compress:osx64**:  Create the Icestudio .zip package
+  * **appdmg**:  Build the Icestudio appmdg package
+* **aarch64**: 
+  * **wget:nwjsAarch64**:  Download the ARM NW dist Tarball
+  * **copy:aarch64**:  Copy the Linux build dir to ARM build dir
+  * **shell:mergeAarch64**: Untar the NW binary files and merge them in the build dir",
+  * **compress:Aarch64**: Build the final .zip file
 ```
 
 ----------
