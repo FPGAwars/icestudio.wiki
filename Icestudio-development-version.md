@@ -334,13 +334,68 @@ The corresponding JSON file is loaded by Icestudio during the start-up
 
 ## Build{plaform}
 
-TODO
+The **build targets** create the final **Icestudio package/executable** for the users of the diffent platforms. There are four targets:
+
+* buildLinux64: For Linux 64-bits	
+* buildAarch64: For ARM-linux 64-bits 	
+* buildWindows: For Windows 64-bits
+* buildOSX: For MAX-64bits
+
+They are created with the [nw-builder](https://www.npmjs.com/package/nw-builder) package
+
+### TODO
+
+```
+//-- Tasks to perform for the grunt dist task: Create the final packages
+  //-- Task common to ALL Platforms
+  let DIST_COMMON_TASKS = [
+    "jshint",     //-- Check the js files
+    "clean:dist", //-- Delete the DIST folder, with all the generated packages 
+    "nggettext_compile",  //-- Extract English texts to the template file
+    "copy:dist",    //-- Copy the files to be included in the build package
+    "json-minify",  //-- Minify JSON files
+    "nwjs",         //-- Build the executable package
+
+    //-- The clean:tmp task is also a common task, but it is
+    //-- executed after the specific platform task
+    //-- So it is added later
+  ];
+
+  //-- Specific tasks to be executed depending on the target architecture
+  //-- They are exectuted after the COMMON tasks
+  const DIST_PLATFORM_TASKS = {
+
+    //-- TARGET_LINUX64
+    "linux64": [
+      "compress:linux64",  //-- Create the Icestudio zip package
+      "appimage:linux64",  //-- Create the Icestudio appimage package
+    ],
+
+    //-- TARGET_WIN64
+    "win64": [
+      "compress:win64",  //-- Create the Icestudio zip package
+      "wget:python64",   //-- Download the python package for windows
+      "exec:nsis64",     //-- Build the Windows installer
+    ],
+
+    //-- TARGET_OSX64
+    "osx64": [ 
+      "exec:repairOSX",  //-- Execute a script for MAC
+      "compress:osx64",  //-- Create the Icestudio .zip package
+      "appdmg"           //-- Build the Icestudio appmdg package
+    ],  
 
 
-* buildLinux64 	
-* buildAarch64 	
-* buildWindows 	
-* buildOSX 
+    //-- TARGET_AARCH64
+    "aarch64": [
+      "wget:nwjsAarch64",  //-- Download the ARM NW dist Tarball
+      "copy:aarch64",      //-- Copy the Linux build dir to ARM build dir
+      "shell:mergeAarch64",
+      "compress:Aarch64"
+    ]
+  };
+
+```
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
