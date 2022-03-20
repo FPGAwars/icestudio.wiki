@@ -15,6 +15,7 @@
    * [jshit: Checking .js files](#jshint-checking-js-files)  
    * [Gettext](#gettext)  
    * [Compiletext](#compiletext)  
+   * [Build{platform}](#buildplaform)  
 
 # Introduction
 The **latest development icestudio** can be found in the [develop branch](https://github.com/FPGAwars/icestudio) (it is the default branch when you clone it)  
