@@ -240,6 +240,9 @@ Created "app/resources" directory
 
 Done.
 ```
+## Clean
+
+TODO
 
 ## jshint: Checking js files
 
