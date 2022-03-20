@@ -11,6 +11,7 @@
    * [Postinstall](#postinstall)  
    * [Start: Run Icestudio](#start-run-icestudio)  
    * [Getcollection: Download and install the default collection](#getcollection-download-and-install-the-default-collection)
+   * [Clean](#clean)  
    * [jshit: Checking .js files](#jshint-checking-js-files)  
 
 # Introduction
