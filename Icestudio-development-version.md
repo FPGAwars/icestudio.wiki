@@ -219,7 +219,27 @@ There are **two grunt task** executed before starting Icestudio:
 
 ## Getcollection: Download and install the default collection
 
-TODO
+The [Default collection](https://github.com/FPGAwars/collection-default) is downloaded and installed on the `app/resources/collection` folder. It is automatically done after the installation with `npm install` or can be executed manually with the command `npm run getcollection` 
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run getcollection
+
+> icestudio@0.9.1w getcollection
+> grunt getcollection
+
+Executing Gruntfile.js...
+[...]
+
+Running "clean:collection" (clean) task
+>> 1 path cleaned.
+
+Running "wget:collection" (wget) task
+
+Running "unzip:using-router" (unzip) task
+Created "app/resources" directory
+
+Done.
+```
 
 ## jshint: Checking js files
 
