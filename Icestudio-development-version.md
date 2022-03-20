@@ -243,7 +243,33 @@ Done.
 ```
 ## Clean
 
-TODO
+Clean the temporary folders:
+* `dist/tmp`
+* `dist`
+* `app/resources/collection`;
+
+This task is executed by means of this command: `npm run clean`
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run clean
+
+> icestudio@0.9.1w clean
+> grunt clean
+
+Executing Gruntfile.js...
+[...]
+---------------------------------------------------------
+Running "clean:tmp" (clean) task
+>> 0 paths cleaned.
+
+Running "clean:dist" (clean) task
+>> 1 path cleaned.
+
+Running "clean:collection" (clean) task
+>> 1 path cleaned.
+
+Done.
+```
 
 ## jshint: Checking js files
 
