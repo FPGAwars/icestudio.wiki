@@ -76,6 +76,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## 0.9.1w202203200503
+
 * Tools used for development:
   * **Node**: v17.3.0
   * **npm**: 8.5.5
