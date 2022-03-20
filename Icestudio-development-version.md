@@ -309,8 +309,29 @@ Running "nggettext_extract:pot" (nggettext_extract) task
 
 Done.
 ```
- 	
-* compiletext 	
+
+## Compiletext
+
+This target converts the **.po files** (with the translations) to **.json files**. These files are loctated in the folder `app/resources/locale/{locale}`, where {locale} is the **locale** name (For example, es_ES for the Spanish translation)
+
+```
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run compiletext
+
+> icestudio@0.9.1w compiletext
+> grunt compiletext
+
+Executing Gruntfile.js...
+[...]
+---------------------------------------------------------
+Running "nggettext_compile:all" (nggettext_compile) task
+
+Done.
+```
+
+The corresponding JSON file is loaded by Icestudio during the start-up
+
+
+
 * buildLinux64 	
 * buildAarch64 	
 * buildWindows 	
