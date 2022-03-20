@@ -80,6 +80,7 @@ Here you can find the **release notes** for the different versions of Icestudio
   * **Node**: v17.3.0
   * **npm**: 8.5.5
 * NW upgraded: 0.58.0 ➡️ 0.60.0 (2022-01-07)  ([@obijuan](https://github.com/Obijuan))
+* Chromium updated: 95.0.4638.54 ➡️ 97.0.4692.71
 * GruntFile refactored, documented and simplified ([@obijuan](https://github.com/Obijuan))
 * Arm Build script removed (included in the Gruntfile) ([@obijuan](https://github.com/Obijuan))
 * Added UPDuino v3.1 support, modified UPDuino v3.0 PCF file to use --warn-no-port instead of -nowarn ([@vr2045](https://github.com/vr2045))
