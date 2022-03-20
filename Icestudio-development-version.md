@@ -132,8 +132,14 @@ This is the list of implemented **NPM commands**. They all are implemented by ca
 | start        | `npm start`            | serve        | --                 | Start icestudio (in developer mode) | 
 | getcollection| `npm run getcollection`| getcollection| --                 | Download the [Default collection](https://github.com/FPGAwars/collection-default) |
 | clean        | `npm run clean`        | clean        | --                 | Clean the temporary folders |
-| jshint       | `npm run jshint`       | jshint       | --                 | Check all the javascript (.js) files |  
+| jshint       | `npm run jshint`       | jshint       | --                 | Check all the javascript (.js) files |
+| gettext      | `npm run gettext`      | gettext      | --                 | Extract the English texts to the template.pot file |
+| compiletext  | `npm run compiletext`  | compiletext  | --                 | Compile the po files into json format              |
 | buildLinux64 | `npm run buildLinux64` | dist         | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
+| buildAarch64 | `npm run buildAarch64` | dist         | --platform=aarch64 | Build executable Icestudio package for ARM 64-bits   |
+| buildWindows | `npm run buildWindows` | dist         | --platform=win64   | Build executable Icestudio package for Windows 64-bits |
+| buildOSX     | `npm run buildOSX`     | dist         | --platform=darwin  | Build executable Icestudio package for MAC 64-bits |
+  
 
 ## Install
 
