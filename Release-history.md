@@ -76,6 +76,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+* NW upgraded: 0.58.0 ➡️ 0.60.0 (2022-01-07)  ([@obijuan](https://github.com/Obijuan))
+* GruntFile refactored, documented and simplified
+* Arm Build script removed (included in the Gruntfile)
+* Added UPDuino v3.1 support, modified UPDuino v3.0 PCF file to use --warn-no-port instead of -nowarn ([@vr2045](https://github.com/vr2045))
+
 ## 0.9.1w202202101202
 
 * Tools used for development:
