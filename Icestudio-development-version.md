@@ -216,6 +216,10 @@ There are **two grunt task** executed before starting Icestudio:
 * **nggettext_compile**: It compiles all the .po files into JSON. These json files are read by Icestudio
 * **watch**: When any src file is modified, Icestudio is launched again automatically (you do not need to start manually on every change)
 
+## Getcollection: Download and install the default collection
+
+TODO
+
 ## jshint: Checking js files
 
 The `npm run jshint` command should be executed **before any commit** to the **develop branch**. It gurantees that the javascript files have **no errors** and **code style** is **correct**
