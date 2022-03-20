@@ -291,7 +291,14 @@ Running "jshint:all" (jshint) task
 Done.
 obijuan@Hoth:~/Develop/FPGAwars/icestudio$
 ```
+## TODO
 
+* gettext 	
+* compiletext 	
+* buildLinux64 	
+* buildAarch64 	
+* buildWindows 	
+* buildOSX 
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
