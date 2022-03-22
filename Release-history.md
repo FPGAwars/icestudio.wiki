@@ -84,13 +84,17 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-no-fit-content-1.gif)
 
-* **Bug fixed**: When labels were edited their color was lost and the default one set (fucshia). It does no longer happens. Now each label preservs its color when edited
+* **Bug fixed**: When labels were edited their color was lost and the default one set (fucshia). It does no longer happens. Now each label preserves its color when edited
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-1.gif)
 
 * **Bug fixed**: When labels were edited and their bus size changed, they lost their colors. It has been fixed
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-2.gif)
+
+* **Bug fixed**: When ports were edited to change their bus size, their vertical position was changed. It has been fixed:
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-ports-no-position-changed-1.gif)
 
 ## 0.9.1w202203200503
 
