@@ -88,6 +88,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-1.gif)
 
+* **Bug fixed**: When labels were edited and their bus size changed, they lost their colors. It has been fixed
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-2.gif)
+
 ## 0.9.1w202203200503
 
 * Tools used for development:
