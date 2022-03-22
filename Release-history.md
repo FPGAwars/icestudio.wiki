@@ -80,6 +80,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.9.1w202203220803
 
+Many annoying Graphical Bugs has been fixed:
+
 * **Bug fixed**: The current circuit shown on the screen was centered/resize to fit into the windows every time the window was moved or resized. This behaviour it is not ok when working with large design, in which you have to focus on a specific area. If you move/resize the windows you lose this area. Now it does not happen anymore:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-no-fit-content-1.gif)
