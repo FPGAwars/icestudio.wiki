@@ -13,7 +13,7 @@ Let's follow the execution flow of icestudio. Supose that you have cloned the Ic
 
 You can find more information about the **Node Web** package on this link: [NW.js documentation](https://nwjs.readthedocs.io/en/latest/)
 
-After launching **nw** the file `app/package.json` (manifest file) is read. The html file indicated in the property `main` is open in the internal chromium nw browser: this file is `app/index.hmlt`. This is the **main html entry point**
+After launching **nw** the file `app/package.json` (manifest file) is read. The html file indicated in the property `main` is open in the internal chromium nw browser: this file is `app/index.html`. It is the **main html entry point**
 
 
 
