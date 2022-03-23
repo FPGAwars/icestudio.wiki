@@ -38,16 +38,16 @@ For running icestudio you need to install **node 16.10.0**. You can install it v
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
 ```
 * **Close** the terminal and **open** it again. Nvm will be now ready
-* **Install node 16.10.0**:
+* **Install node 17.3.0**:
 
 ```
-nvm install 16.10.0
+nvm install 17.3.0
 ```
 * Print the **node version** for **checking** that everything is ok:
 
 ```
 $ node -v
-v16.10.0
+v17.3.0
 ```
 
 ### Clone the icestudio repo
@@ -76,12 +76,17 @@ Just type this command and icestudio will show up:
 ```
 npm start
 ```
+or you can start it directly running the `nw` binary:
+
+```
+./node_modules/nw/bin/nw app
+```
 
 ## Windows 10
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 16.10.0**. In this link you will find the [node 11.6.0 installers for different operating systems](https://nodejs.org/download/release/v16.10.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
+For running icestudio you need to install **node 17.3.0**. In this link you will find the [node 11.6.0 installers for different operating systems](https://nodejs.org/download/release/v17.3.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
 
 Once installed, make sure it is the correct version. Open a **command line console** (cmd) and type `node --version`:
 
