@@ -86,7 +86,7 @@ or you can start it directly running the `nw` binary:
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 17.3.0**. In this link you will find the [node 11.6.0 installers for different operating systems](https://nodejs.org/download/release/v17.3.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
+For running icestudio you need to install **node 17.3.0**. In this link you will find the [node 17.3.0 installers for different operating systems](https://nodejs.org/download/release/v17.3.0/). Or, if you prefer, installing the [Node Version Manager (nvm) for Windows](https://github.com/coreybutler/nvm-windows) is also a good option
 
 Once installed, make sure it is the correct version. Open a **command line console** (cmd) and type `node --version`:
 
