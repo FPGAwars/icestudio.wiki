@@ -123,6 +123,23 @@ Many annoying Graphical Bugs has been fixed:
 * Github actions: Node updated: 16.4.0 ➡️ 16.10.0 ([@obijuan](https://github.com/Obijuan))
 * angular-gettext upgraded ➡️ 2.4.2 ([@obijuan](https://github.com/Obijuan))
 
+## Version 0.9.0-1 (Stable)
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.0-1/splash-version.png)
+
+* **Date**: 2022-April-3
+
+### Sumary
+
+This is a **Bug fixed** release. It fixed a  **critical bug** that avoided to build circuits if icestudio was installed after March the 28th (2022)
+
+The error was:
+
+```
+There are errors in the design...
+Error: module 'click'  has no attribute  'get_terminal_size'
+```
+![build-bug](https://user-images.githubusercontent.com/1286062/161424954-8d2f763c-c5ca-4c71-9e94-6e6d8fe38e84.png)
 
 ## Version 0.9 (Stable)
 
