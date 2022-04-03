@@ -134,13 +134,15 @@ Many annoying Graphical Bugs has been fixed:
 
 This is a **Bug fixed** release. It fixed a  **critical bug** that avoided to build circuits if icestudio was installed after March the 28th (2022)
 
-The error was:
+Since 2022-March-28 the package [click](https://pypi.org/project/click/), used by APIO,  has been upgraded to the 8.1. Some deprecated functions in Apio are no longer available so the following error appeared any time a circuit was built:
 
 ```
 There are errors in the design...
 Error: module 'click'  has no attribute  'get_terminal_size'
 ```
 ![build-bug](https://user-images.githubusercontent.com/1286062/161424954-8d2f763c-c5ca-4c71-9e94-6e6d8fe38e84.png)
+
+This bug has been solved in **apio 0.8.0.post1**. Icestudio 0.9.0-1 uses this version by default
 
 ## Version 0.9 (Stable)
 
