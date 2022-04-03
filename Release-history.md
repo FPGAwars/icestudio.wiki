@@ -12,6 +12,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.9.1w202203220803](#091w202203220803) | Many annoying Graphical Bugs fixed |
 | [0.9.1w202203200503](#091w202203200503) | Upgrades. **Node**: 16.10.0 ➡️ 17.3.0, **NW**: 0.58.1 ➡️ 0.60.0. Gruntfile refactored |
 | [0.9.1w202202101202](#091w202202101202) | Upgrades. **Node**: 16.4.0 ➡️ 16.10.0, **NW**: 0.54.1 ➡️ 0.58.0, grunt-contrib-jshint: 3.0.0 ➡️ 3.1.1, angular-gettext: ➡️ 2.4.2 |
+| [✅️0.9.0-1 (Stable)](#version-090-1-stable) | Critical bug fixed. Error: `module 'click'  has no attribute  'get_terminal_size' when building circuits` |
 | [✅️0.9 (Stable)](#version-09-stable) | Toolchain: apio 0.8, OSS-cad-suite 0.0.7, Basic Toolbox, Label Finder panel, Collection manager displayed by default  |
 | [0.8.2w202201171101](#082w202201171101) | Plugin example updated. Bug fixed |
 | [0.8.2w202201110401](#082w202201110401) | Label-Forms: "color-dropdown" upgrade. Chinese translation updated |
