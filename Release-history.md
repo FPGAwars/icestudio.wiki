@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) | 
+| [0.9.1w202204070704](#091w202204070704) | Translation to Japanese. Paired labels option. Bug fixed and code refactorization |
 | [0.9.1w202203220803](#091w202203220803) | Many annoying Graphical Bugs fixed |
 | [0.9.1w202203200503](#091w202203200503) | Upgrades. **Node**: 16.10.0 ➡️ 17.3.0, **NW**: 0.58.1 ➡️ 0.60.0. Gruntfile refactored |
 | [0.9.1w202202101202](#091w202202101202) | Upgrades. **Node**: 16.4.0 ➡️ 16.10.0, **NW**: 0.54.1 ➡️ 0.58.0, grunt-contrib-jshint: 3.0.0 ➡️ 3.1.1, angular-gettext: ➡️ 2.4.2 |
