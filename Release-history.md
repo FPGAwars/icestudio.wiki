@@ -79,6 +79,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## 0.9.1w202204070704
+
 * Bug fixed: Pins assignments are not lost when re-sized
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-pins-copy-1.gif)
