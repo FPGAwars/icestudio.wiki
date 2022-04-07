@@ -89,8 +89,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * Japanese translation added (by [@kanade-k-1228](https://github.com/kanade-k-1228))
 
-(Picture)
-
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/icestudio-japanese.png)
 
 
 ## 0.9.1w202203220803
