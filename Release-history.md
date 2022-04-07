@@ -87,6 +87,12 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Paired-labels.gif)
 
+* Japanese translation added (by [@kanade-k-1228](https://github.com/kanade-k-1228))
+
+(Picture)
+
+
+
 ## 0.9.1w202203220803
 
 Many annoying Graphical Bugs has been fixed:
