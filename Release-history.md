@@ -79,6 +79,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+* Bug fixed: Pins assignments are not lost when re-sized
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-pins-copy-1.gif)
+
 * Toolbox: New Paired Labels menu option: One input label and one output label can be placed at the same time, with the same name
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Paired-labels.gif)
