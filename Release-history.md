@@ -80,7 +80,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
-* Color names can now be translated into any Languages. Initially it has been translated into Spanish. For now the translated colors are only shown when creating or editign a label, but not in the Label Finder yet
+* **Color names** can now be **translated into any Languages**. Initially they has been translated into Spanish. For now the translated colors are only shown when creating or editing a label, but not in the Label Finder yet
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Translated-colors-spanish.gif)
 
