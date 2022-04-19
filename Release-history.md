@@ -80,17 +80,27 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
-* **Color names** can now be **translated into any Languages**. Initially they has been translated into Spanish. For now the translated colors are only shown when creating or editing a label, but not in the Label Finder yet
+## 0.9.2w202204190304
+
+* Code clean up, commented and refactored TODO
+
+* (Initial plugin stable version) TODO
+ 
+* (New collection panel) TODO
+
+* (New plugings panel) TODO
+
+* **Color names** can now be **translated into any Languages**. Initially they has been translated into Spanish. For now the translated colors are only shown when creating or editing a label, but not in the Label Finder yet ([@obijuan](https://github.com/Obijuan))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Translated-colors-spanish.gif)
 
 ## 0.9.1w202204070704
 
-* Bug fixed: Pins assignments are not lost when re-sized
+* Bug fixed: Pins assignments are not lost when re-sized ([@obijuan](https://github.com/Obijuan))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-pins-copy-1.gif)
 
-* Toolbox: New Paired Labels menu option: One input label and one output label can be placed at the same time, with the same name
+* Toolbox: New Paired Labels menu option: One input label and one output label can be placed at the same time, with the same name ([@obijuan](https://github.com/Obijuan))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Paired-labels.gif)
 
@@ -101,21 +111,21 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.9.1w202203220803
 
-Many annoying Graphical Bugs has been fixed:
+Many annoying Graphical Bugs has been fixed: ([@obijuan](https://github.com/Obijuan))
 
 * **Bug fixed**: The current circuit shown on the screen was centered/resize to fit into the windows every time the window was moved or resized. This behaviour it is not ok when working with large design, in which you have to focus on a specific area. If you move/resize the windows you lose this area. Now it does not happen anymore:
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-no-fit-content-1.gif)
 
-* **Bug fixed**: When labels were edited their color was lost and the default one set (fucshia). It does no longer happens. Now each label preserves its color when edited
+* **Bug fixed**: When labels were edited their color was lost and the default one set (fucshia). It does no longer happens. Now each label preserves its color when edited 
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-1.gif)
 
-* **Bug fixed**: When labels were edited and their bus size changed, they lost their colors. It has been fixed
+* **Bug fixed**: When labels were edited and their bus size changed, they lost their colors. It has been fixed 
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-label-no-color-changed-2.gif)
 
-* **Bug fixed**: When ports were edited to change their bus size, their vertical position was changed. It has been fixed:
+* **Bug fixed**: When ports were edited to change their bus size, their vertical position was changed. It has been fixed: 
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/bug-ports-no-position-changed-1.gif)
 
