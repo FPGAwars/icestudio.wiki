@@ -82,13 +82,21 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.9.2w202204190304
 
-* Code clean up, commented and refactored TODO
+* Basic menu in the top bar (again) ([@obijuan](https://github.com/Obijuan))
 
-* (Initial plugin stable version) TODO
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/basic-menu.png)
+
+* Code clean up, commented and refactored ([@obijuan](https://github.com/Obijuan))
+
+* First stable plugin version ([@cavearr](https://github.com/cavearr))
  
-* (New collection panel) TODO
+* New moveable collection panel ([@cavearr](https://github.com/cavearr))
 
-* (New plugings panel) TODO
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/collection-panel-01.png)
+
+* New plugings panel ([@cavearr](https://github.com/cavearr))
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/plugins-panel-01.png)
 
 * **Color names** can now be **translated into any Languages**. Initially they has been translated into Spanish. For now the translated colors are only shown when creating or editing a label, but not in the Label Finder yet ([@obijuan](https://github.com/Obijuan))
 
