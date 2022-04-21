@@ -81,7 +81,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
-* Icestudio windows have now a minimal size of 800x300 (Before they could be resize to almost 0 x 0):
+* Icestudio windows have now a minimal size of 800x300 (Before they could be resize to almost 0 x 0) ([@obijuan](https://github.com/Obijuan))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/minimum-size.png)
 
