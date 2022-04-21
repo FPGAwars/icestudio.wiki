@@ -26,7 +26,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | [0.8.1w202112300112](#081w202112300112) | Improvement on the Label Finder   |
 | [0.8.1w202112281212](#081w202112281212) | Floating Basic menu. Icons for Verify, Build and Upload |
 | [0.8.1w202112230812](#081w202112230812) | Label Search implementation ("first tests") |
-| [0.8.1w202112171112](#081w202112171112) | Pluging and Collection manager updates |
+| [0.8.1w202112171112](#081w202112171112) | Plugin and Collection manager updates |
 | [0.8.1w202112120512](#081w202112120512) | Live reload when change between Themes | 
 | [0.8.1w202112090112](#081w202112090112) | Github actions. Build node bumped to 16.4.0. Virtual machine upgraded to Ubuntu 20.04 for Linux and ARM (but not for windows) |
 | [✅️0.8 (Stable)](#version-08-stable) | Big Node and NWjs upgrade. It includes all the features from the development versions since the last 0.7 stable release |
@@ -99,7 +99,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/collection-panel-01.png)
 
-* New plugings panel ([@cavearr](https://github.com/cavearr))
+* New plugins panel ([@cavearr](https://github.com/cavearr))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/plugins-panel-01.png)
 
