@@ -45,6 +45,7 @@
 * [Icestudio Files](https://github.com/FPGAwars/icestudio/wiki/Icestudio-files)  
 * [Translating Icestudio](https://github.com/FPGAwars/icestudio/wiki/Translating-Icestudio)  
 * [Execution flow](https://github.com/FPGAwars/icestudio/wiki/Execution-flow)  
+* [Adding new boards](https://github.com/FPGAwars/icestudio/wiki/Adding-new-boards)  
 
 ## HELP
 
