@@ -81,6 +81,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+* Apio bumped to version 0.8.1
+* Apio oss-cad-suite package bumped to 0.0.8
+* Plugins panel: it is auto-hiden when not used. It is shown again when the mouse pointer is over it
+(TODO: Animation)
 * Icestudio windows have now a minimal size of 800x300 (Before they could be resize to almost 0 x 0) ([@obijuan](https://github.com/Obijuan))
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/minimum-size.png)
