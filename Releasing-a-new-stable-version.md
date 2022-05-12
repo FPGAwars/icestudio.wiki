@@ -13,7 +13,7 @@ The current fronzen versions are called **Release candidates** (rc). They are pu
 ### Steps to release a new stable version
 
 1. **Merge the develop branch** into the **master branch**
-2. **Flag** that the version is in the **stable cycle**: Set the `WIP` constant to `false` in the `gruntfile.js`
+2. **Flag** that the version is in the **stable cycle**: Set the `WIP` constant to `false` in the `Gruntfile.js`
 3. **Change** the message shown on the **version windows** in the file: `app/views/version.html`
 4. **Write the new version** (Ex. *0.7.0-rc1*, *0.7.0-rc2*, *0.7.0*...) in the following files:
   * `package.json`
