@@ -30,7 +30,7 @@ Follow these steps:
 
 ### Installing dependencies
 
-For running icestudio you need to install **node 16.10.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
+For running icestudio you need to install **node 17.3.0**. You can install it very easily with the [Node Version manager tool](https://github.com/nvm-sh/nvm) (nvm)
 
 * **Install nvm**:
 
