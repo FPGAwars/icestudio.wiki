@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) | 
+| [0.9.2ww202205140605](#092w202205140605) | Serial term: Dark theme. Hex View. Local Echo by default. Support for the IceWerx board |
 | [0.9.2w202205020505](#092w202205020505) | Apio upgraded: 0.8.0.post1 ➡️ 0.8.1. OSS-cad-suite: 0.0.7 ➡️ 0.0.8. Plugin panel auto-hidden  |
 | [➡️0.9.2w202204190304](#092w202204190304) | Stable plugin version. New moveable collection panel. New Plugins panel |
 | [0.9.1w202204070704](#091w202204070704) | Translation to Japanese. Paired labels option. Bug fixed and code refactorization |
