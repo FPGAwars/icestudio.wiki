@@ -83,6 +83,26 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## Version 0.10 (Stable)
+
+TODO: Picture
+![]()  
+
+* **Date**: 2022-xxxx
+
+### Summary
+
+* It includes all the features and bug fixes developed during the **wip** cycle  
+* TODO
+
+Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread]()) (TODO)
+
+TODO
+
+### Summary of changes since 0.9 stable release:
+
+TODO
+
 ## 0.9.2w202205140605
 
 * Many Bug fixed ([@cavearr](https://github.com/cavearr))
