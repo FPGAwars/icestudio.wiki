@@ -83,9 +83,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
 * Serial term plugin: ([@obijuan](https://github.com/Obijuan))
-  * Local echo activated by default. Dark theme
+  * Local echo activated by default
   * Theme changed to dark 
-  * Serial term: Hex view mode added
+  * Hex view mode added
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/serial-term-hex.png)
 
