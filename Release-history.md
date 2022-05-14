@@ -118,6 +118,7 @@ TODO
   * New plugins panel ([@cavearr](https://github.com/cavearr))
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/plugins-panel-01.png)
   * Toolbox: New Paired Labels menu option: One input label and one output label can be placed at the same time, with the same name ([@obijuan](https://github.com/Obijuan))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/Paired-labels.gif)
 * **Translations**:
   * Japanese translation added (by [@kanade-k-1228](https://github.com/kanade-k-1228))
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/icestudio-japanese.png)
