@@ -102,6 +102,41 @@ TODO
 ### Summary of changes since 0.9 stable release:
 
 TODO
+* **New Features**:
+  * Serial term plugin: ([@obijuan](https://github.com/Obijuan))
+    * Local echo activated by default
+    * Theme changed to dark 
+    * Hex view mode added
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/serial-term-hex.png)
+  * Plugin panel: it is auto-hiden when not used. It is shown again when the mouse pointer is over it ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/plugin-panel%20-autohide-01.gif)
+  * Basic menu in the top bar (again) ([@obijuan](https://github.com/Obijuan))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/basic-menu.png)
+  * First stable plugin version ([@cavearr](https://github.com/cavearr))
+  * New moveable collection panel ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/collection-panel-01.png)
+  * New plugins panel ([@cavearr](https://github.com/cavearr))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.2wip/plugins-panel-01.png)
+  * Toolbox: New Paired Labels menu option: One input label and one output label can be placed at the same time, with the same name ([@obijuan](https://github.com/Obijuan))
+* **Translations**:
+  * Japanese translation added (by [@kanade-k-1228](https://github.com/kanade-k-1228))
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.9.1wip/icestudio-japanese.png)
+* **Bug fixed**: Many bugs fixed  ([@cavearr](https://github.com/cavearr)), ([@obijuan](https://github.com/Obijuan))
+* **New boards supported**:
+  * Added support for the iceWerx board ([@obijuan](https://github.com/Obijuan))
+  * Added UPDuino v3.1 support,
+* **Packages upgraded**:
+  * Apio bumped to version 0.8.1 ([@obijuan](https://github.com/Obijuan))
+  * Apio oss-cad-suite package bumped to 0.0.8 ([@obijuan](https://github.com/Obijuan))
+  * **NW** upgraded: 0.58.0 ➡️ 0.60.0 (2022-01-07)  ([@obijuan](https://github.com/Obijuan))
+  * **Chromium** updated: 95.0.4638.54 ➡️ 97.0.4692.71
+  * grunt-contrib-jshint upgraded: 3.0.0 ➡️ 3.1.1 ([@obijuan](https://github.com/Obijuan))
+  * angular-gettext upgraded ➡️ 2.4.2 ([@obijuan](https://github.com/Obijuan))
+* Tools used for development:
+  * **Node**: v17.3.0
+  * **npm**: 8.5.5
+* **Code refactoring**
+  * GruntFile refactored, documented and simplified ([@obijuan](https://github.com/Obijuan))
 
 ## 0.9.2w202205140605
 
