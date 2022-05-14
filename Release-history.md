@@ -93,7 +93,14 @@ TODO: Picture
 ### Summary
 
 * It includes all the features and bug fixes developed during the **wip** cycle  
-* TODO
+* **NW** 0.60.0
+* **Apio** 0.8.1 
+* Apio **oss-cad-suite** 0.0.8
+* First stable plugin version
+* New moveable **collection panel**
+* New **plugins panel**
+* Many parts of the code have been refactored and documented
+* Many bugs fixed
 
 Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread]()) (TODO)
 
@@ -101,7 +108,6 @@ TODO
 
 ### Summary of changes since 0.9 stable release:
 
-TODO
 * **New Features**:
   * Serial term plugin: ([@obijuan](https://github.com/Obijuan))
     * Local echo activated by default
