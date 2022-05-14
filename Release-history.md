@@ -82,6 +82,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## 0.9.2w202205140605
+
+* Many Bug fixed ([@cavearr](https://github.com/cavearr))
+
 * Serial term plugin: ([@obijuan](https://github.com/Obijuan))
   * Local echo activated by default
   * Theme changed to dark 
