@@ -12,10 +12,9 @@
 * [IceIO](https://github.com/FPGAwars/iceIO/wiki): FPGA IO-pins
 * [IceGates](https://github.com/FPGAwars/iceGates/wiki): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and demuxes  
+* [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
 
 ### Development
-
-* [IceCoders](https://github.com/FPGAwars/iceCoders): Binary Encoders and decoders  
 * [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
