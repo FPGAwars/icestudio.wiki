@@ -15,16 +15,16 @@
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
 
 ### Development
-* [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
+* [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
+* [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
 * [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
 * [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
 * [IcePLL](https://github.com/FPGAwars/icePLL): PLLs  
 * [IceLEDOscope](https://github.com/FPGAwars/iceLedoscope): Measuring signals  
 * [IceLEDs](https://github.com/FPGAwars/iceLeds): Displaying on LEDs  
-* [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
 * [IceHearts](https://github.com/FPGAwars/iceHeart): Timming signal generation  
 * [IceInputs](https://github.com/FPGAwars/iceInputs): 1-bit inputs  
 * [IceRok](https://github.com/FPGAwars/iceRok)  
