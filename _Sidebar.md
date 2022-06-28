@@ -16,7 +16,7 @@
 
 ### Development
 
-* [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
+* [IceRegs](https://github.com/FPGAwars/iceRegs): Registers and Shift registers  
 * [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
