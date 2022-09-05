@@ -28,8 +28,6 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 
 ## Ubuntu 22.04
 
-TODO
-
 ### Step 1: Installing the dependencies
 
 ```
