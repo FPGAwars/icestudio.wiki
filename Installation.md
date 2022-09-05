@@ -26,6 +26,18 @@ Icestudio needs the following tools to work. Make sure you have installed them b
 
 # Installation on Linux
 
+## Ubuntu 22.04
+
+TODO
+
+### Step 1: Installing the dependencies
+
+```
+sudo apt install python3 python3-pip python3-venv xclip libfuse2
+```
+
+For the next steps follow the instruction for Ubuntu 20.04
+
 ## Ubuntu 20.04
 
 ### Step 1: Installing the dependencies
