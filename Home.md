@@ -42,12 +42,12 @@ You can find **more information** on the collections on the following links. The
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants (**START HERE!**)
 * [IceWires](https://github.com/FPGAwars/iceWires/wiki): Wires and Buses
 * [IceIO](https://github.com/FPGAwars/iceIO/wiki): FPGA IO-pins
+* [IceGates](https://github.com/FPGAwars/iceGates/wiki): Logic gates  
+* [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and demuxes  
+* [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
+* [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops  
 
 ### Development
-
-* [IceGates](https://github.com/FPGAwars/iceGates): Logic gates  
-* [IceMux](https://github.com/FPGAwars/iceMux): Muxes and demuxes  
-* [IceFF](https://github.com/FPGAwars/iceFF): Flip-flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
 * [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
