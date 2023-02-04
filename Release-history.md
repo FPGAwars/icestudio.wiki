@@ -90,14 +90,15 @@ Here you can find the **release notes** for the different versions of Icestudio
 This wip includes all the changes since **2022-May-14** (In which the stable branch was frozen):
 
 * **New features**:
-  * (2023-Feb-02): New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  
-  * (2023-Jan-30): Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro))
-  * (2022-Nov-28):  serial monitor update ([@jojo535275](https://github.com/jojo535275))
+  * New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  (2023-Feb-02)
+  * Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro)) (2023-Jan-30)
+  * Serial monitor update ([@jojo535275](https://github.com/jojo535275)) (2022-Nov-28)
     - typo correction
     - added the option "CR only"
     - put the "CR+LF" as default option" !
-  * (2022-Nov-21): Better support python detection ([@cavearr](https://github.com/cavearr))  
-  * (2022-Nov-09): Enable driver installation on apple silicon machines ([@Saij](https://github.com/Saij))
+    ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/serial-term.png)  
+  * Better support python detection ([@cavearr](https://github.com/cavearr))  (2022-Nov-21)
+  * Enable driver installation on apple silicon machines ([@Saij](https://github.com/Saij)) (2022-Nov-09)
 
 
 * **Boards**:
