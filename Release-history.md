@@ -91,7 +91,9 @@ This wip includes all the changes since **2022-May-14** (In which the stable bra
 
 TODO
 
-* (2022-Jun-03)  Fix #628: Add RX and TX pin for icefun board ([@laulin](https://github.com/laulin))  
+
+* (2022-Jun-20): Update Russian translation ([@aqumu](https://github.com/aqumu))
+* (2022-Jun-03):  Fix #628: Add RX and TX pin for icefun board ([@laulin](https://github.com/laulin))  
 * (2022-May-29): addition of colorligth i9 board ([@jojo535275](https://github.com/jojo535275)) 
 * (2022-May-24): Fix save and save as into submodule ([@cavearr](https://github.com/cavearr))
 
