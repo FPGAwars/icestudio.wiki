@@ -104,7 +104,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/a7tHv3Ghhhs/m/WECl0wq9AQAJ))
 
-TODO
+* [Demócrito](https://github.com/Democrito)  
+* [Carlos Venegas](https://github.com/cavearr)  
+* [Obijuan](https://github.com/Obijuan)  
 
 ### Summary of changes since 0.9 stable release:
 
