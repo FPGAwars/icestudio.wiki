@@ -89,6 +89,17 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 This wip includes all the changes since **2022-May-14** (In which the stable branch was frozen):
 
+* **New features**:
+  * (2023-Feb-02): New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  
+  * (2023-Jan-30): Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro))
+  * (2022-Nov-28):  serial monitor update ([@jojo535275](https://github.com/jojo535275))
+    - typo correction
+    - added the option "CR only"
+    - put the "CR+LF" as default option" !
+  * (2022-Nov-21): Better support python detection ([@cavearr](https://github.com/cavearr))  
+  * (2022-Nov-09): Enable driver installation on apple silicon machines ([@Saij](https://github.com/Saij))
+
+
 * **Boards**:
   * Support for the MCH2022 badge board ([@cavearr](https://github.com/cavearr)) (2022-Jul-06)
   * Colorligth i9 board ([@jojo535275](https://github.com/jojo535275)) (2022-May-29) 
@@ -108,17 +119,6 @@ This wip includes all the changes since **2022-May-14** (In which the stable bra
   * Update Russian translation ([@aqumu](https://github.com/aqumu)) (2022-Jun-20)  
   * Update German Translation ([@RBEGamer](https://github.com/RBEGamer))  (2023-Jan-9)  
   * Automated languages translation percentage  ([@mgesteiro](https://github.com/mgesteiro))  (2023-Feb-03)
- 
-* **New features**:
-  * (2023-Feb-02): New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  
-  * (2023-Jan-30): Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro))
-  * (2022-Nov-28):  serial monitor update ([@jojo535275](https://github.com/jojo535275))
-    - typo correction
-    - added the option "CR only"
-    - put the "CR+LF" as default option" !
-  * (2022-Nov-21): Better support python detection ([@cavearr](https://github.com/cavearr))  
-  * (2022-Nov-09): Enable driver installation on apple silicon machines ([@Saij](https://github.com/Saij))
-
 
 ## Version 0.10 (Stable)
 
