@@ -103,12 +103,13 @@ This wip includes all the changes since **2022-May-14** (In which the stable bra
 
 
 * **Boards**:
-  * Support for the MCH2022 badge board ([@cavearr](https://github.com/cavearr)) (2022-Jul-06)
-  * Colorligth i9 board ([@jojo535275](https://github.com/jojo535275)) (2022-May-29) 
+  * Added the support of the Pico-Ice board ([@Fernando Mosquera](https://github.com/benitoss)) (2023-Jan-13)  
+  * Add ft232 programer for colorligth i9 ([@jojo535275](https://github.com/jojo535275)) (2022-Dec-22)  
   * Alchitry-Cu board: Update information ([@Doom4535](https://github.com/Doom4535)) (2022-Nov-07)
   * Add colorligth i9_usb-blaste ([@jojo535275](https://github.com/jojo535275)) (2022-Nov-05)
-  * Add ft232 programer for colorligth i9 ([@jojo535275](https://github.com/jojo535275)) (2022-Dec-22)  
-  * Added the support of the Pico-Ice board ([@Fernando Mosquera](https://github.com/benitoss)) (2023-Jan-13)
+  * Support for the MCH2022 badge board ([@cavearr](https://github.com/cavearr)) (2022-Jul-06)  
+    ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/mch22-splash.jpg)  
+  * Colorligth i9 board ([@jojo535275](https://github.com/jojo535275)) (2022-May-29) 
  
 * **Bugs fixed**:
   * Fix #628: Add RX and TX pin for icefun board ([@laulin](https://github.com/laulin))  (2022-Jun-03)
