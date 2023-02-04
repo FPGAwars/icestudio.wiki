@@ -3,7 +3,7 @@
 # Contents
  * [Introduction](#introduction)  
  * [Running the development version](#running-the-development-version)  
-   * [Ubuntu-linux-20.04](#ubuntu-linux-2004)  
+   * [Ubuntu-linux-22.04](#ubuntu-linux-2204)  
    * [Windows](#windows-10)  
    * [MACOS](#mac)  
  * [NPM targets](https://github.com/FPGAwars/icestudio/wiki/Icestudio-development-version#npm-targets)  
@@ -24,7 +24,7 @@ The **latest development icestudio** can be found in the [develop branch](https:
 
 # Running the development version
 
-## Ubuntu Linux 20.04
+## Ubuntu Linux 22.04
 
 Follow these steps:
 
