@@ -6,7 +6,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Index
 
-| Version                   | Summary of changes  |
+| Version                   | Summary of changes (Short)  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) | 
 | [0.10.1w202302040102](#0101w202302040102) | New edit options: Duplicate/Delete. Serial monitor update. New boards. Translations. Bug fixed |  
