@@ -84,6 +84,12 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## 0.10.1w
+
+This wip includes all the changes since **2022-May-14** (In which the stable branch was frozen):
+
+TODO
+
 ## Version 0.10 (Stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10/icestudio-stable-0.10.png)  
@@ -92,7 +98,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ### Summary
 
-* It includes all the features and bug fixes developed during the **wip** cycle  
+* It includes all the features and bug fixes developed during the **wip** cycle. This wip cycle was frozen in 2022 May 14th  
 * **NW** 0.60.0
 * **Apio** 0.8.1 
 * Apio **oss-cad-suite** 0.0.8
