@@ -93,6 +93,7 @@ This wip includes all the changes since **2022-May-14** (In which the stable bra
   * New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  (2023-Feb-02)
   * Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro)) (2023-Jan-30)
     ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/edit-duplicate-delete.png)  
+    ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/duplicate-animation.gif)   
   * Serial monitor update ([@jojo535275](https://github.com/jojo535275)) (2022-Nov-28)
     - typo correction
     - added the option "CR only"
