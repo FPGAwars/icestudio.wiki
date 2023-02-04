@@ -89,8 +89,23 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 This wip includes all the changes since **2022-May-14** (In which the stable branch was frozen):
 
-TODO
-
+* (2023-Feb-03): Automated languages translation percentage  ([@mgesteiro](https://github.com/mgesteiro))  
+* (2023-Feb-02): New edit-duplicate action with shortcut ([@mgesteiro](https://github.com/mgesteiro))  
+* (2023-Feb-01): Typos and cosmetic index.html. More cosmetic: homogenization of html tags and comments  ([@mgesteiro](https://github.com/mgesteiro))  
+* (2023-Jan-30): Added edit-delete menu option/action ([@mgesteiro](https://github.com/mgesteiro))
+* (2023-Jan-13): Added the support of the Pico-Ice board ([@Fernando Mosquera](https://github.com/benitoss))
+* (2023-Jan-9): Update German Translation ([@RBEGamer](https://github.com/RBEGamer))  
+* (2022-Dec-22): Add ft232 programer for colorligth i9 ([@jojo535275](https://github.com/jojo535275))
+* (2022-Nov-28):  serial monitor update ([@jojo535275](https://github.com/jojo535275))
+  - typo correction
+  - added the option "CR only"
+  - put the "CR+LF" as default option" !
+* (2022-Nov-22): Fix python executable detection ([@cavearr](https://github.com/cavearr))  
+* (2022-Nov-21): Better support python detection ([@cavearr](https://github.com/cavearr))  
+* (2022-Nov-19): Fixed the error "arch: brew not found in PATH" while installing driver ([@Saij](https://github.com/Saij))
+* (2022-Nov-09): Enable driver installation on apple silicon machines ([@Saij](https://github.com/Saij))
+* (2022-Nov-07): Alchitry-Cu board: Update information ([@Doom4535](https://github.com/Doom4535))
+* (2022-Nov-05): Add colorligth i9_usb-blaste ([@jojo535275](https://github.com/jojo535275)) 
 * (2022-Jul-06): Support for the MCH2022 badge board ([@cavearr](https://github.com/cavearr))  
 * (2022-Jun-20): Update Russian translation ([@aqumu](https://github.com/aqumu))
 * (2022-Jun-03): Fix #628: Add RX and TX pin for icefun board ([@laulin](https://github.com/laulin))  
