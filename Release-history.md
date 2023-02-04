@@ -91,6 +91,8 @@ This wip includes all the changes since **2022-May-14** (In which the stable bra
 
 TODO
 
+* (2022-May-24): Fix save and save as into submodule ([@cavearr](https://github.com/cavearr))
+
 ## Version 0.10 (Stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10/icestudio-stable-0.10.png)  
