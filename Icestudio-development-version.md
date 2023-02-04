@@ -439,7 +439,7 @@ These are the **common taks**:
 * **json-minify**: Minify JSON files
 * **nwjs**: Build the executable package
 
-There are the **specific tasks**:
+These are the **specific tasks**:
 
 * **linux64**:
   * **compress:linux64**:  Create the Icestudio zip package
