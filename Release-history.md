@@ -102,7 +102,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Many parts of the code have been refactored and documented
 * Many bugs fixed
 
-Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread]()) (TODO)
+Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/a7tHv3Ghhhs/m/WECl0wq9AQAJ))
 
 TODO
 
