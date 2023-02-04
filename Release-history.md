@@ -84,7 +84,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
-## 0.10.1w
+## 0.10.1w202302040102
 
 This wip includes all the changes since **2022-May-14** (In which the stable branch was frozen):
 
