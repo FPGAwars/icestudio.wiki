@@ -90,7 +90,10 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Update of serial terminal plugin to v0.2 ([@jojo535275](https://github.com/jojo535275)) (2023-Feb-16)  
   - various functions added to make the serial monitor closer to a shell-like terminal
   - possibility to navigate and edit the entries, access to an history of the entries previously sent to serial port,....
-    Read the "user manual" accessible when serial terminal window is opened  for more details
+    Read the "user manual" accessible when serial terminal window is opened  for more details  
+
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/Serial-term-v2-2.png)  
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Versions/0.10.1wip/Serial-term-v2-1.gif)  
 
 ## 0.10.1w202302040102
 
