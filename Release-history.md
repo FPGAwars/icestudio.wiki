@@ -8,7 +8,8 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 | Version                   | Summary of changes (Short)  |
 | --------------------------|--------------------|
-| [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) | 
+| [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) |
+| [0.10.1w202302160402](#0101w202302160402) |  | 
 | [0.10.1w202302040102](#0101w202302040102) | New edit options: Duplicate/Delete. Serial monitor update. New boards. Translations. Bug fixed |  
 | [✅️0.10 (Stable)](#version-010-stable) | Toolchain: apio 0.8.1, OSS-cad-suite 0.0.8 | Plugin panel. Collection panel |
 | [0.9.2ww202205140605](#092w202205140605) | Serial term: Dark theme. Hex View. Local Echo by default. Support for the IceWerx board |
@@ -87,9 +88,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## 0.10.1w202302160402
 * Update of serial terminal plugin to v0.2 ([@jojo535275](https://github.com/jojo535275)) (2023-Feb-16)  
-- various functions added to make the serial monitor closer to a shell-like terminal
-- possibility to navigate and edit the entries, access to an history of the entries previously sent to serial port,....
-Read the "user manual" accessible when serial terminal window is opened  for more details
+  - various functions added to make the serial monitor closer to a shell-like terminal
+  - possibility to navigate and edit the entries, access to an history of the entries previously sent to serial port,....
+    Read the "user manual" accessible when serial terminal window is opened  for more details
 
 ## 0.10.1w202302040102
 
