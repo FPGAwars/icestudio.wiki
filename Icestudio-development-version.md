@@ -67,7 +67,7 @@ cd icestudio
 * Install the node dependencies:
 
 ```
-npm install
+npm install --legacy-peer-deps
 ```
 ### Run icestudio develop
 
@@ -113,7 +113,7 @@ cd icestudio
 * Install the node dependencies:
 
 ```
-npm install
+npm install --legacy-peer-deps
 ```
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/development-version/windows-03.png)
 
