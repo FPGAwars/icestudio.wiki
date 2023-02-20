@@ -45,10 +45,11 @@ You can find **more information** on the collections on the following links. The
 * [IceGates](https://github.com/FPGAwars/iceGates/wiki): Logic gates  
 * [IceMux](https://github.com/FPGAwars/iceMux/wiki): Muxes and demuxes  
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
-* [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops  
+* [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops
+* [IceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registers  
+  
 
 ### Development
-* [IceRegs](https://github.com/FPGAwars/iceRegs): Registers  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
 * [IceCounter](https://github.com/FPGAwars/iceCounter): Counters
 * [IceSignals](https://github.com/FPGAwars/iceSignals): 1-bit signal managment
