@@ -101,7 +101,10 @@ TODO: Image
 * **NWJS** upgraded ➡️ 0.76.1
 * **New Boards**: Butterstick r10 & OrangeCrab r02
 * Fixed CLK Pin in iCESugar-Pro board
-* Collection Manager: Serveral improvements and position/size updated
+* Collection Manager: Serveral improvements and position/size updated  
+
+![](https://github.com/FPGAwars/icestudio-wiki/blob/main/Versions/0.11/colection-manager.png)
+
 * Serial Terminal: Buf fixed in hex view
 * Serial Terminal: More intuitive behaviour with all the possible combinations of config options (local echo,  flush, hex, on enter send)
 * Github actions updated
