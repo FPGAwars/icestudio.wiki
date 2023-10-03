@@ -94,28 +94,16 @@ TODO: Image
 
 ### Summary
 
-* It includes all the features and bug fixes developed during the **wip** cycle
-
-TODO
-
-* **NW** 0.60.0
-* **Apio** 0.8.1 
-* Apio **oss-cad-suite** 0.0.8
-* First stable plugin version
-* New moveable **collection panel**
-* New **plugins panel**
-* Many parts of the code have been refactored and documented
-* Many bugs fixed
-
-Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/a7tHv3Ghhhs/m/WECl0wq9AQAJ))
-
-* [Demócrito](https://github.com/Democrito)  
-* [Carlos Venegas](https://github.com/cavearr)  
-* [Obijuan](https://github.com/Obijuan)  
-
-### Summary of changes since 0.10 stable release:
-
-TODO
+* **Apio**: 0.8.3
+* **Apio Oss-cad-suite package**: 0.0.8
+* **Node** upgraded ➡️ v20.1.0
+* **NWJS** upgraded ➡️ 0.76.1
+* **New Boards**: Butterstick r10 & OrangeCrab r02
+* Fixed CLK Pin in iCESugar-Pro board
+* Collection Manager: Serveral improvements and position/size updated
+* Serial Terminal: Buf fixed in hex view
+* Serial Terminal: More intuitive behaviour with all the possible combinations of config options (local echo,  flush, hex, on enter send)
+* Github actions updated
 
 ## 0.10.1w202302160402
 
