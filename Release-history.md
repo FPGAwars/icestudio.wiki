@@ -9,6 +9,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 | Version                   | Summary of changes (Short)  |
 | --------------------------|--------------------|
 | [Latest changes](#latests-changes) | [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop) |
+| [✅️0.11 (Stable)](#version-011-stable)  | Toolchain: apio 0.8.3, OSS-cad-suite 0.0.8 |  
 | [0.10.1w202302160402](#0101w202302160402) | Serial terminal improved (v0.2). Node upgraded: 17.3.0 ➡️ 19.3.0 | 
 | [0.10.1w202302040102](#0101w202302040102) | New edit options: Duplicate/Delete. Serial monitor update. New boards. Translations. Bug fixed |  
 | [✅️0.10 (Stable)](#version-010-stable) | Toolchain: apio 0.8.1, OSS-cad-suite 0.0.8 | Plugin panel. Collection panel |
