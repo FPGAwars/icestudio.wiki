@@ -105,6 +105,8 @@ TODO: Image
 * Serial Terminal: Buf fixed in hex view
 * Serial Terminal: More intuitive behaviour with all the possible combinations of config options (local echo,  flush, hex, on enter send)
 * Github actions updated
+* Wip: 0.10.1w202302160402
+* Wip: 0.10.1w202302040102
 
 ## 0.10.1w202302160402
 
