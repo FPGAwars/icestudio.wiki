@@ -86,6 +86,37 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## Version 0.10 (Stable)
+
+TODO: Image
+
+* **Date**: 2023-Oct-03
+
+### Summary
+
+* It includes all the features and bug fixes developed during the **wip** cycle
+
+TODO
+
+* **NW** 0.60.0
+* **Apio** 0.8.1 
+* Apio **oss-cad-suite** 0.0.8
+* First stable plugin version
+* New moveable **collection panel**
+* New **plugins panel**
+* Many parts of the code have been refactored and documented
+* Many bugs fixed
+
+Thanks to all the people involve in Testing this version for releasing it as stable ([FPGAwars thread](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre/c/a7tHv3Ghhhs/m/WECl0wq9AQAJ))
+
+* [Demócrito](https://github.com/Democrito)  
+* [Carlos Venegas](https://github.com/cavearr)  
+* [Obijuan](https://github.com/Obijuan)  
+
+### Summary of changes since 0.10 stable release:
+
+TODO
+
 ## 0.10.1w202302160402
 
 * Upgrades: ([@cavearr](https://github.com/cavearr)) (2023-Feb-16)
