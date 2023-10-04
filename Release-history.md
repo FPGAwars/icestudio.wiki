@@ -91,7 +91,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 TODO: Image
 
-* **Date**: 2023-Oct-03
+* **Date**: 2023-Oct-04
 
 ### Summary
 
