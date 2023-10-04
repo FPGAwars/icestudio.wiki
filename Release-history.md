@@ -98,7 +98,7 @@ TODO: Image
 * **Apio**: 0.8.3
 * **Apio Oss-cad-suite package**: 0.0.8
 * **Node** upgraded ➡️ v20.1.0
-* **NWJS** upgraded ➡️ 0.76.1
+* **NWJS** upgraded ➡️ 0.76.1 (**NOTE**: ARM uses NWJS 0.60)
 * **New Boards**: Butterstick r10 & OrangeCrab r02
 * Fixed CLK Pin in iCESugar-Pro board
 * Collection Manager: Serveral improvements and position/size updated  
