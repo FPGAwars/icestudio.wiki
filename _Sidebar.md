@@ -37,7 +37,7 @@
 * IceInterface: Serial, SPI, I2C...
 
 ### Testbenches
-* [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Testbenches for the iceFF collection  
+* [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
