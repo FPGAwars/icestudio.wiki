@@ -39,6 +39,7 @@
 ### Testbenches
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
+* [IceSregs-TB](https://github.com/FPGAwars/iceRegs-TB): Test for shift registers    
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
