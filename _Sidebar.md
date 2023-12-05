@@ -14,10 +14,10 @@
 * [IceCoders](https://github.com/FPGAwars/iceCoders/wiki): Binary Encoders and Decoders  
 * [IceFF](https://github.com/FPGAwars/iceFF/wiki): Flip-Flops  
 * [IceRegs](https://github.com/FPGAwars/iceRegs/wiki): Registers  
+* [IceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Shift Registers  
 
 ### Development
 
-* [IceSRegs](https://github.com/FPGAwars/iceSRegs): Shift registers  
 * [IceBoards](https://github.com/FPGAwars/iceBoards): blocks and examples for the diferent FPGA boards 
 * [IceComp](https://github.com/FPGAwars/iceComp): Comparators  
 * [IceArith](https://github.com/FPGAwars/iceArith): Integer arithmetics
