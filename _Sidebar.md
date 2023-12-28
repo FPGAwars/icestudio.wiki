@@ -33,7 +33,8 @@
 * [IceSerial](https://github.com/FPGAwars/iceSerial)  
 * [IceMem](https://github.com/FPGAwars/iceMem)  
 * [IceMeasure](https://github.com/FPGAwars/iceMeasure)  
-* [IceStack](https://github.com/FPGAwars/iceStack)
+* [IceStack](https://github.com/FPGAwars/iceStack)  
+* [IceFlash](https://github.com/FPGAwars/iceFlash): Read from spi serial flash memories  
 * IceInterface: Serial, SPI, I2C...
 
 ### Testbenches
