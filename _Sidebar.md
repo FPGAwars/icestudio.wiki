@@ -53,6 +53,7 @@
 * [Translating Icestudio](https://github.com/FPGAwars/icestudio/wiki/Translating-Icestudio)  
 * [Execution flow](https://github.com/FPGAwars/icestudio/wiki/Execution-flow)  
 * [Adding new boards](https://github.com/FPGAwars/icestudio/wiki/Adding-new-boards)  
+* [Download icestudio development versions](https://downloads.icestudio.io/) 
 
 ## HELP
 
