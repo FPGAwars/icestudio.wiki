@@ -5,7 +5,7 @@ TODO
 
 # Steps to translate
 
-If you want to **translation** into your mother tongue (or update the current translation), follow these steps:
+If you want to **translate** into your mother tongue (or update the current translation), follow these steps:
 
 ## Get the English texts into the template file
 
