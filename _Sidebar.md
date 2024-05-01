@@ -28,19 +28,25 @@
 * [IceLEDs](https://github.com/FPGAwars/iceLeds): Displaying on LEDs  
 * [IceHearts](https://github.com/FPGAwars/iceHeart): Timming signal generation  
 * [IceInputs](https://github.com/FPGAwars/iceInputs): 1-bit inputs  
-* [IceRok](https://github.com/FPGAwars/iceRok)  
-* [IceMachines](https://github.com/FPGAwars/iceMachines)  
-* [IceSerial](https://github.com/FPGAwars/iceSerial)  
-* [IceMem](https://github.com/FPGAwars/iceMem)  
-* [IceMeasure](https://github.com/FPGAwars/iceMeasure)  
-* [IceStack](https://github.com/FPGAwars/iceStack)  
+* [IceRok](https://github.com/FPGAwars/iceRok): Block probes for Icestudio => Sigrok integration (with Pulseview GUI) 
+* [IceMachines](https://github.com/FPGAwars/iceMachines): Working with Machines (simple state machines with a standar interface)  
+* [IceSerial](https://github.com/FPGAwars/iceSerial): Serial Asynchronous communications  
+* [IceMem](https://github.com/FPGAwars/iceMem): Working with Memories 
+* [IceMeasure](https://github.com/FPGAwars/iceMeasure): Measuring cycles and time in your circuits, very easily  
+* [IceStack](https://github.com/FPGAwars/iceStack): Working with stacks  
 * [IceFlash](https://github.com/FPGAwars/iceFlash): Read from spi serial flash memories  
-* IceInterface: Serial, SPI, I2C...
+* iceBus
+* iceLCD
+* icestudio-ArithmeticBlocks
+* iceSynth-collection
+* icebreaker-collection
+* IceInterface: Serial, SPI, I2C... (TODO)
 
 ### Testbenches
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
-* [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers    
+* [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
+* icegates-TB 
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
