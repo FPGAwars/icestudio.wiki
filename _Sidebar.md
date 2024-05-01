@@ -42,6 +42,7 @@
 * [IceBus](https://github.com/FPGAwars/iceBus): Accesing and sharing simple buses
 * [IceLCD](https://github.com/FPGAwars/iceLCD): Components and controllers for LCDs
 * [IceCrystal](https://github.com/cavearr/icecrystal): Drive displays from Open Source FPGAs 
+* [ice-chips-verilog](https://github.com/TimRudy/ice-chips-verilog): IceChips is a library of all common discrete logic devices in Verilog  
 * [ArithmeticBlocks](https://github.com/FPGAwars/Icestudio-ArithmeticBlocks): FPGA signed and unsigned integer operations, 16, 24 and 32 bits, + - * / sqrt min max compare etc. 
 * [iceSynth](https://github.com/FPGAwars/iceSynth-collection): Audio synthesis
 * [icebreaker](https://github.com/FPGAwars/icebreaker-collection): Blocks and examples for the icebreaker OpenFPGA board
