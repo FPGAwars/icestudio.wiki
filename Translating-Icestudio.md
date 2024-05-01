@@ -25,7 +25,7 @@ Use the [POEDIT](https://poedit.net/) to open the .po file
 
 ## Update from the POT file
 
-From the **POEDIT**, use the menu option `Catalog/Update from POT file...` for merging the updated .pot file into your translations
+From the **POEDIT**, use the menu option `Translation/Update from POT file...` for merging the updated .pot file into your translations
 
 ## Translate the English texts
 
