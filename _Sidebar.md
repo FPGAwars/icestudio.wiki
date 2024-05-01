@@ -35,18 +35,18 @@
 * [IceMeasure](https://github.com/FPGAwars/iceMeasure): Measuring cycles and time in your circuits, very easily  
 * [IceStack](https://github.com/FPGAwars/iceStack): Working with stacks  
 * [IceFlash](https://github.com/FPGAwars/iceFlash): Read from spi serial flash memories  
-* iceBus
-* iceLCD
-* icestudio-ArithmeticBlocks
-* iceSynth-collection
-* icebreaker-collection
+* [IceBus](https://github.com/FPGAwars/iceBus): Accesing and sharing simple buses
+* [IceLCD](https://github.com/FPGAwars/iceLCD): Components and controllers for LCDs
+* [ArithmeticBlocks](https://github.com/FPGAwars/Icestudio-ArithmeticBlocks): FPGA signed and unsigned integer operations, 16, 24 and 32 bits, + - * / sqrt min max compare etc. 
+* [iceSynth](https://github.com/FPGAwars/iceSynth-collection): Audio synthesis
+* [icebreaker](https://github.com/FPGAwars/icebreaker-collection): Blocks and examples for the icebreaker OpenFPGA board
 * IceInterface: Serial, SPI, I2C... (TODO)
 
 ### Testbenches
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
 * [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
-* icegates-TB 
+* [icegates-TB](https://github.com/FPGAwars/iceGates-TB): Tests for gates  
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
