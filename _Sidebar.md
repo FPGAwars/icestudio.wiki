@@ -6,6 +6,8 @@
 
 ## Collections
 
+* [Default](https://github.com/FPGAwars/collection-default): Icestudio Default Collection
+
 ### Stable
 
 * [IceK](https://github.com/FPGAwars/iceK/wiki): Constants
@@ -42,6 +44,12 @@
 * [ArithmeticBlocks](https://github.com/FPGAwars/Icestudio-ArithmeticBlocks): FPGA signed and unsigned integer operations, 16, 24 and 32 bits, + - * / sqrt min max compare etc. 
 * [iceSynth](https://github.com/FPGAwars/iceSynth-collection): Audio synthesis
 * [icebreaker](https://github.com/FPGAwars/icebreaker-collection): Blocks and examples for the icebreaker OpenFPGA board
+* [Jedi](https://github.com/FPGAwars/Collection-Jedi): blocks of the FPGA Jedi hardware Academy
+* [LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection): Hardware elements and examples for the LOVE-FPGA project (Linking Of Virtual Electronics to FPGAs)
+* [Stdio](https://github.com/FPGAwars/Collection-stdio): Standard Input-Output in different devices
+* [CT11](https://github.com/FPGAwars/CT11-collection): Ejemplos del cuaderno ténico 11: Señales del sistema y Medición con el LEDOscopio
+* [Generic](https://github.com/FPGAwars/collection-generic): Icestudio Generic Collection
+* [Logic](https://github.com/FPGAwars/collection-logic): Icestudio Logic Collection
 * IceInterface: Serial, SPI, I2C... (TODO)
 
 ### Testbenches
@@ -49,6 +57,7 @@
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
 * [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
 * [icegates-TB](https://github.com/FPGAwars/iceGates-TB): Tests for gates  
+* [Jedi-Test](https://github.com/FPGAwars/Collection-Jedi-Test): Tests for the blocks on the Jedi Collection
 
 ## Developers
 * [ICM](https://github.com/FPGAwars/icm/wiki): Collection manager  
