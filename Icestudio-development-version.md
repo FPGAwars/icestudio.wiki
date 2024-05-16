@@ -13,7 +13,7 @@
    * [Getcollection: Download and install the default collection](#getcollection-download-and-install-the-default-collection)
    * [Clean](#clean)  
    * [jshit: Checking .js files](#jshint-checking-js-files)  
-   * [Gettext](#gettext)  
+   * [Preptext](#preptext)  
    * [Compiletext](#compiletext)  
    * [Build{platform}](#buildplaform)  
      * [Example: Building the linux package](#example-building-the-linux-package)  
@@ -146,7 +146,7 @@ This is the list of implemented **NPM commands**. They all are implemented by ca
 | getcollection| `npm run getcollection`| getcollection| --                 | Download the [Default collection](https://github.com/FPGAwars/collection-default) |
 | clean        | `npm run clean`        | clean        | --                 | Clean the temporary folders |
 | jshint       | `npm run jshint`       | jshint       | --                 | Check all the javascript (.js) files |
-| gettext      | `npm run gettext`      | gettext      | --                 | Extract the English texts to the template.pot file |
+| preptext     | `npm run preptext`     | preptext     | --                 | Extract the English texts to the template.pot file |
 | compiletext  | `npm run compiletext`  | compiletext  | --                 | Compile the po files into json format              |
 | buildLinux64 | `npm run buildLinux64` | dist         | --platform=linux64 | Build executable Icestudio package por Linux 64-bits |  
 | buildAarch64 | `npm run buildAarch64` | dist         | --platform=aarch64 | Build executable Icestudio package for ARM 64-bits   |
@@ -301,15 +301,15 @@ Running "jshint:all" (jshint) task
 Done.
 obijuan@Hoth:~/Develop/FPGAwars/icestudio$
 ```
-## Gettext
+## Preptext
 
 This target **extracts** the **English texts** to be translated and stores them into the file `app/resources/locale/template.pot`
 
 ```
-obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run gettext
+obijuan@Hoth:~/Develop/FPGAwars/icestudio$ npm run preptext
 
-> icestudio@0.9.1w gettext
-> grunt gettext
+> icestudio@0.9.1w preptext
+> grunt preptext
 
 Executing Gruntfile.js...
 [...]
