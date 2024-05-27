@@ -55,6 +55,7 @@
 * IceInterface: Serial, SPI, I2C... (TODO)
 
 ### Testbenches
+* [IceK-TB](https://github.com/FPGAwars/iceK-TB): Tests for iceK  
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
 * [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
