@@ -59,6 +59,7 @@
 * [IceWires-TB](https://github.com/FPGAwars/icewires-TB): Test for icewires  
 * [IceIO-TB](https://github.com/FPGAwars/iceIO-TB): Tests for iceIO  
 * [iceGates-TB](https://github.com/FPGAwars/iceGates-TB): Tests for gates  
+* [iceCoders-TB](https://github.com/FPGAwars/iceCoders-TB): Tests for iceCoders    
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
 * [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
