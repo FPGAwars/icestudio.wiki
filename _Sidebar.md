@@ -58,10 +58,10 @@
 * [IceK-TB](https://github.com/FPGAwars/iceK-TB): Tests for iceK  
 * [IceWires-TB](https://github.com/FPGAwars/icewires-TB): Test for icewires  
 * [IceIO-TB](https://github.com/FPGAwars/iceIO-TB): Tests for iceIO  
+* [icegates-TB](https://github.com/FPGAwars/iceGates-TB): Tests for gates  
 * [IceFF-TB](https://github.com/FPGAwars/iceFF-TB): Tests for iceFF  
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Tests for registers    
 * [IceSregs-TB](https://github.com/FPGAwars/iceSRegs-TB): Tests for shift registers   
-* [icegates-TB](https://github.com/FPGAwars/iceGates-TB): Tests for gates  
 * [Jedi-Test](https://github.com/FPGAwars/Collection-Jedi-Test): Tests for the blocks on the Jedi Collection
 
 ## Developers
