@@ -16,7 +16,7 @@ Icestudio is a design tool focused on **new comers** to the FPGA world
 * **Step 2**: Upload it to your favorite OpenSource FPGA board 
 
 
-![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Readme/upload-two-leds-0.6.0-default-.gif)
+![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Readme/upload-two-leds-0.12.0-default-.gif)
 
 * **Step 3**: Done! 😀️
 
