@@ -14,7 +14,7 @@ If you want to contribute, follow these steps:
 
 1. **Fork** the Icestudio repo in your github account and **Clone** it in your computer. You have now a local copy of the Icestudio repo
 
-2.**Locate the current .po** for your localization. For example, for the Spanish translation the file is  **app/resources/locale/es_ES/es_ES.po**
+2. **Locate the current .po** for your localization. For example, for the Spanish translation the file is  **app/resources/locale/es_ES/es_ES.po**
 
 3. **Open the .po file** with the **poedit** and click on the **update from code** button. It will read the translation.js with the latest texts in English and merge them with the current .po file
 
