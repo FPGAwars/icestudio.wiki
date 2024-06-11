@@ -2,12 +2,6 @@
 
 # Translations 
 
-**Icestudio** is available in different languages. Please, help us with the translations. Contributions are very welcome! 😀️
-
-The base language is English. The translations from English to other languages are located in this folder:
-
-* [https://github.com/FPGAwars/icestudio/tree/develop/app/resources/locale](https://github.com/FPGAwars/icestudio/tree/develop/app/resources/locale)  
-
 ## Steps for translating
 
 If you want to contribute, follow these steps:
