@@ -23,9 +23,11 @@ npm run preptext
 
 It will update the file template file: ```app/resources/locale/template.pot```. It contains all the English texts ready for being imported into the [poedit](https://poedit.net/) and translated into your language. it also runs `scripts/update_translations.sh`, to update the existing `*.po` language files so they are synched to the template
 
-> [!NOTE] for Windows, use `npm config set script-shell "C:\\Program Files\\Git\\bin\\bash.exe"` or equivalent so the `postinstall` script can run during npm install
+> [!NOTE] 
+> for Windows, use `npm config set script-shell "C:\\Program Files\\Git\\bin\\bash.exe"` or equivalent so the `postinstall` script can run during npm install
 
-> [!NOTE] for Windows, if commands `msgmerge`, `msgfmt` are not found while executing `update_translations.sh`, then they weren't installed with MSYS2/Git Bash; a Windows binary installer for `GNU gettext utils` will take care of this: https://mlocati.github.io/articles/gettext-iconv-windows.html; download the "static" flavor for 64bit Windows; include it in PATH (done in an install step)
+> [!NOTE]
+> for Windows, if commands `msgmerge`, `msgfmt` are not found while executing `update_translations.sh`, then they weren't installed with MSYS2/Git Bash; a Windows binary installer for `GNU gettext utils` will take care of this: https://mlocati.github.io/articles/gettext-iconv-windows.html; download the "static" flavor for 64bit Windows; include it in PATH (done in an install step)
 
 ## Open the .po file with POEDIT
 
@@ -50,16 +52,6 @@ The compilation from .po to .json can be done by the developers using the comman
 ```
 npm run compiletext
 ```
-
----------
-
-## TODO
-
-Add or update the [app translations](https://github.com/FPGAwars/icestudio/tree/develop/app/resources/locale) using **[Poedit](https://poedit.net/)**.
-
-*Developer note*: 
-  * use `npm run compiletext` to regenerate the `*.json` language files (these are what the IDE really needs) to test them
-
 
 ----------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
