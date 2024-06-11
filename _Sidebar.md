@@ -80,7 +80,7 @@
 
 ## Contribute
 
-* Translations
+* [Translations](https://github.com/FPGAwars/icestudio/wiki/Translations)  
 
 ## HELP
 
