@@ -78,6 +78,10 @@
 * [Adding new boards](https://github.com/FPGAwars/icestudio/wiki/Adding-new-boards)  
 * [Download icestudio development versions](https://downloads.icestudio.io/) 
 
+## Contribute
+
+* Translations
+
 ## HELP
 
 * [FAQs and Troubleshooting](https://github.com/FPGAwars/icestudio/wiki/FAQs-and-troubleshooting)  
