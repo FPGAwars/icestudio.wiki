@@ -1,7 +1,13 @@
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/icestudio-banner.svg)](https://github.com/FPGAwars/icestudio/wiki)
 
 # Introduction
-TODO
+
+**Icestudio** is available in different languages. Please, help us with the translations. Contributions are very welcome! 😀️
+
+The base language is English. The translations from English to other languages are located in this folder:
+
+* [https://github.com/FPGAwars/icestudio/tree/develop/app/resources/locale](https://github.com/FPGAwars/icestudio/tree/develop/app/resources/locale)  
+
 
 # Steps to translate
 
