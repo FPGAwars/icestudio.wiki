@@ -21,7 +21,7 @@ The first step is to extract the **latest English text** to be translated. It is
 npm run preptext
 ```
 
-It will update the file template file: ```app/resources/locale/template.pot```. It contains all the English texts ready for being imported into the [poedit](https://poedit.net/) and translated into your language. it also runs `scripts/update_translations.sh`, to update the existing `*.po` language files so they are synched to the template
+It will update the template file: ```app/resources/locale/template.pot```. It contains all the English texts ready for being imported into the [poedit](https://poedit.net/) and translated into your language. it also runs `scripts/update_translations.sh`, to update the existing `*.po` language files so they are synched to the template
 
 > [!NOTE] 
 > for Windows, use `npm config set script-shell "C:\\Program Files\\Git\\bin\\bash.exe"` or equivalent so the `postinstall` script can run during npm install
