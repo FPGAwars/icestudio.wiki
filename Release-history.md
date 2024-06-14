@@ -87,6 +87,13 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 * [Latest commits in develop](https://github.com/FPGAwars/icestudio/commits/develop)
 
+## Version 0.12 (Stable)
+
+### Summary
+
+### Changes
+
+
 ## Version 0.11 (Stable)
 
 ![](https://github.com/FPGAwars/icestudio-wiki/blob/main/Versions/0.11/icestudio-stable-0.11.png)  
