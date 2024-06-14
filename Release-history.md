@@ -93,6 +93,22 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ### Changes
 
+* test and fix hide/show of the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
+* Organize Preferences menu and add hide/show of the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
+* Update French translations ([@pcotret](https://github.com/pcotret)) 
+* Add support for Theta Machines ETH4K ([@will-hut](https://github.com/will-hut))  
+* Alchity-cu: Fix wrong pin numbers reported and fixed by @juanmicro
+* Add OSX arm 64 native bundle ([@cavearr](https://github.com/cavearr))
+* Improve OSX DMG generation with codesign capabilities ([@cavearr](https://github.com/cavearr))
+* Upgrade to nwjs 0.83.0] ([@cavearr](https://github.com/cavearr))
+* Added native support for OSX arm64 ([@cavearr](https://github.com/cavearr))
+* Update japanese translation ([@kanade](https://github.com/kanade-k-1228))
+* Fix problems with dmg package bundler for osx ([@cavearr](https://github.com/cavearr))
+* Add "SysClkMhz" as global value ([@jojo535275](https://github.com/jojo535275))
+* Support for signed ports ([@cavearr](https://github.com/cavearr))
+* Improve name port pattern ([@cavearr](https://github.com/cavearr))
+* Update compiler.js ([@jojo535275](https://github.com/jojo535275))
+* Add support for inout ports  ([@cavearr](https://github.com/cavearr))
 
 ## Version 0.11 (Stable)
 
