@@ -90,9 +90,30 @@ Here you can find the **release notes** for the different versions of Icestudio
 ## Version 0.12 (Stable)
 
 ### Summary
+* **Apio**: 0.9.5
+* **Apio Oss-cad-suite package**: 0.0.9
+* **Node** upgraded ➡️ v21.1.0
+* **NWJS** upgraded ➡️ 0.83.0 (**NOTE**: ARM uses NWJS 0.60)
+* **Chromium** upgraded ➡️ 120.0.6099.129
+* Support for MacOs ARM
+* Add support for inout ports
 
 ### Changes
-
+* Fix bug in serial terminal speed presets ([@cavearr](https://github.com/cavearr))
+* Install libfuse2 in github actions for appimage generation ([@cavearr](https://github.com/cavearr))
+* Updated appimage generation to meet current appimage standards. Grunt appimage removed ([@cavearr](https://github.com/cavearr))
+* Default collection: bumped to version 0.4.0 ([@obijuan](https://github.com/Obijuan))
+* Automatic sign dmg osx package in github actions ([@cavearr](https://github.com/cavearr))
+* OSX M1/M2 cpu github build ([@cavearr](https://github.com/cavearr))
+* Add tooltips to Label finder, add more translations  ([@TimRudy](https://github.com/TimRudy))
+* IceCream support start ([@cavearr](https://github.com/cavearr))
+* Edit text strings, add some translations, fix "Installing" translation ([@TimRudy](https://github.com/TimRudy))
+* Improve Gruntfile notes, cleanup ([@TimRudy](https://github.com/TimRudy))
+* Adjust developer notes and script for translation ([@TimRudy](https://github.com/TimRudy))
+* Text edit the Terminal instructions ([@TimRudy](https://github.com/TimRudy))
+* Clean and update dev steps ([@TimRudy](https://github.com/TimRudy)) 
+* Add target to README for opening page ([@TimRudy](https://github.com/TimRudy)) 
+* Update Czech translation. Thanks to nerakino@email.cz
 * Spanish translation updated ([@obijuan](https://github.com/Obijuan))
 * Add hover text to side menu (plugins) ([@TimRudy](https://github.com/TimRudy)) 
 * Apio stable version changed to 0.9.5  ([@obijuan](https://github.com/Obijuan))
@@ -105,7 +126,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Alchity-cu: Fix wrong pin numbers reported and fixed by @juanmicro
 * Add OSX arm 64 native bundle ([@cavearr](https://github.com/cavearr))
 * Improve OSX DMG generation with codesign capabilities ([@cavearr](https://github.com/cavearr))
-* Upgrade to nwjs 0.83.0] ([@cavearr](https://github.com/cavearr))
+* Upgrade to nwjs 0.83.0 ([@cavearr](https://github.com/cavearr))
 * Added native support for OSX arm64 ([@cavearr](https://github.com/cavearr))
 * Update japanese translation ([@kanade](https://github.com/kanade-k-1228))
 * Fix problems with dmg package bundler for osx ([@cavearr](https://github.com/cavearr))
