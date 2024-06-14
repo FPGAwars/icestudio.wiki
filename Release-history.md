@@ -93,6 +93,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ### Changes
 
+* Spanish translation updated ([@obijuan](https://github.com/Obijuan))
 * Add hover text to side menu (plugins) ([@TimRudy](https://github.com/TimRudy)) 
 * Apio stable version changed to 0.9.5  ([@obijuan](https://github.com/Obijuan))
 * Upgrade to Oss-cad-suite 0.0.9  ([@obijuan](https://github.com/Obijuan))
