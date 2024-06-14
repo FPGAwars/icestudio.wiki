@@ -93,7 +93,11 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ### Changes
 
-* test and fix hide/show of the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
+* Add hover text to side menu (plugins) ([@TimRudy](https://github.com/TimRudy)) 
+* Apio stable version changed to 0.9.5  ([@obijuan](https://github.com/Obijuan))
+* Upgrade to Oss-cad-suite 0.0.9  ([@obijuan](https://github.com/Obijuan))
+* Test and fix code blocks with the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
+* Test and fix hide/show of the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
 * Organize Preferences menu and add hide/show of the tri-state feature ([@TimRudy](https://github.com/TimRudy)) 
 * Update French translations ([@pcotret](https://github.com/pcotret)) 
 * Add support for Theta Machines ETH4K ([@will-hut](https://github.com/will-hut))  
