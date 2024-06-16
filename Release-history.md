@@ -96,7 +96,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ### Summary
 * **Apio**: 0.9.5
-* **Oss-cad-suite package**: 0.0.9
+* **Oss-cad-suite package**: 0.0.9 (3 Oct. 2023)
 * **Node** upgraded ➡️ v21.1.0
 * **NWJS** upgraded ➡️ 0.83.0 (**NOTE**: ARM uses NWJS 0.60)
 * **Chromium** upgraded ➡️ 120.0.6099.129
