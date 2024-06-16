@@ -100,6 +100,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * **Node** upgraded ➡️ v21.1.0
 * **NWJS** upgraded ➡️ 0.83.0 (**NOTE**: ARM uses NWJS 0.60)
 * **Chromium** upgraded ➡️ 120.0.6099.129
+* **Default collection**: 0.4.1
 * Support for MacOs ARM
 * Add support for inout ports
 
@@ -107,7 +108,7 @@ Here you can find the **release notes** for the different versions of Icestudio
 * Fix bug in serial terminal speed presets ([@cavearr](https://github.com/cavearr))
 * Install libfuse2 in github actions for appimage generation ([@cavearr](https://github.com/cavearr))
 * Updated appimage generation to meet current appimage standards. Grunt appimage removed ([@cavearr](https://github.com/cavearr))
-* Default collection: bumped to version 0.4.0 ([@obijuan](https://github.com/Obijuan))
+* Default collection: bumped to version 0.4.1 ([@obijuan](https://github.com/Obijuan))
 * Automatic sign dmg osx package in github actions ([@cavearr](https://github.com/cavearr))
 * OSX M1/M2 cpu github build ([@cavearr](https://github.com/cavearr))
 * Add tooltips to Label finder, add more translations  ([@TimRudy](https://github.com/TimRudy))
