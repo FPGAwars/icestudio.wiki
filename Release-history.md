@@ -90,9 +90,9 @@ Here you can find the **release notes** for the different versions of Icestudio
 
 ## Version 0.12 (Stable)
 
-![TODO]()  
+![](https://github.com/FPGAwars/icestudio-wiki/blob/main/Versions/0.12/icestudio-stable-0.12.png)  
 
-* **Date**: 2024-Jun-14
+* **Date**: 2024-Jun-21
 
 ### Summary
 * **Apio**: 0.9.5
