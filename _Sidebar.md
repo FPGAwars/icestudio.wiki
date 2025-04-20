@@ -4,7 +4,7 @@
 
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
 
-## Foundations of digital electronics
+## Foundations
 
 * [ICESTUDIO-Digital](https://github.com/Obijuan/Icestudio-Digital/wiki)  (Spanish)  
 
