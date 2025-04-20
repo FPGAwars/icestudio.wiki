@@ -4,6 +4,10 @@
 
 * [Installation](https://github.com/FPGAwars/icestudio/wiki/Installation)  
 
+## Foundations of digital electronics
+
+* [ICESTUDIO-Digital](https://github.com/Obijuan/Icestudio-Digital/wiki)  (Spanish)  
+
 ## Collections
 
 * [Default](https://github.com/FPGAwars/collection-default): Icestudio Default Collection
